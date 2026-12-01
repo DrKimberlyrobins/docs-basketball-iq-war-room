@@ -97,13 +97,13 @@ function render(board, history) {
   const initial = board.matchups.find(g => '#' + g.id === location.hash) ?? board.matchups[0];
   if (initial) show(initial,history);
   else $('matchup').textContent = 'No men’s Division I games listed for this date.';
-  $('games').addEventListener('click', event => {
+  $('games').onclick = event => {
     const id = event.target.closest('button')?.dataset.id;
     const game = board.matchups.find(g => g.id === id);
     if (!game) return;
     window.history.replaceState(null,'','#'+id);
     show(game,history);
-  });
+  };
   // Include eligible current-board forecasts not yet archived; never overwrite original receipts.
   const receiptView = {...history};
   for (const game of board.matchups) {
@@ -139,14 +139,45 @@ receiptPrint.addEventListener('click', () => {
   try { window.print(); } finally { document.body.classList.remove('print-receipts'); }
 });
 
+const refreshControls = document.createElement('div');
+refreshControls.style.cssText = 'display:flex;gap:.75rem;align-items:center;flex-wrap:wrap;margin:.5rem 0';
+refreshControls.innerHTML = '<button type="button" id="refresh-data">Refresh published data</button><a href="https://github.com/DrKimberlyrobins/docs-basketball-iq-war-room/actions/workflows/pages.yml" target="_blank" rel="noopener">Run new data collection (GitHub)</a><span id="freshness" role="status"></span>';
+$('asof').after(refreshControls);
+let lastBoard, loading = false;
+function freshness() {
+  if (!lastBoard) return;
+  const age = (Date.now()-Date.parse(lastBoard.captured))/60000;
+  const today = new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  const stale = !Number.isFinite(age) || age > 45 || lastBoard.date !== today;
+  $('freshness').textContent = stale ? 'Data outdated — new collection needed' : 'Data current';
+  $('freshness').style.color = stale ? '#9a3412' : '#18734b';
+}
+async function loadLatest() {
+  if (loading) return;
+  loading = true;
+  $('refresh-data').disabled = true;
+  try {
+    const [board,history] = await Promise.all(['board','history'].map(async name => {
+      const response = await fetch('data/'+name+'.json?v='+Date.now(),{cache:'no-store'});
+      if (!response.ok) throw new Error(name);
+      return response.json();
+    }));
+    render(board,history);
+    lastBoard = board;
+    freshness();
+  } catch (error) {
+    $('freshness').textContent = 'Refresh failed — retry or run new collection in GitHub';
+  } finally {
+    loading = false;
+    $('refresh-data').disabled = false;
+  }
+}
+$('refresh-data').addEventListener('click',loadLatest);
 if (window.IQ_SNAPSHOT) {
   render(window.IQ_SNAPSHOT.board,window.IQ_SNAPSHOT.history);
-} else {
-  Promise.all(['board','history'].map(async name => {
-    const response = await fetch(`data/${name}.json`,{cache:'no-cache'});
-    if (!response.ok) throw new Error(name);
-    return response.json();
-  })).then(([board,history]) => render(board,history)).catch(() => {
-    $('asof').textContent = 'The matchup data could not be loaded.';
-  });
+  lastBoard = window.IQ_SNAPSHOT.board;
+  freshness();
 }
+loadLatest();
+setInterval(loadLatest, 60000);
+setInterval(freshness, 60000);
