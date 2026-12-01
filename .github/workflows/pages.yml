@@ -34,8 +34,13 @@ jobs:
           path: inputs/raw
           key: basketball-iq-boxes-${{ github.run_id }}
           restore-keys: basketball-iq-boxes-
-      - run: python refresh.py
-        if: github.event_name != 'push'
+      - name: Refresh research and receipts with retry
+        run: |
+          for attempt in 1 2 3; do
+            if python refresh.py; then exit 0; fi
+            sleep 30
+          done
+          exit 1
       - name: Commit forecasts and results
         run: |
           git config user.name "github-actions[bot]"
