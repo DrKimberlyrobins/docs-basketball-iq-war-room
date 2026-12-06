@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "captured": "2026-12-06T08:54:45.569119+00:00",
+  "captured": "2026-12-06T17:56:03.123160+00:00",
   "ratingSource": "https://barttorvik.com/trank.php?year=2027",
   "scheduleSource": "https://www.cbssports.com/college-basketball/schedule/ALL/20261206/",
   "matchups": [
@@ -530,8 +530,7 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched.",
-            "Bart Torvik ratings retrieved at 2026-12-04T10:00:09.931147+00:00"
+            "Prior starts used for projection. No RotoWire slate entry matched."
           ],
           "availability": null,
           "lastStarters": [
@@ -1067,8 +1066,7 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched.",
-            "Bart Torvik ratings retrieved at 2026-12-04T10:00:09.931147+00:00"
+            "Prior starts used for projection. No RotoWire slate entry matched."
           ],
           "availability": null,
           "lastStarters": [
@@ -1114,21 +1112,7 @@
           ]
         }
       ],
-      "projection": {
-        "full": [
-          65,
-          87
-        ],
-        "half": [
-          32,
-          44
-        ],
-        "pace": 64.7,
-        "total": 152,
-        "halfTotal": 76,
-        "margin": 22,
-        "winner": "Florida"
-      },
+      "projection": null,
       "comparison": [
         {
           "label": "Primary scorers",
@@ -1188,24 +1172,8 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
-      "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
-        "spread": [
-          32.5,
-          -32.5
-        ],
-        "total": 139.5,
-        "side": "Vermont",
-        "sideIndex": 0,
-        "spreadLine": 32.5,
-        "spreadGap": 10.5,
-        "totalDirection": "Over",
-        "totalGap": 12.5
-      }
+      "state": "Halftime",
+      "final": null
     },
     {
       "id": "401921881",
@@ -1763,7 +1731,7 @@
           "alerts": [],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3749",
-            "checked": "2026-12-06T08:54:40.878949+00:00"
+            "checked": "2026-12-06T17:55:56.409606+00:00"
           },
           "lastStarters": [
             "Tomislav Buljan",
@@ -2300,7 +2268,7 @@
           "alerts": [],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3749",
-            "checked": "2026-12-06T08:54:40.878949+00:00"
+            "checked": "2026-12-06T17:55:56.409606+00:00"
           },
           "lastStarters": [
             "Andrija Jelavic",
@@ -2405,7 +2373,7 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
+      "state": "Halftime",
       "final": null
     },
     {
@@ -3492,7 +3460,7 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
+      "state": "Halftime",
       "final": null
     },
     {
@@ -4655,19 +4623,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          7.5,
-          -7.5
+          6.5,
+          -6.5
         ],
         "total": 129.5,
         "side": "Fairfield",
         "sideIndex": 0,
-        "spreadLine": 7.5,
-        "spreadGap": 4.5,
+        "spreadLine": 6.5,
+        "spreadGap": 3.5,
         "totalDirection": "Over",
         "totalGap": 3.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          3.5,
+          -3.5
+        ],
+        "total": 60.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 1.5
       }
     },
     {
@@ -5886,19 +5868,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           10.5,
           -10.5
         ],
-        "total": 142.5,
+        "total": 143.5,
         "side": "Southern Indiana",
         "sideIndex": 0,
         "spreadLine": 10.5,
         "spreadGap": 1.5,
-        "totalDirection": "Over",
+        "totalDirection": "Under",
         "totalGap": 0.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          5.5,
+          -5.5
+        ],
+        "total": 67.5,
+        "sideIndex": 0,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 1.5
       }
     },
     {
@@ -7033,19 +7029,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           4.5,
           -4.5
         ],
-        "total": 127.5,
+        "total": 123.5,
         "side": "Marist",
         "sideIndex": 0,
         "spreadLine": 4.5,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 0.5
+        "totalGap": 4.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          2.5,
+          -2.5
+        ],
+        "total": 57.5,
+        "sideIndex": 0,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 2.5
       }
     },
     {
@@ -8348,16 +8358,30 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           -1.5,
           1.5
         ],
-        "total": 147.5,
+        "total": 148.5,
         "side": "Northeastern",
         "sideIndex": 1,
         "spreadLine": 1.5,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 0.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          -0.5,
+          0.5
+        ],
+        "total": 68.5,
+        "sideIndex": 1,
         "spreadGap": 2.5,
         "totalDirection": "Over",
         "totalGap": 1.5
@@ -9523,8 +9547,8 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           -4.5,
           4.5
@@ -10642,18 +10666,32 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           26.5,
           -26.5
         ],
-        "total": 146.5,
+        "total": 144.5,
         "side": "Le Moyne",
         "sideIndex": 0,
         "spreadLine": 26.5,
         "spreadGap": 11.5,
         "totalDirection": "Over",
+        "totalGap": 2.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          14.5,
+          -14.5
+        ],
+        "total": 68.5,
+        "sideIndex": 0,
+        "spreadGap": 6.5,
+        "totalDirection": "Under",
         "totalGap": 0.5
       }
     },
@@ -11845,19 +11883,19 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          15.5,
-          -15.5
+          14.5,
+          -14.5
         ],
-        "total": 151.5,
+        "total": 152.5,
         "side": "American University",
         "sideIndex": 0,
-        "spreadLine": 15.5,
-        "spreadGap": 3.5,
+        "spreadLine": 14.5,
+        "spreadGap": 2.5,
         "totalDirection": "Over",
-        "totalGap": 2.5
+        "totalGap": 1.5
       }
     },
     {
@@ -12390,7 +12428,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3749",
-            "checked": "2026-12-06T08:54:40.878949+00:00"
+            "checked": "2026-12-06T17:55:56.409606+00:00"
           },
           "lastStarters": [
             "Gavin Placide",
@@ -12902,7 +12940,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3749",
-            "checked": "2026-12-06T08:54:40.878949+00:00"
+            "checked": "2026-12-06T17:55:56.409606+00:00"
           },
           "lastStarters": [
             "Abdullah Ahmed",
@@ -13025,19 +13063,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          -11.5,
-          11.5
+          -10.5,
+          10.5
         ],
-        "total": 145.5,
+        "total": 146.5,
         "side": "Massachusetts",
         "sideIndex": 1,
-        "spreadLine": 11.5,
-        "spreadGap": 2.5,
+        "spreadLine": 10.5,
+        "spreadGap": 1.5,
         "totalDirection": "Under",
-        "totalGap": 2.5
+        "totalGap": 3.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          -5.5,
+          5.5
+        ],
+        "total": 68.5,
+        "sideIndex": 1,
+        "spreadGap": 1.5,
+        "totalDirection": "Under",
+        "totalGap": 0.5
       }
     },
     {
@@ -14172,19 +14224,19 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          16.5,
-          -16.5
+          15.5,
+          -15.5
         ],
-        "total": 145.5,
+        "total": 146.5,
         "side": "North Alabama",
         "sideIndex": 0,
-        "spreadLine": 16.5,
-        "spreadGap": 3.5,
+        "spreadLine": 15.5,
+        "spreadGap": 2.5,
         "totalDirection": "Over",
-        "totalGap": 3.5
+        "totalGap": 2.5
       }
     },
     {
@@ -15403,8 +15455,8 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           -1.5,
           1.5
@@ -16522,17 +16574,17 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          -1.5,
-          1.5
+          1.5,
+          -1.5
         ],
         "total": 134.5,
         "side": "Sacred Heart",
         "sideIndex": 0,
-        "spreadLine": -1.5,
-        "spreadGap": 1.5,
+        "spreadLine": 1.5,
+        "spreadGap": 4.5,
         "totalDirection": "Over",
         "totalGap": 6.5
       }
@@ -17641,19 +17693,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          -3.5,
-          3.5
+          -4.5,
+          4.5
         ],
-        "total": 164.5,
-        "side": "Siena",
-        "sideIndex": 0,
-        "spreadLine": -3.5,
+        "total": 165.5,
+        "side": "Quinnipiac",
+        "sideIndex": 1,
+        "spreadLine": 4.5,
         "spreadGap": 0.5,
         "totalDirection": "Under",
-        "totalGap": 6.5
+        "totalGap": 7.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          -2.5,
+          2.5
+        ],
+        "total": 77.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Under",
+        "totalGap": 1.5
       }
     },
     {
@@ -18760,8 +18826,8 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           5.5,
           -5.5
@@ -18773,6 +18839,20 @@
         "spreadGap": 3.5,
         "totalDirection": "Over",
         "totalGap": 4.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          3.5,
+          -3.5
+        ],
+        "total": 65.5,
+        "sideIndex": 1,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 3.5
       }
     },
     {
@@ -23339,8 +23419,8 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           4.5,
           -4.5
@@ -24822,19 +24902,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          5.5,
-          -5.5
+          8.5,
+          -8.5
         ],
-        "total": 148.5,
+        "total": 150.5,
         "side": "Air Force",
         "sideIndex": 1,
-        "spreadLine": -5.5,
-        "spreadGap": 5.5,
+        "spreadLine": -8.5,
+        "spreadGap": 2.5,
         "totalDirection": "Over",
-        "totalGap": 2.5
+        "totalGap": 0.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          4.5,
+          -4.5
+        ],
+        "total": 70.5,
+        "sideIndex": 1,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 0.5
       }
     },
     {
@@ -27224,8 +27318,8 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           10.5,
           -10.5
@@ -28899,7 +28993,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3749",
-            "checked": "2026-12-06T08:54:40.878949+00:00"
+            "checked": "2026-12-06T17:55:56.409606+00:00"
           },
           "lastStarters": [
             "Asim Djulovic",
@@ -29496,7 +29590,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3749",
-            "checked": "2026-12-06T08:54:40.878949+00:00"
+            "checked": "2026-12-06T17:55:56.409606+00:00"
           },
           "lastStarters": [
             "Maximo Adams",
@@ -29619,8 +29713,8 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           6.5,
           -6.5
@@ -29632,6 +29726,20 @@
         "spreadGap": 1.5,
         "totalDirection": "Under",
         "totalGap": 3.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          3.5,
+          -3.5
+        ],
+        "total": 74.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 1.5
       }
     },
     {
@@ -30906,19 +31014,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           -4.5,
           4.5
         ],
-        "total": 131.5,
+        "total": 130.5,
         "side": "Central Connecticut",
         "sideIndex": 1,
         "spreadLine": 4.5,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 2.5
+        "totalGap": 3.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          -1.5,
+          1.5
+        ],
+        "total": 61.5,
+        "sideIndex": 0,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
       }
     },
     {
@@ -33196,8 +33318,8 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           2.5,
           -2.5
@@ -33206,6 +33328,20 @@
         "side": "Jacksonville State",
         "sideIndex": 1,
         "spreadLine": -2.5,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          1.5,
+          -1.5
+        ],
+        "total": 62.5,
+        "sideIndex": 1,
         "spreadGap": 1.5,
         "totalDirection": "Over",
         "totalGap": 4.5
@@ -35374,19 +35510,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           9.5,
           -9.5
         ],
-        "total": 157.5,
+        "total": 158.5,
         "side": "James Madison",
         "sideIndex": 1,
         "spreadLine": -9.5,
         "spreadGap": 0.5,
         "totalDirection": "Under",
-        "totalGap": 1.5
+        "totalGap": 2.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          5.5,
+          -5.5
+        ],
+        "total": 75.5,
+        "sideIndex": 0,
+        "spreadGap": 0.5,
+        "totalDirection": "Under",
+        "totalGap": 0.5
       }
     },
     {
@@ -36633,19 +36783,19 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          48.5,
-          -48.5
+          49.5,
+          -49.5
         ],
-        "total": 167.5,
+        "total": 169.5,
         "side": "Arkansas-Pine Bluff",
         "sideIndex": 0,
-        "spreadLine": 48.5,
-        "spreadGap": 8.5,
+        "spreadLine": 49.5,
+        "spreadGap": 9.5,
         "totalDirection": "Under",
-        "totalGap": 13.5
+        "totalGap": 15.5
       }
     },
     {
@@ -37808,19 +37958,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          30.5,
-          -30.5
+          31.5,
+          -31.5
         ],
         "total": 152.5,
         "side": "Eastern Kentucky",
         "sideIndex": 0,
-        "spreadLine": 30.5,
-        "spreadGap": 13.5,
+        "spreadLine": 31.5,
+        "spreadGap": 14.5,
         "totalDirection": "Under",
         "totalGap": 1.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          17.5,
+          -17.5
+        ],
+        "total": 72.5,
+        "sideIndex": 0,
+        "spreadGap": 10.5,
+        "totalDirection": "Over",
+        "totalGap": 0.5
       }
     },
     {
@@ -38354,7 +38518,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3749",
-            "checked": "2026-12-06T08:54:40.878949+00:00"
+            "checked": "2026-12-06T17:55:56.409606+00:00"
           },
           "lastStarters": [
             "Brigham Rogers",
@@ -38921,7 +39085,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3749",
-            "checked": "2026-12-06T08:54:40.878949+00:00"
+            "checked": "2026-12-06T17:55:56.409606+00:00"
           },
           "lastStarters": [
             "Tylis Jordan",
@@ -39044,19 +39208,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          -8.5,
-          8.5
+          -9.5,
+          9.5
         ],
-        "total": 167.5,
+        "total": 169.5,
         "side": "Georgia Tech",
         "sideIndex": 1,
-        "spreadLine": 8.5,
-        "spreadGap": 1.5,
+        "spreadLine": 9.5,
+        "spreadGap": 2.5,
         "totalDirection": "Under",
-        "totalGap": 6.5
+        "totalGap": 8.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          -5.5,
+          5.5
+        ],
+        "total": 79.5,
+        "sideIndex": 1,
+        "spreadGap": 0.5,
+        "totalDirection": "Under",
+        "totalGap": 2.5
       }
     },
     {
@@ -40247,17 +40425,31 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           11.5,
           -11.5
         ],
-        "total": 133.5,
+        "total": 134.5,
         "side": "Pacific",
         "sideIndex": 0,
         "spreadLine": 11.5,
         "spreadGap": 5.5,
+        "totalDirection": "Over",
+        "totalGap": 5.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          6.5,
+          -6.5
+        ],
+        "total": 62.5,
+        "sideIndex": 0,
+        "spreadGap": 3.5,
         "totalDirection": "Over",
         "totalGap": 6.5
       }
@@ -41450,19 +41642,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          -6.5,
-          6.5
+          -5.5,
+          5.5
         ],
-        "total": 153.5,
+        "total": 151.5,
         "side": "Missouri",
         "sideIndex": 1,
-        "spreadLine": 6.5,
-        "spreadGap": 1.5,
+        "spreadLine": 5.5,
+        "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 3.5
+        "totalGap": 5.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          -3.5,
+          3.5
+        ],
+        "total": 71.5,
+        "sideIndex": 1,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 5.5
       }
     },
     {
@@ -44355,7 +44561,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3750",
-            "checked": "2026-12-06T08:54:40.439018+00:00"
+            "checked": "2026-12-06T17:55:56.323318+00:00"
           },
           "lastStarters": [
             "DeWayne Brown II",
@@ -44478,19 +44684,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           4.5,
           -4.5
         ],
-        "total": 145.5,
+        "total": 146.5,
         "side": "NC State",
         "sideIndex": 0,
         "spreadLine": 4.5,
         "spreadGap": 4.5,
         "totalDirection": "Over",
-        "totalGap": 6.5
+        "totalGap": 5.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          2.5,
+          -2.5
+        ],
+        "total": 68.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
       }
     },
     {
@@ -45681,19 +45901,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
-          -11.5,
-          11.5
+          -10.5,
+          10.5
         ],
         "total": 141.5,
-        "side": "Missouri State",
-        "sideIndex": 1,
-        "spreadLine": 11.5,
+        "side": "Tulsa",
+        "sideIndex": 0,
+        "spreadLine": -10.5,
         "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 1.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          -6.5,
+          6.5
+        ],
+        "total": 65.5,
+        "sideIndex": 1,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
       }
     },
     {
@@ -46227,7 +46461,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3749",
-            "checked": "2026-12-06T08:54:40.878949+00:00"
+            "checked": "2026-12-06T17:55:56.409606+00:00"
           },
           "lastStarters": [
             "Chandler Bing",
@@ -46880,7 +47114,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3749",
-            "checked": "2026-12-06T08:54:40.878949+00:00"
+            "checked": "2026-12-06T17:55:56.409606+00:00"
           },
           "lastStarters": [
             "Jake Wilkins",
@@ -47003,19 +47237,33 @@
       "final": null,
       "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
       "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-06T08:54:52.398884+00:00",
+        "provider": "DraftKings",
+        "observed": "2026-12-06T17:56:11.763834+00:00",
         "spread": [
           -9.5,
           9.5
         ],
-        "total": 151.5,
+        "total": 150.5,
         "side": "California",
         "sideIndex": 1,
         "spreadLine": 9.5,
         "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 0.5
+        "totalGap": 1.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-06T17:56:11.963087+00:00",
+        "spread": [
+          -5.5,
+          5.5
+        ],
+        "total": 71.5,
+        "sideIndex": 1,
+        "spreadGap": 3.5,
+        "totalDirection": "Over",
+        "totalGap": 2.5
       }
     }
   ]
