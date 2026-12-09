@@ -33103,6 +33103,24 @@
         41
       ],
       "projectedAt": "2026-12-08T19:49:56.127623+00:00"
+    },
+    "grade": {
+      "final": [
+        63,
+        87
+      ],
+      "half": [
+        31.0,
+        39.0
+      ],
+      "gameError": 3,
+      "halfError": 5.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Loss",
+      "totalResult": "Loss",
+      "halfSpreadResult": "Win",
+      "halfTotalResult": "Loss"
     }
   },
   "401921736": {
@@ -33163,6 +33181,24 @@
         40
       ],
       "projectedAt": "2026-12-08T19:49:56.127623+00:00"
+    },
+    "grade": {
+      "final": [
+        63,
+        88
+      ],
+      "half": [
+        31.0,
+        40.0
+      ],
+      "gameError": 3,
+      "halfError": 2.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Loss",
+      "totalResult": "Loss",
+      "halfSpreadResult": "Win",
+      "halfTotalResult": "Loss"
     }
   },
   "401911475": {
@@ -33202,6 +33238,1628 @@
       "totalDirection": "Over",
       "totalGap": 7.5
     },
-    "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00"
+    "ratingsAsOf": "2026-12-04T10:00:09.931147+00:00",
+    "grade": {
+      "final": [
+        71,
+        80
+      ],
+      "half": [
+        36.0,
+        42.0
+      ],
+      "gameError": 2,
+      "halfError": 3.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Win",
+      "totalResult": "Win"
+    }
+  },
+  "401909712": {
+    "tip": "2026-12-09T23:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "West Virginia",
+      "Pittsburgh"
+    ],
+    "projection": {
+      "full": [
+        74,
+        73
+      ],
+      "half": [
+        36,
+        35
+      ],
+      "pace": 67.7,
+      "total": 147,
+      "halfTotal": 71,
+      "margin": 1,
+      "winner": "West Virginia"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        -2.5,
+        2.5
+      ],
+      "total": 138.5,
+      "side": "Pittsburgh",
+      "sideIndex": 1,
+      "spreadLine": 2.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 8.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          -1.5,
+          1.5
+        ],
+        "total": 64.5,
+        "sideIndex": 1,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 6.5
+      },
+      "score": [
+        36,
+        35
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401921034": {
+    "tip": "2026-12-09T23:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Georgia Southern",
+      "Wofford"
+    ],
+    "projection": {
+      "full": [
+        76,
+        83
+      ],
+      "half": [
+        37,
+        39
+      ],
+      "pace": 70.9,
+      "total": 159,
+      "halfTotal": 76,
+      "margin": 7,
+      "winner": "Wofford"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        5.5,
+        -5.5
+      ],
+      "total": 165.5,
+      "side": "Wofford",
+      "sideIndex": 1,
+      "spreadLine": -5.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Under",
+      "totalGap": 6.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          2.5,
+          -2.5
+        ],
+        "total": 78.5,
+        "sideIndex": 0,
+        "spreadGap": 0.5,
+        "totalDirection": "Under",
+        "totalGap": 2.5
+      },
+      "score": [
+        37,
+        39
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401921887": {
+    "tip": "2026-12-09T23:30Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Michigan",
+      "Rutgers"
+    ],
+    "projection": {
+      "full": [
+        81,
+        81
+      ],
+      "half": [
+        39,
+        39
+      ],
+      "pace": 70.9,
+      "total": 162,
+      "halfTotal": 78,
+      "margin": 0,
+      "winner": "Even at displayed precision"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        -5.5,
+        5.5
+      ],
+      "total": 163.5,
+      "side": "Rutgers",
+      "sideIndex": 1,
+      "spreadLine": 5.5,
+      "spreadGap": 5.5,
+      "totalDirection": "Under",
+      "totalGap": 1.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          -2.5,
+          2.5
+        ],
+        "total": 77.5,
+        "sideIndex": 1,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 0.5
+      },
+      "score": [
+        39,
+        39
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401909519": {
+    "tip": "2026-12-09T23:30Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Rider",
+      "Georgetown"
+    ],
+    "projection": {
+      "full": [
+        62,
+        88
+      ],
+      "half": [
+        29,
+        43
+      ],
+      "pace": 67.5,
+      "total": 150,
+      "halfTotal": 72,
+      "margin": 26,
+      "winner": "Georgetown"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        28.5,
+        -28.5
+      ],
+      "total": 146.5,
+      "side": "Rider",
+      "sideIndex": 0,
+      "spreadLine": 28.5,
+      "spreadGap": 2.5,
+      "totalDirection": "Over",
+      "totalGap": 3.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          15.5,
+          -15.5
+        ],
+        "total": 70.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 1.5
+      },
+      "score": [
+        29,
+        43
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401926790": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Kennesaw State",
+      "Georgia State"
+    ],
+    "projection": {
+      "full": [
+        76,
+        75
+      ],
+      "half": [
+        36,
+        36
+      ],
+      "pace": 69.6,
+      "total": 151,
+      "halfTotal": 72,
+      "margin": 1,
+      "winner": "Kennesaw State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        -1.5,
+        1.5
+      ],
+      "total": 153.5,
+      "side": "Georgia State",
+      "sideIndex": 1,
+      "spreadLine": 1.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Under",
+      "totalGap": 2.5
+    }
+  },
+  "401926148": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "North Dakota",
+      "SIU Edwardsville"
+    ],
+    "projection": {
+      "full": [
+        70,
+        71
+      ],
+      "half": [
+        35,
+        33
+      ],
+      "pace": 67.5,
+      "total": 141,
+      "halfTotal": 68,
+      "margin": 1,
+      "winner": "SIU Edwardsville"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        3.5,
+        -3.5
+      ],
+      "total": 140.5,
+      "side": "North Dakota",
+      "sideIndex": 0,
+      "spreadLine": 3.5,
+      "spreadGap": 2.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          1.5,
+          -1.5
+        ],
+        "total": 66.5,
+        "sideIndex": 0,
+        "spreadGap": 3.5,
+        "totalDirection": "Over",
+        "totalGap": 1.5
+      },
+      "score": [
+        35,
+        33
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401921161": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "James Madison",
+      "North Carolina A&T"
+    ],
+    "projection": {
+      "full": [
+        75,
+        73
+      ],
+      "half": [
+        37,
+        35
+      ],
+      "pace": 67.9,
+      "total": 148,
+      "halfTotal": 72,
+      "margin": 2,
+      "winner": "James Madison"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        -5.5,
+        5.5
+      ],
+      "total": 147.5,
+      "side": "North Carolina A&T",
+      "sideIndex": 1,
+      "spreadLine": 5.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          -2.5,
+          2.5
+        ],
+        "total": 69.5,
+        "sideIndex": 1,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 2.5
+      },
+      "score": [
+        37,
+        35
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401920872": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "NJIT",
+      "New Haven"
+    ],
+    "projection": {
+      "full": [
+        62,
+        68
+      ],
+      "half": [
+        29,
+        32
+      ],
+      "pace": 67.0,
+      "total": 130,
+      "halfTotal": 61,
+      "margin": 6,
+      "winner": "New Haven"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        1.5,
+        -1.5
+      ],
+      "total": 131.5,
+      "side": "New Haven",
+      "sideIndex": 1,
+      "spreadLine": -1.5,
+      "spreadGap": 4.5,
+      "totalDirection": "Under",
+      "totalGap": 1.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          0.5,
+          -0.5
+        ],
+        "total": 62.5,
+        "sideIndex": 1,
+        "spreadGap": 2.5,
+        "totalDirection": "Under",
+        "totalGap": 1.5
+      },
+      "score": [
+        29,
+        32
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401920312": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "The Citadel",
+      "Georgia Tech"
+    ],
+    "projection": {
+      "full": [
+        70,
+        83
+      ],
+      "half": [
+        35,
+        38
+      ],
+      "pace": 69.6,
+      "total": 153,
+      "halfTotal": 73,
+      "margin": 13,
+      "winner": "Georgia Tech"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        15.5,
+        -15.5
+      ],
+      "total": 154.5,
+      "side": "The Citadel",
+      "sideIndex": 0,
+      "spreadLine": 15.5,
+      "spreadGap": 2.5,
+      "totalDirection": "Under",
+      "totalGap": 1.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          8.5,
+          -8.5
+        ],
+        "total": 73.5,
+        "sideIndex": 0,
+        "spreadGap": 5.5,
+        "totalDirection": "Under",
+        "totalGap": 0.5
+      },
+      "score": [
+        35,
+        38
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401918998": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Jacksonville",
+      "South Florida"
+    ],
+    "projection": {
+      "full": [
+        71,
+        85
+      ],
+      "half": [
+        34,
+        40
+      ],
+      "pace": 69.0,
+      "total": 156,
+      "halfTotal": 74,
+      "margin": 14,
+      "winner": "South Florida"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        18.5,
+        -18.5
+      ],
+      "total": 154.5,
+      "side": "Jacksonville",
+      "sideIndex": 0,
+      "spreadLine": 18.5,
+      "spreadGap": 4.5,
+      "totalDirection": "Over",
+      "totalGap": 1.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          10.5,
+          -10.5
+        ],
+        "total": 72.5,
+        "sideIndex": 0,
+        "spreadGap": 4.5,
+        "totalDirection": "Over",
+        "totalGap": 1.5
+      },
+      "score": [
+        34,
+        40
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401918982": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Coastal Carolina",
+      "East Carolina"
+    ],
+    "projection": {
+      "full": [
+        69,
+        76
+      ],
+      "half": [
+        34,
+        37
+      ],
+      "pace": 69.2,
+      "total": 145,
+      "halfTotal": 71,
+      "margin": 7,
+      "winner": "East Carolina"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        5.5,
+        -5.5
+      ],
+      "total": 146.5,
+      "side": "East Carolina",
+      "sideIndex": 1,
+      "spreadLine": -5.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Under",
+      "totalGap": 1.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          3.5,
+          -3.5
+        ],
+        "total": 68.5,
+        "sideIndex": 0,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 2.5
+      },
+      "score": [
+        34,
+        37
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401911266": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "St. Bonaventure",
+      "Siena"
+    ],
+    "projection": {
+      "full": [
+        79,
+        79
+      ],
+      "half": [
+        37,
+        39
+      ],
+      "pace": 71.9,
+      "total": 158,
+      "halfTotal": 76,
+      "margin": 0,
+      "winner": "Even at displayed precision"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        -2.5,
+        2.5
+      ],
+      "total": 163.5,
+      "side": "Siena",
+      "sideIndex": 1,
+      "spreadLine": 2.5,
+      "spreadGap": 2.5,
+      "totalDirection": "Under",
+      "totalGap": 5.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          -1.5,
+          1.5
+        ],
+        "total": 76.5,
+        "sideIndex": 1,
+        "spreadGap": 3.5,
+        "totalDirection": "Under",
+        "totalGap": 0.5
+      },
+      "score": [
+        37,
+        39
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401911214": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "American University",
+      "George Washington"
+    ],
+    "projection": {
+      "full": [
+        66,
+        79
+      ],
+      "half": [
+        32,
+        37
+      ],
+      "pace": 68.2,
+      "total": 145,
+      "halfTotal": 69,
+      "margin": 13,
+      "winner": "George Washington"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        14.5,
+        -14.5
+      ],
+      "total": 144.5,
+      "side": "American University",
+      "sideIndex": 0,
+      "spreadLine": 14.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    }
+  },
+  "401911045": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Eastern Michigan",
+      "Toledo"
+    ],
+    "projection": {
+      "full": [
+        68,
+        72
+      ],
+      "half": [
+        31,
+        34
+      ],
+      "pace": 67.6,
+      "total": 140,
+      "halfTotal": 65,
+      "margin": 4,
+      "winner": "Toledo"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        3.5,
+        -3.5
+      ],
+      "total": 142.5,
+      "side": "Toledo",
+      "sideIndex": 1,
+      "spreadLine": -3.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Under",
+      "totalGap": 2.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          1.5,
+          -1.5
+        ],
+        "total": 66.5,
+        "sideIndex": 1,
+        "spreadGap": 1.5,
+        "totalDirection": "Under",
+        "totalGap": 1.5
+      },
+      "score": [
+        31,
+        34
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401911044": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Western Michigan",
+      "Massachusetts"
+    ],
+    "projection": {
+      "full": [
+        71,
+        70
+      ],
+      "half": [
+        33,
+        33
+      ],
+      "pace": 68.8,
+      "total": 141,
+      "halfTotal": 66,
+      "margin": 1,
+      "winner": "Western Michigan"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        2.5,
+        -2.5
+      ],
+      "total": 144.5,
+      "side": "Western Michigan",
+      "sideIndex": 0,
+      "spreadLine": 2.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Under",
+      "totalGap": 3.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          1.5,
+          -1.5
+        ],
+        "total": 67.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Under",
+        "totalGap": 1.5
+      },
+      "score": [
+        33,
+        33
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401909548": {
+    "tip": "2026-12-10T00:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Purdue Fort Wayne",
+      "Xavier"
+    ],
+    "projection": {
+      "full": [
+        69,
+        86
+      ],
+      "half": [
+        34,
+        41
+      ],
+      "pace": 70.6,
+      "total": 155,
+      "halfTotal": 75,
+      "margin": 17,
+      "winner": "Xavier"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        27.5,
+        -27.5
+      ],
+      "total": 155.5,
+      "side": "Purdue Fort Wayne",
+      "sideIndex": 0,
+      "spreadLine": 27.5,
+      "spreadGap": 10.5,
+      "totalDirection": "Under",
+      "totalGap": 0.5
+    }
+  },
+  "401925090": {
+    "tip": "2026-12-10T00:30Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "UT Arlington",
+      "Stephen F. Austin"
+    ],
+    "projection": {
+      "full": [
+        72,
+        79
+      ],
+      "half": [
+        35,
+        38
+      ],
+      "pace": 69.2,
+      "total": 151,
+      "halfTotal": 73,
+      "margin": 7,
+      "winner": "Stephen F. Austin"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        6.5,
+        -6.5
+      ],
+      "total": 150.5,
+      "side": "Stephen F. Austin",
+      "sideIndex": 1,
+      "spreadLine": -6.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          3.5,
+          -3.5
+        ],
+        "total": 71.5,
+        "sideIndex": 0,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 1.5
+      },
+      "score": [
+        35,
+        38
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401920745": {
+    "tip": "2026-12-10T00:30Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Campbell",
+      "Davidson"
+    ],
+    "projection": {
+      "full": [
+        68,
+        77
+      ],
+      "half": [
+        33,
+        36
+      ],
+      "pace": 65.5,
+      "total": 145,
+      "halfTotal": 69,
+      "margin": 9,
+      "winner": "Davidson"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        10.5,
+        -10.5
+      ],
+      "total": 143.5,
+      "side": "Campbell",
+      "sideIndex": 0,
+      "spreadLine": 10.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 1.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          5.5,
+          -5.5
+        ],
+        "total": 67.5,
+        "sideIndex": 0,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 1.5
+      },
+      "score": [
+        33,
+        36
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401909530": {
+    "tip": "2026-12-10T00:30Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "New Hampshire",
+      "Marquette"
+    ],
+    "projection": {
+      "full": [
+        55,
+        76
+      ],
+      "half": [
+        27,
+        38
+      ],
+      "pace": 67.2,
+      "total": 131,
+      "halfTotal": 65,
+      "margin": 21,
+      "winner": "Marquette"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        32.5,
+        -32.5
+      ],
+      "total": 135.5,
+      "side": "New Hampshire",
+      "sideIndex": 0,
+      "spreadLine": 32.5,
+      "spreadGap": 11.5,
+      "totalDirection": "Under",
+      "totalGap": 4.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          18.5,
+          -18.5
+        ],
+        "total": 64.5,
+        "sideIndex": 0,
+        "spreadGap": 7.5,
+        "totalDirection": "Over",
+        "totalGap": 0.5
+      },
+      "score": [
+        27,
+        38
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401927384": {
+    "tip": "2026-12-10T01:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Arkansas-Pine Bluff",
+      "Murray State"
+    ],
+    "projection": {
+      "full": [
+        56,
+        91
+      ],
+      "half": [
+        26,
+        45
+      ],
+      "pace": 73.5,
+      "total": 147,
+      "halfTotal": 71,
+      "margin": 35,
+      "winner": "Murray State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        45.5,
+        -45.5
+      ],
+      "total": 162.5,
+      "side": "Arkansas-Pine Bluff",
+      "sideIndex": 0,
+      "spreadLine": 45.5,
+      "spreadGap": 10.5,
+      "totalDirection": "Under",
+      "totalGap": 15.5
+    }
+  },
+  "401909755": {
+    "tip": "2026-12-10T01:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Queens University",
+      "Baylor"
+    ],
+    "projection": {
+      "full": [
+        73,
+        88
+      ],
+      "half": [
+        36,
+        44
+      ],
+      "pace": 70.5,
+      "total": 161,
+      "halfTotal": 80,
+      "margin": 15,
+      "winner": "Baylor"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        25.5,
+        -25.5
+      ],
+      "total": 166.5,
+      "side": "Queens University",
+      "sideIndex": 0,
+      "spreadLine": 25.5,
+      "spreadGap": 10.5,
+      "totalDirection": "Under",
+      "totalGap": 5.5
+    }
+  },
+  "401921886": {
+    "tip": "2026-12-10T01:30Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Michigan State",
+      "Maryland"
+    ],
+    "projection": {
+      "full": [
+        77,
+        75
+      ],
+      "half": [
+        38,
+        37
+      ],
+      "pace": 68.0,
+      "total": 152,
+      "halfTotal": 75,
+      "margin": 2,
+      "winner": "Michigan State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        -3.5,
+        3.5
+      ],
+      "total": 144.5,
+      "side": "Maryland",
+      "sideIndex": 1,
+      "spreadLine": 3.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 7.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          -1.5,
+          1.5
+        ],
+        "total": 67.5,
+        "sideIndex": 1,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 7.5
+      },
+      "score": [
+        38,
+        37
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401921688": {
+    "tip": "2026-12-10T01:30Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Duquesne",
+      "Robert Morris"
+    ],
+    "projection": {
+      "full": [
+        72,
+        66
+      ],
+      "half": [
+        34,
+        32
+      ],
+      "pace": 66.2,
+      "total": 138,
+      "halfTotal": 66,
+      "margin": 6,
+      "winner": "Duquesne"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        -9.5,
+        9.5
+      ],
+      "total": 130.5,
+      "side": "Robert Morris",
+      "sideIndex": 1,
+      "spreadLine": 9.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Over",
+      "totalGap": 7.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          -5.5,
+          5.5
+        ],
+        "total": 61.5,
+        "sideIndex": 1,
+        "spreadGap": 3.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
+      },
+      "score": [
+        34,
+        32
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401929188": {
+    "tip": "2026-12-10T02:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Incarnate Word",
+      "Gonzaga"
+    ],
+    "projection": {
+      "full": [
+        59,
+        88
+      ],
+      "half": [
+        28,
+        42
+      ],
+      "pace": 69.5,
+      "total": 147,
+      "halfTotal": 70,
+      "margin": 29,
+      "winner": "Gonzaga"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        37.5,
+        -37.5
+      ],
+      "total": 150.5,
+      "side": "Incarnate Word",
+      "sideIndex": 0,
+      "spreadLine": 37.5,
+      "spreadGap": 8.5,
+      "totalDirection": "Under",
+      "totalGap": 3.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          20.5,
+          -20.5
+        ],
+        "total": 72.5,
+        "sideIndex": 0,
+        "spreadGap": 6.5,
+        "totalDirection": "Under",
+        "totalGap": 2.5
+      },
+      "score": [
+        28,
+        42
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401909558": {
+    "tip": "2026-12-10T02:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Northeastern",
+      "Boston College"
+    ],
+    "projection": {
+      "full": [
+        69,
+        78
+      ],
+      "half": [
+        33,
+        37
+      ],
+      "pace": 66.2,
+      "total": 147,
+      "halfTotal": 70,
+      "margin": 9,
+      "winner": "Boston College"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        15.5,
+        -15.5
+      ],
+      "total": 141.5,
+      "side": "Northeastern",
+      "sideIndex": 0,
+      "spreadLine": 15.5,
+      "spreadGap": 6.5,
+      "totalDirection": "Over",
+      "totalGap": 5.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          9.5,
+          -9.5
+        ],
+        "total": 66.5,
+        "sideIndex": 0,
+        "spreadGap": 5.5,
+        "totalDirection": "Over",
+        "totalGap": 3.5
+      },
+      "score": [
+        33,
+        37
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401926120": {
+    "tip": "2026-12-10T02:30Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Prairie View A&M",
+      "Pepperdine"
+    ],
+    "projection": {
+      "full": [
+        68,
+        81
+      ],
+      "half": [
+        33,
+        40
+      ],
+      "pace": 68.0,
+      "total": 149,
+      "halfTotal": 73,
+      "margin": 13,
+      "winner": "Pepperdine"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        18.5,
+        -18.5
+      ],
+      "total": 144.5,
+      "side": "Prairie View A&M",
+      "sideIndex": 0,
+      "spreadLine": 18.5,
+      "spreadGap": 5.5,
+      "totalDirection": "Over",
+      "totalGap": 4.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          10.5,
+          -10.5
+        ],
+        "total": 68.5,
+        "sideIndex": 0,
+        "spreadGap": 3.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
+      },
+      "score": [
+        33,
+        40
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401921743": {
+    "tip": "2026-12-10T03:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Utah State",
+      "BYU"
+    ],
+    "projection": {
+      "full": [
+        83,
+        84
+      ],
+      "half": [
+        41,
+        41
+      ],
+      "pace": 70.4,
+      "total": 167,
+      "halfTotal": 82,
+      "margin": 1,
+      "winner": "BYU"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        4.5,
+        -4.5
+      ],
+      "total": 164.5,
+      "side": "Utah State",
+      "sideIndex": 0,
+      "spreadLine": 4.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Over",
+      "totalGap": 2.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          2.5,
+          -2.5
+        ],
+        "total": 77.5,
+        "sideIndex": 0,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
+      },
+      "score": [
+        41,
+        41
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401917564": {
+    "tip": "2026-12-10T03:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "New Mexico State",
+      "Saint Mary's"
+    ],
+    "projection": {
+      "full": [
+        66,
+        82
+      ],
+      "half": [
+        30,
+        39
+      ],
+      "pace": 68.0,
+      "total": 148,
+      "halfTotal": 69,
+      "margin": 16,
+      "winner": "Saint Mary's"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        17.5,
+        -17.5
+      ],
+      "total": 144.5,
+      "side": "New Mexico State",
+      "sideIndex": 0,
+      "spreadLine": 17.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 3.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          10.5,
+          -10.5
+        ],
+        "total": 68.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 0.5
+      },
+      "score": [
+        30,
+        39
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
+  },
+  "401911461": {
+    "tip": "2026-12-10T03:00Z",
+    "captured": "2026-12-09T19:00:00.617878+00:00",
+    "names": [
+      "Loyola Marymount",
+      "Nevada"
+    ],
+    "projection": {
+      "full": [
+        69,
+        79
+      ],
+      "half": [
+        34,
+        37
+      ],
+      "pace": 68.4,
+      "total": 148,
+      "halfTotal": 71,
+      "margin": 10,
+      "winner": "Nevada"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-09T19:00:07.664447+00:00",
+      "spread": [
+        12.5,
+        -12.5
+      ],
+      "total": 147.5,
+      "side": "Loyola Marymount",
+      "sideIndex": 0,
+      "spreadLine": 12.5,
+      "spreadGap": 2.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    },
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-09T19:00:08.609037+00:00",
+        "spread": [
+          7.5,
+          -7.5
+        ],
+        "total": 69.5,
+        "sideIndex": 0,
+        "spreadGap": 4.5,
+        "totalDirection": "Over",
+        "totalGap": 1.5
+      },
+      "score": [
+        34,
+        37
+      ],
+      "projectedAt": "2026-12-09T19:00:00.617878+00:00"
+    }
   }
 }
