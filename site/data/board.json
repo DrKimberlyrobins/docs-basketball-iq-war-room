@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "captured": "2026-12-18T20:33:45.079511+00:00",
+  "captured": "2026-12-18T23:55:24.063807+00:00",
   "ratingSource": "https://barttorvik.com/trank.php?year=2027",
   "scheduleSource": "https://www.cbssports.com/college-basketball/schedule/ALL/20261218/",
   "matchups": [
@@ -4286,8 +4286,11 @@
         }
       ],
       "scouting": null,
-      "state": "In Progress",
-      "final": null
+      "state": "Final",
+      "final": [
+        65,
+        102
+      ]
     },
     {
       "id": "401911235",
@@ -5401,8 +5404,11 @@
         }
       ],
       "scouting": null,
-      "state": "In Progress",
-      "final": null
+      "state": "Final",
+      "final": [
+        50,
+        72
+      ]
     },
     {
       "id": "401911463",
@@ -6484,21 +6490,7 @@
           ]
         }
       ],
-      "projection": {
-        "full": [
-          74,
-          77
-        ],
-        "half": [
-          36,
-          36
-        ],
-        "pace": 69.0,
-        "total": 151,
-        "halfTotal": 72,
-        "margin": 3,
-        "winner": "Nevada"
-      },
+      "projection": null,
       "comparison": [
         {
           "label": "Primary scorers",
@@ -6558,37 +6550,11 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
-        "spread": [
-          4.5,
-          -4.5
-        ],
-        "total": 148.5,
-        "side": "Colorado State",
-        "sideIndex": 0,
-        "spreadLine": 4.5,
-        "spreadGap": 1.5,
-        "totalDirection": "Over",
-        "totalGap": 2.5
-      },
-      "halfMarket": {
-        "provider": "DraftKings",
-        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
-        "spread": [
-          2.5,
-          -2.5
-        ],
-        "total": 70.5,
-        "sideIndex": 0,
-        "spreadGap": 2.5,
-        "totalDirection": "Over",
-        "totalGap": 1.5
-      }
+      "state": "Final",
+      "final": [
+        83,
+        96
+      ]
     },
     {
       "id": "401921828",
@@ -7698,21 +7664,7 @@
           ]
         }
       ],
-      "projection": {
-        "full": [
-          59,
-          88
-        ],
-        "half": [
-          28,
-          42
-        ],
-        "pace": 68.4,
-        "total": 147,
-        "halfTotal": 70,
-        "margin": 29,
-        "winner": "Vanderbilt"
-      },
+      "projection": null,
       "comparison": [
         {
           "label": "Primary scorers",
@@ -7772,37 +7724,8 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
-        "spread": [
-          38.5,
-          -38.5
-        ],
-        "total": 150.5,
-        "side": "Southern Indiana",
-        "sideIndex": 0,
-        "spreadLine": 38.5,
-        "spreadGap": 9.5,
-        "totalDirection": "Under",
-        "totalGap": 3.5
-      },
-      "halfMarket": {
-        "provider": "DraftKings",
-        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
-        "spread": [
-          21.5,
-          -21.5
-        ],
-        "total": 71.5,
-        "sideIndex": 0,
-        "spreadGap": 7.5,
-        "totalDirection": "Under",
-        "totalGap": 1.5
-      }
+      "state": "End of Period",
+      "final": null
     },
     {
       "id": "401916294",
@@ -7821,7 +7744,7 @@
               "pos": "PG",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 28.2,
+              "expected": 31.6,
               "logs": [
                 35,
                 32,
@@ -7849,7 +7772,7 @@
               "pos": "SF",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 24.6,
+              "expected": 27.6,
               "logs": [
                 28,
                 33,
@@ -7877,7 +7800,7 @@
               "pos": "C",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 23.5,
+              "expected": 26.3,
               "logs": [
                 24,
                 30,
@@ -7898,14 +7821,14 @@
               "to": 2.1,
               "blk": 2,
               "stl": 0.9,
-              "tendencies": "Top two in shot volume (9.7/game) \u00b7 Top two in blocks (2/game) \u00b7 Limited recorded assists for expected floor time"
+              "tendencies": "Top two in shot volume (9.7/game) \u00b7 Top two in free-throw volume (4.2/game) \u00b7 Top two in offensive rebounding (1.5/game) \u00b7 Top two in blocks (2/game) \u00b7 Limited recorded assists for expected floor time"
             },
             {
               "name": "Trent Pierce",
               "pos": "PF",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 21.7,
+              "expected": 24.3,
               "logs": [
                 34,
                 23,
@@ -7926,14 +7849,14 @@
               "to": 1.6,
               "blk": 0.5,
               "stl": 2.2,
-              "tendencies": "See box-score profile"
+              "tendencies": "Top two in recorded assists (2.2/game)"
             },
             {
               "name": "Jamier Jones",
               "pos": "SG",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 19.3,
+              "expected": 21.6,
               "logs": [
                 31,
                 12,
@@ -7954,14 +7877,14 @@
               "to": 0.9,
               "blk": 0.3,
               "stl": 0.9,
-              "tendencies": "See box-score profile"
+              "tendencies": "Limited recorded assists for expected floor time"
             },
             {
               "name": "Kennard Davis Jr.",
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 22.1,
+              "expected": 24.8,
               "logs": [
                 17,
                 22,
@@ -7985,39 +7908,11 @@
               "tendencies": "See box-score profile"
             },
             {
-              "name": "Mark Mitchell Jr.",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 21.6,
-              "logs": [
-                26,
-                25,
-                30,
-                23,
-                19
-              ],
-              "gp": 10,
-              "usage": 18.1,
-              "minutes": 23.4,
-              "points": 9.2,
-              "fga": 5.4,
-              "three": 1,
-              "fta": 4.9,
-              "reb": 3.8,
-              "oreb": 1.7,
-              "ast": 3.5,
-              "to": 0.9,
-              "blk": 0.9,
-              "stl": 0.8,
-              "tendencies": "Top two in free-throw volume (4.9/game) \u00b7 Top two in offensive rebounding (1.7/game) \u00b7 Top two in recorded assists (3.5/game)"
-            },
-            {
               "name": "Aidan Chronister",
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 15.2,
+              "expected": 17.0,
               "logs": [
                 null,
                 null,
@@ -8045,7 +7940,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 9.4,
+              "expected": 10.5,
               "logs": [
                 5,
                 8,
@@ -8073,7 +7968,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 7.5,
+              "expected": 8.4,
               "logs": [
                 null,
                 8,
@@ -8101,7 +7996,7 @@
               "pos": "C",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 3.3,
+              "expected": 3.7,
               "logs": [
                 null,
                 2,
@@ -8129,7 +8024,7 @@
               "pos": "F",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 2.1,
+              "expected": 2.4,
               "logs": [
                 null,
                 3,
@@ -8157,7 +8052,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 1.6,
+              "expected": 1.8,
               "logs": [
                 null,
                 2,
@@ -8178,6 +8073,34 @@
               "to": 0,
               "blk": 0,
               "stl": 0,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Mark Mitchell Jr.",
+              "pos": "G",
+              "status": "Out",
+              "role": "Bench / depth",
+              "expected": 0,
+              "logs": [
+                26,
+                25,
+                30,
+                23,
+                19
+              ],
+              "gp": 10,
+              "usage": 18.1,
+              "minutes": 23.4,
+              "points": 9.2,
+              "fga": 5.4,
+              "three": 1,
+              "fta": 4.9,
+              "reb": 3.8,
+              "oreb": 1.7,
+              "ast": 3.5,
+              "to": 0.9,
+              "blk": 0.9,
+              "stl": 0.8,
               "tendencies": "See box-score profile"
             },
             {
@@ -8316,22 +8239,22 @@
             ],
             "ast": [
               {
-                "name": "Mark Mitchell Jr.",
-                "value": 3.5
-              },
-              {
                 "name": "Jason Crowe Jr.",
                 "value": 3.1
+              },
+              {
+                "name": "Trent Pierce",
+                "value": 2.2
               }
             ],
             "expected": [
               {
                 "name": "Jason Crowe Jr.",
-                "value": 28.2
+                "value": 31.6
               },
               {
                 "name": "Toni Bryant",
-                "value": 24.6
+                "value": 27.6
               }
             ],
             "fga": [
@@ -8350,8 +8273,8 @@
                 "value": 5.5
               },
               {
-                "name": "Mark Mitchell Jr.",
-                "value": 4.9
+                "name": "Bryson Tiller",
+                "value": 4.2
               }
             ],
             "oreb": [
@@ -8360,8 +8283,8 @@
                 "value": 1.7
               },
               {
-                "name": "Mark Mitchell Jr.",
-                "value": 1.7
+                "name": "Bryson Tiller",
+                "value": 1.5
               }
             ],
             "blk": [
@@ -8391,7 +8314,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3790",
-            "checked": "2026-12-18T20:33:39.007846+00:00"
+            "checked": "2026-12-18T23:55:18.044100+00:00"
           },
           "lastStarters": [
             "Toni Bryant",
@@ -9012,7 +8935,7 @@
           "alerts": [],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3790",
-            "checked": "2026-12-18T20:33:39.007846+00:00"
+            "checked": "2026-12-18T23:55:18.044100+00:00"
           },
           "lastStarters": [
             "Aiden Sherrell",
@@ -9057,21 +8980,7 @@
           ]
         }
       ],
-      "projection": {
-        "full": [
-          75,
-          83
-        ],
-        "half": [
-          37,
-          41
-        ],
-        "pace": 67.9,
-        "total": 158,
-        "halfTotal": 78,
-        "margin": 8,
-        "winner": "Indiana"
-      },
+      "projection": null,
       "comparison": [
         {
           "label": "Primary scorers",
@@ -9092,7 +9001,7 @@
         {
           "label": "Playmakers",
           "values": [
-            6.6,
+            5.300000000000001,
             6.2
           ],
           "meaning": "Combined per-game averages of the two leaders"
@@ -9100,7 +9009,7 @@
         {
           "label": "Starting five",
           "values": [
-            55.1,
+            61.7,
             60.1
           ],
           "meaning": "Projected scoring contribution only"
@@ -9108,7 +9017,7 @@
         {
           "label": "Bench",
           "values": [
-            24.5,
+            18.3,
             24.3
           ],
           "meaning": "Projected scoring contribution only"
@@ -9131,37 +9040,8 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
-        "spread": [
-          8.5,
-          -8.5
-        ],
-        "total": 149.5,
-        "side": "Missouri",
-        "sideIndex": 0,
-        "spreadLine": 8.5,
-        "spreadGap": 0.5,
-        "totalDirection": "Over",
-        "totalGap": 8.5
-      },
-      "halfMarket": {
-        "provider": "DraftKings",
-        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
-        "spread": [
-          4.5,
-          -4.5
-        ],
-        "total": 70.5,
-        "sideIndex": 0,
-        "spreadGap": 0.5,
-        "totalDirection": "Over",
-        "totalGap": 7.5
-      }
+      "state": "In Progress",
+      "final": null
     },
     {
       "id": "401911353",
@@ -9637,7 +9517,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3788",
-            "checked": "2026-12-18T20:33:38.555129+00:00"
+            "checked": "2026-12-18T23:55:18.231101+00:00"
           },
           "lastStarters": [
             "Blake Barkley",
@@ -10174,7 +10054,7 @@
           "alerts": [],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3788",
-            "checked": "2026-12-18T20:33:38.555129+00:00"
+            "checked": "2026-12-18T23:55:18.231101+00:00"
           },
           "lastStarters": [
             "Alex Condon",
@@ -10219,21 +10099,7 @@
           ]
         }
       ],
-      "projection": {
-        "full": [
-          74,
-          80
-        ],
-        "half": [
-          35,
-          40
-        ],
-        "pace": 68.5,
-        "total": 154,
-        "halfTotal": 75,
-        "margin": 6,
-        "winner": "Florida"
-      },
+      "projection": null,
       "comparison": [
         {
           "label": "Primary scorers",
@@ -10293,37 +10159,8 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
-        "spread": [
-          11.5,
-          -11.5
-        ],
-        "total": 148.5,
-        "side": "Grand Canyon",
-        "sideIndex": 0,
-        "spreadLine": 11.5,
-        "spreadGap": 5.5,
-        "totalDirection": "Over",
-        "totalGap": 5.5
-      },
-      "halfMarket": {
-        "provider": "DraftKings",
-        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
-        "spread": [
-          6.5,
-          -6.5
-        ],
-        "total": 70.5,
-        "sideIndex": 0,
-        "spreadGap": 1.5,
-        "totalDirection": "Over",
-        "totalGap": 4.5
-      }
+      "state": "In Progress",
+      "final": null
     },
     {
       "id": "401911399",
@@ -11429,7 +11266,7 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
+      "state": "Halftime",
       "final": null
     },
     {
@@ -12680,21 +12517,7 @@
           ]
         }
       ],
-      "projection": {
-        "full": [
-          60,
-          73
-        ],
-        "half": [
-          29,
-          35
-        ],
-        "pace": 64.0,
-        "total": 133,
-        "halfTotal": 64,
-        "margin": 13,
-        "winner": "Stony Brook"
-      },
+      "projection": null,
       "comparison": [
         {
           "label": "Primary scorers",
@@ -12754,37 +12577,8 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
-        "spread": [
-          15.5,
-          -15.5
-        ],
-        "total": 127.5,
-        "side": "New Haven",
-        "sideIndex": 0,
-        "spreadLine": 15.5,
-        "spreadGap": 2.5,
-        "totalDirection": "Over",
-        "totalGap": 5.5
-      },
-      "halfMarket": {
-        "provider": "DraftKings",
-        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
-        "spread": [
-          8.5,
-          -8.5
-        ],
-        "total": 60.5,
-        "sideIndex": 0,
-        "spreadGap": 2.5,
-        "totalDirection": "Over",
-        "totalGap": 3.5
-      }
+      "state": "In Progress",
+      "final": null
     },
     {
       "id": "401911284",
@@ -13838,21 +13632,7 @@
           ]
         }
       ],
-      "projection": {
-        "full": [
-          72,
-          74
-        ],
-        "half": [
-          34,
-          36
-        ],
-        "pace": 67.3,
-        "total": 146,
-        "halfTotal": 70,
-        "margin": 2,
-        "winner": "Niagara"
-      },
+      "projection": null,
       "comparison": [
         {
           "label": "Primary scorers",
@@ -13912,37 +13692,8 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
-        "spread": [
-          2.5,
-          -2.5
-        ],
-        "total": 140.5,
-        "side": "Binghamton",
-        "sideIndex": 0,
-        "spreadLine": 2.5,
-        "spreadGap": 0.5,
-        "totalDirection": "Over",
-        "totalGap": 5.5
-      },
-      "halfMarket": {
-        "provider": "DraftKings",
-        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
-        "spread": [
-          1.5,
-          -1.5
-        ],
-        "total": 65.5,
-        "sideIndex": 1,
-        "spreadGap": 0.5,
-        "totalDirection": "Over",
-        "totalGap": 4.5
-      }
+      "state": "In Progress",
+      "final": null
     },
     {
       "id": "401929388",
@@ -16704,7 +16455,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -17268,7 +17020,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -17390,25 +17143,26 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
-          12.5,
-          -12.5
+          11.5,
+          -11.5
         ],
         "total": 138.5,
         "side": "SIU Edwardsville",
         "sideIndex": 0,
-        "spreadLine": 12.5,
-        "spreadGap": 2.5,
+        "spreadLine": 11.5,
+        "spreadGap": 1.5,
         "totalDirection": "Over",
         "totalGap": 1.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           6.5,
           -6.5
@@ -19620,11 +19374,12 @@
             ]
           },
           "alerts": [
-            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback."
+            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3788",
-            "checked": "2026-12-18T20:33:38.555129+00:00"
+            "checked": "2026-12-18T23:55:18.231101+00:00"
           },
           "lastStarters": [
             "Gabe Oldham",
@@ -20187,11 +19942,12 @@
             ]
           },
           "alerts": [
-            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback."
+            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3788",
-            "checked": "2026-12-18T20:33:38.555129+00:00"
+            "checked": "2026-12-18T23:55:18.231101+00:00"
           },
           "lastStarters": [
             "Josh Scovens",
@@ -20312,31 +20068,32 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
-          4.5,
-          -4.5
+          3.5,
+          -3.5
         ],
-        "total": 137.5,
+        "total": 138.5,
         "side": "Davidson",
         "sideIndex": 1,
-        "spreadLine": -4.5,
-        "spreadGap": 0.5,
+        "spreadLine": -3.5,
+        "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 5.5
+        "totalGap": 4.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
-          2.5,
-          -2.5
+          1.5,
+          -1.5
         ],
         "total": 64.5,
-        "sideIndex": 0,
+        "sideIndex": 1,
         "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 3.5
@@ -21539,7 +21296,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -22103,7 +21861,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -22225,9 +21984,10 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           12.5,
           -12.5
@@ -22739,7 +22499,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -23247,7 +23008,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -23369,20 +23131,21 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           4.5,
           -4.5
         ],
-        "total": 133.5,
+        "total": 134.5,
         "side": "Le Moyne",
         "sideIndex": 0,
         "spreadLine": 4.5,
         "spreadGap": 3.5,
         "totalDirection": "Under",
-        "totalGap": 4.5
+        "totalGap": 5.5
       }
     },
     {
@@ -23911,7 +23674,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -24447,7 +24211,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -24569,9 +24334,10 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           -1.5,
           1.5
@@ -24587,16 +24353,16 @@
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           -0.5,
           0.5
         ],
-        "total": 66.5,
+        "total": 67.5,
         "sideIndex": 0,
         "spreadGap": 2.5,
         "totalDirection": "Under",
-        "totalGap": 1.5
+        "totalGap": 2.5
       }
     },
     {
@@ -25097,7 +24863,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -25633,7 +25400,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -25755,25 +25523,26 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           -1.5,
           1.5
         ],
-        "total": 149.5,
+        "total": 148.5,
         "side": "East Carolina",
         "sideIndex": 1,
         "spreadLine": 1.5,
         "spreadGap": 1.5,
         "totalDirection": "Under",
-        "totalGap": 1.5
+        "totalGap": 0.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           -0.5,
           0.5
@@ -26283,7 +26052,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -26791,7 +26561,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -26913,25 +26684,26 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           6.5,
           -6.5
         ],
-        "total": 164.5,
+        "total": 163.5,
         "side": "William & Mary",
         "sideIndex": 0,
         "spreadLine": 6.5,
         "spreadGap": 0.5,
         "totalDirection": "Under",
-        "totalGap": 4.5
+        "totalGap": 3.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           2.5,
           -2.5
@@ -27469,7 +27241,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -28033,7 +27806,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -28155,32 +27929,33 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
-          20.5,
-          -20.5
+          21.5,
+          -21.5
         ],
         "total": 148.5,
         "side": "Georgia State",
         "sideIndex": 0,
-        "spreadLine": 20.5,
-        "spreadGap": 6.5,
+        "spreadLine": 21.5,
+        "spreadGap": 7.5,
         "totalDirection": "Over",
         "totalGap": 3.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
-          11.5,
-          -11.5
+          12.5,
+          -12.5
         ],
         "total": 70.5,
         "sideIndex": 0,
-        "spreadGap": 5.5,
+        "spreadGap": 6.5,
         "totalDirection": "Over",
         "totalGap": 1.5
       }
@@ -31053,11 +30828,12 @@
             ]
           },
           "alerts": [
-            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback."
+            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3788",
-            "checked": "2026-12-18T20:33:38.555129+00:00"
+            "checked": "2026-12-18T23:55:18.231101+00:00"
           },
           "lastStarters": [
             "Isaac Garrett",
@@ -31592,7 +31368,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -31714,17 +31491,18 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
-          7.5,
-          -7.5
+          8.5,
+          -8.5
         ],
         "total": 154.5,
-        "side": "LSU",
-        "sideIndex": 1,
-        "spreadLine": -7.5,
+        "side": "High Point",
+        "sideIndex": 0,
+        "spreadLine": 8.5,
         "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 1.5
@@ -31732,7 +31510,7 @@
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           4.5,
           -4.5
@@ -32270,7 +32048,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -32834,7 +32613,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -32956,20 +32736,21 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           4.5,
           -4.5
         ],
-        "total": 154.5,
+        "total": 153.5,
         "side": "Utah Tech",
         "sideIndex": 0,
         "spreadLine": 4.5,
         "spreadGap": 2.5,
         "totalDirection": "Under",
-        "totalGap": 4.5
+        "totalGap": 3.5
       }
     },
     {
@@ -33470,7 +33251,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -34006,7 +33788,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -34128,25 +33911,26 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
-          7.5,
-          -7.5
+          8.5,
+          -8.5
         ],
         "total": 155.5,
         "side": "Northern Iowa",
         "sideIndex": 0,
-        "spreadLine": 7.5,
-        "spreadGap": 2.5,
+        "spreadLine": 8.5,
+        "spreadGap": 3.5,
         "totalDirection": "Under",
         "totalGap": 0.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           4.5,
           -4.5
@@ -34656,7 +34440,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -35164,7 +34949,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -35286,25 +35072,26 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
-          -2.5,
-          2.5
+          -1.5,
+          1.5
         ],
-        "total": 130.5,
+        "total": 131.5,
         "side": "Belmont",
         "sideIndex": 0,
-        "spreadLine": -2.5,
-        "spreadGap": 3.5,
+        "spreadLine": -1.5,
+        "spreadGap": 4.5,
         "totalDirection": "Over",
-        "totalGap": 1.5
+        "totalGap": 0.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           -0.5,
           0.5
@@ -35842,7 +35629,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -36378,7 +36166,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -36500,9 +36289,10 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           13.5,
           -13.5
@@ -37042,7 +36832,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -37746,7 +37537,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -37868,9 +37660,10 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           10.5,
           -10.5
@@ -37886,7 +37679,7 @@
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           4.5,
           -4.5
@@ -38368,7 +38161,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -38960,7 +38754,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -39082,9 +38877,10 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           19.5,
           -19.5
@@ -40763,7 +40559,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -41327,7 +41124,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -41449,25 +41247,26 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
-          -3.5,
-          3.5
+          -2.5,
+          2.5
         ],
-        "total": 139.5,
+        "total": 140.5,
         "side": "Pepperdine",
         "sideIndex": 0,
-        "spreadLine": -3.5,
-        "spreadGap": 1.5,
+        "spreadLine": -2.5,
+        "spreadGap": 2.5,
         "totalDirection": "Over",
-        "totalGap": 3.5
+        "totalGap": 2.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           -1.5,
           1.5
@@ -41949,7 +41748,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -42485,7 +42285,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -42607,9 +42408,10 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           -29.5,
           29.5
@@ -42625,7 +42427,7 @@
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           -16.5,
           16.5
@@ -43080,11 +42882,12 @@
           },
           "alerts": [
             "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback.",
-            "Hudson Mayes is a game-time decision. Minutes are conditional on playing."
+            "Hudson Mayes is a game-time decision. Minutes are conditional on playing.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3788",
-            "checked": "2026-12-18T20:33:38.555129+00:00"
+            "checked": "2026-12-18T23:55:18.231101+00:00"
           },
           "lastStarters": [
             "Fynn Lastring",
@@ -43675,11 +43478,12 @@
             ]
           },
           "alerts": [
-            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback."
+            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3788",
-            "checked": "2026-12-18T20:33:38.555129+00:00"
+            "checked": "2026-12-18T23:55:18.231101+00:00"
           },
           "lastStarters": [
             "Olivier Rioux",
@@ -43800,9 +43604,10 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           -4.5,
           4.5
@@ -44370,7 +44175,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -44934,7 +44740,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -45056,9 +44863,10 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           21.5,
           -21.5
@@ -45074,7 +44882,7 @@
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           12.5,
           -12.5
@@ -45584,11 +45392,12 @@
             ]
           },
           "alerts": [
-            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback."
+            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3788",
-            "checked": "2026-12-18T20:33:38.555129+00:00"
+            "checked": "2026-12-18T23:55:18.231101+00:00"
           },
           "lastStarters": [
             "Robert Vaihola",
@@ -46152,11 +45961,12 @@
           },
           "alerts": [
             "RotoWire projection differs from the most recent documented starting five.",
-            "Austin Maurer is a game-time decision. Minutes are conditional on playing."
+            "Austin Maurer is a game-time decision. Minutes are conditional on playing.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3788",
-            "checked": "2026-12-18T20:33:38.555129+00:00"
+            "checked": "2026-12-18T23:55:18.231101+00:00"
           },
           "lastStarters": [
             "Aidan Cammann",
@@ -46277,20 +46087,21 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
           11.5,
           -11.5
         ],
-        "total": 143.5,
+        "total": 142.5,
         "side": "San Jos\u00e9 State",
         "sideIndex": 0,
         "spreadLine": 11.5,
         "spreadGap": 4.5,
         "totalDirection": "Over",
-        "totalGap": 3.5
+        "totalGap": 4.5
       }
     },
     {
@@ -46847,7 +46658,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -47439,7 +47251,8 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-18T20:33:37.027014+00:00"
           ],
           "availability": null,
           "lastStarters": [
@@ -47561,25 +47374,26 @@
       "scouting": null,
       "state": "Scheduled",
       "final": null,
+      "ratingsAsOf": "2026-12-18T20:33:37.027014+00:00",
       "market": {
         "provider": "Draft Kings",
-        "observed": "2026-12-18T20:33:53.384047+00:00",
+        "observed": "2026-12-18T23:55:35.805145+00:00",
         "spread": [
-          14.5,
-          -14.5
+          13.5,
+          -13.5
         ],
         "total": 144.5,
         "side": "Southern",
         "sideIndex": 0,
-        "spreadLine": 14.5,
-        "spreadGap": 3.5,
+        "spreadLine": 13.5,
+        "spreadGap": 2.5,
         "totalDirection": "Under",
         "totalGap": 1.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-18T20:33:54.166469+00:00",
+        "observed": "2026-12-18T23:55:36.255011+00:00",
         "spread": [
           7.5,
           -7.5
