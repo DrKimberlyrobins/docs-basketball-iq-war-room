@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "captured": "2026-12-19T10:53:03.256099+00:00",
+  "captured": "2026-12-19T15:55:26.441220+00:00",
   "ratingSource": "https://barttorvik.com/trank.php?year=2027",
   "scheduleSource": "https://www.cbssports.com/college-basketball/schedule/ALL/20261219/",
   "matchups": [
@@ -47,7 +47,7 @@
             {
               "name": "Tyran Stokes",
               "pos": "PF",
-              "status": "Game-time decision",
+              "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 28.6,
               "logs": [
@@ -131,7 +131,7 @@
             {
               "name": "Trey Kaufman-Renn",
               "pos": "C",
-              "status": "Game-time decision",
+              "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 25.5,
               "logs": [
@@ -586,13 +586,11 @@
             ]
           },
           "alerts": [
-            "Tyran Stokes is a game-time decision. Minutes are conditional on playing.",
-            "Trey Kaufman-Renn is a game-time decision. Minutes are conditional on playing.",
             "Christian Reeves is a game-time decision. Minutes are conditional on playing."
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3794",
-            "checked": "2026-12-19T10:52:43.823910+00:00"
+            "checked": "2026-12-19T15:55:12.282779+00:00"
           },
           "lastStarters": [
             "Trey Kaufman-Renn",
@@ -1132,7 +1130,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3794",
-            "checked": "2026-12-19T10:52:43.823910+00:00"
+            "checked": "2026-12-19T15:55:12.282779+00:00"
           },
           "lastStarters": [
             "Andrija Jelavic",
@@ -1367,7 +1365,7 @@
             {
               "name": "Mihailo Petrovic",
               "pos": "PG",
-              "status": "Game-time decision",
+              "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 12.7,
               "logs": [
@@ -1767,7 +1765,6 @@
           },
           "alerts": [
             "RotoWire projection differs from the most recent documented starting five.",
-            "Mihailo Petrovic is a game-time decision. Minutes are conditional on playing.",
             "Darien Moore Jr. is a game-time decision. Minutes are conditional on playing.",
             "Del Jones is a game-time decision. Minutes are conditional on playing.",
             "Theo Airhienbuwa is a game-time decision. Minutes are conditional on playing.",
@@ -1775,7 +1772,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Devin Williams",
@@ -2371,7 +2368,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Josiah Parker",
@@ -2495,7 +2492,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           2.5,
           -2.5
@@ -2511,16 +2508,16 @@
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           1.5,
           -1.5
         ],
-        "total": 66.5,
+        "total": 67.5,
         "sideIndex": 1,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 5.5
+        "totalGap": 4.5
       }
     },
     {
@@ -3768,18 +3765,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           8.5,
           -8.5
         ],
-        "total": 138.5,
+        "total": 141.5,
         "side": "Chicago State",
         "sideIndex": 0,
         "spreadLine": 8.5,
         "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 4.5
+        "totalGap": 1.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          4.5,
+          -4.5
+        ],
+        "total": 65.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 3.5
       }
     },
     {
@@ -4943,29 +4954,29 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          15.5,
-          -15.5
+          14.5,
+          -14.5
         ],
         "total": 133.5,
         "side": "St. Bonaventure",
         "sideIndex": 1,
-        "spreadLine": -15.5,
-        "spreadGap": 0.5,
+        "spreadLine": -14.5,
+        "spreadGap": 1.5,
         "totalDirection": "Over",
         "totalGap": 4.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
-          9.5,
-          -9.5
+          8.5,
+          -8.5
         ],
         "total": 63.5,
-        "sideIndex": 0,
+        "sideIndex": 1,
         "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 1.5
@@ -6132,32 +6143,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          3.5,
-          -3.5
+          4.5,
+          -4.5
         ],
-        "total": 143.5,
+        "total": 142.5,
         "side": "Syracuse",
         "sideIndex": 0,
-        "spreadLine": 3.5,
-        "spreadGap": 3.5,
+        "spreadLine": 4.5,
+        "spreadGap": 4.5,
         "totalDirection": "Over",
-        "totalGap": 2.5
+        "totalGap": 3.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
-          1.5,
-          -1.5
+          2.5,
+          -2.5
         ],
-        "total": 66.5,
+        "total": 67.5,
         "sideIndex": 0,
-        "spreadGap": 0.5,
+        "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 4.5
+        "totalGap": 3.5
       }
     },
     {
@@ -8020,31 +8031,31 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          -15.5,
-          15.5
+          -16.5,
+          16.5
         ],
         "total": 154.5,
         "side": "Indiana State",
         "sideIndex": 1,
-        "spreadLine": 15.5,
-        "spreadGap": 1.5,
+        "spreadLine": 16.5,
+        "spreadGap": 2.5,
         "totalDirection": "Under",
         "totalGap": 4.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
-          -8.5,
-          8.5
+          -9.5,
+          9.5
         ],
-        "total": 72.5,
+        "total": 73.5,
         "sideIndex": 1,
-        "spreadGap": 1.5,
-        "totalDirection": "Over",
+        "spreadGap": 2.5,
+        "totalDirection": "Under",
         "totalGap": 0.5
       }
     },
@@ -9377,18 +9388,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          8.5,
-          -8.5
+          7.5,
+          -7.5
         ],
         "total": 152.5,
         "side": "Pennsylvania",
         "sideIndex": 1,
-        "spreadLine": -8.5,
-        "spreadGap": 3.5,
+        "spreadLine": -7.5,
+        "spreadGap": 4.5,
         "totalDirection": "Under",
         "totalGap": 4.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          4.5,
+          -4.5
+        ],
+        "total": 71.5,
+        "sideIndex": 1,
+        "spreadGap": 3.5,
+        "totalDirection": "Under",
+        "totalGap": 1.5
       }
     },
     {
@@ -10524,23 +10549,23 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           -3.5,
           3.5
         ],
-        "total": 148.5,
+        "total": 147.5,
         "side": "Northeastern",
         "sideIndex": 1,
         "spreadLine": 3.5,
         "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 3.5
+        "totalGap": 4.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           -1.5,
           1.5
@@ -11054,7 +11079,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Juan Fernandez",
@@ -11652,7 +11677,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Tomislav Buljan",
@@ -11776,30 +11801,30 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          5.5,
-          -5.5
+          4.5,
+          -4.5
         ],
         "total": 139.5,
         "side": "South Carolina",
         "sideIndex": 0,
-        "spreadLine": 5.5,
-        "spreadGap": 3.5,
+        "spreadLine": 4.5,
+        "spreadGap": 2.5,
         "totalDirection": "Over",
         "totalGap": 6.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
-          3.5,
-          -3.5
+          2.5,
+          -2.5
         ],
         "total": 65.5,
         "sideIndex": 0,
-        "spreadGap": 4.5,
+        "spreadGap": 3.5,
         "totalDirection": "Over",
         "totalGap": 5.5
       }
@@ -13077,18 +13102,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          -13.5,
-          13.5
+          -14.5,
+          14.5
         ],
         "total": 162.5,
         "side": "The Citadel",
         "sideIndex": 1,
-        "spreadLine": 13.5,
-        "spreadGap": 1.5,
+        "spreadLine": 14.5,
+        "spreadGap": 2.5,
         "totalDirection": "Over",
         "totalGap": 1.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          -8.5,
+          8.5
+        ],
+        "total": 76.5,
+        "sideIndex": 1,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
       }
     },
     {
@@ -14280,18 +14319,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           13.5,
           -13.5
         ],
-        "total": 143.5,
+        "total": 142.5,
         "side": "Stonehill",
         "sideIndex": 0,
         "spreadLine": 13.5,
         "spreadGap": 4.5,
         "totalDirection": "Under",
-        "totalGap": 6.5
+        "totalGap": 5.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          7.5,
+          -7.5
+        ],
+        "total": 68.5,
+        "sideIndex": 0,
+        "spreadGap": 5.5,
+        "totalDirection": "Under",
+        "totalGap": 2.5
       }
     },
     {
@@ -16486,23 +16539,23 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          24.5,
-          -24.5
+          23.5,
+          -23.5
         ],
         "total": 139.5,
         "side": "Eastern Michigan",
         "sideIndex": 0,
-        "spreadLine": 24.5,
-        "spreadGap": 6.5,
+        "spreadLine": 23.5,
+        "spreadGap": 5.5,
         "totalDirection": "Over",
         "totalGap": 4.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           13.5,
           -13.5
@@ -18374,16 +18427,30 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           1.5,
           -1.5
         ],
-        "total": 152.5,
+        "total": 151.5,
         "side": "Wright State",
         "sideIndex": 0,
         "spreadLine": 1.5,
         "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 5.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          -0.5,
+          0.5
+        ],
+        "total": 71.5,
+        "sideIndex": 1,
+        "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 4.5
       }
@@ -19661,16 +19728,16 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          14.5,
-          -14.5
+          13.5,
+          -13.5
         ],
         "total": 126.5,
         "side": "Hampton",
         "sideIndex": 1,
-        "spreadLine": -14.5,
-        "spreadGap": 1.5,
+        "spreadLine": -13.5,
+        "spreadGap": 2.5,
         "totalDirection": "Under",
         "totalGap": 0.5
       }
@@ -20920,17 +20987,17 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           3.5,
           -3.5
         ],
-        "total": 146.5,
+        "total": 147.5,
         "side": "Tarleton State",
         "sideIndex": 0,
         "spreadLine": 3.5,
         "spreadGap": 0.5,
-        "totalDirection": "Over",
+        "totalDirection": "Under",
         "totalGap": 0.5
       }
     },
@@ -22067,7 +22134,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           10.5,
           -10.5
@@ -23382,18 +23449,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           -4.5,
           4.5
         ],
-        "total": 134.5,
+        "total": 133.5,
         "side": "Presbyterian",
         "sideIndex": 0,
         "spreadLine": -4.5,
         "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 7.5
+        "totalGap": 8.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          -1.5,
+          1.5
+        ],
+        "total": 63.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 3.5
       }
     },
     {
@@ -24557,7 +24638,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           23.5,
           -23.5
@@ -25788,18 +25869,18 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           9.5,
           -9.5
         ],
-        "total": 164.5,
+        "total": 163.5,
         "side": "Kennesaw State",
         "sideIndex": 0,
         "spreadLine": 9.5,
         "spreadGap": 1.5,
         "totalDirection": "Under",
-        "totalGap": 8.5
+        "totalGap": 7.5
       }
     },
     {
@@ -26963,18 +27044,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          -2.5,
-          2.5
+          -1.5,
+          1.5
         ],
         "total": 150.5,
         "side": "Stetson",
         "sideIndex": 1,
-        "spreadLine": 2.5,
-        "spreadGap": 3.5,
+        "spreadLine": 1.5,
+        "spreadGap": 2.5,
         "totalDirection": "Over",
         "totalGap": 2.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          -0.5,
+          0.5
+        ],
+        "total": 72.5,
+        "sideIndex": 1,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 1.5
       }
     },
     {
@@ -28222,7 +28317,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           4.5,
           -4.5
@@ -28234,6 +28329,20 @@
         "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 1.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          2.5,
+          -2.5
+        ],
+        "total": 71.5,
+        "sideIndex": 0,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 2.5
       }
     },
     {
@@ -29425,18 +29534,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           3.5,
           -3.5
         ],
-        "total": 159.5,
+        "total": 158.5,
         "side": "Chattanooga",
         "sideIndex": 1,
         "spreadLine": -3.5,
         "spreadGap": 2.5,
         "totalDirection": "Under",
-        "totalGap": 1.5
+        "totalGap": 0.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          2.5,
+          -2.5
+        ],
+        "total": 75.5,
+        "sideIndex": 1,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 0.5
       }
     },
     {
@@ -30628,7 +30751,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           5.5,
           -5.5
@@ -30644,16 +30767,16 @@
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           2.5,
           -2.5
         ],
-        "total": 72.5,
+        "total": 73.5,
         "sideIndex": 1,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 2.5
+        "totalGap": 1.5
       }
     },
     {
@@ -31845,18 +31968,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          9.5,
-          -9.5
+          8.5,
+          -8.5
         ],
         "total": 150.5,
-        "side": "Bowling Green",
-        "sideIndex": 0,
-        "spreadLine": 9.5,
+        "side": "Akron",
+        "sideIndex": 1,
+        "spreadLine": -8.5,
         "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 0.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          4.5,
+          -4.5
+        ],
+        "total": 70.5,
+        "sideIndex": 1,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 2.5
       }
     },
     {
@@ -33048,18 +33185,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           20.5,
           -20.5
         ],
-        "total": 145.5,
+        "total": 146.5,
         "side": "Texas Southern",
         "sideIndex": 0,
         "spreadLine": 20.5,
         "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 1.5
+        "totalGap": 0.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          12.5,
+          -12.5
+        ],
+        "total": 69.5,
+        "sideIndex": 0,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 2.5
       }
     },
     {
@@ -34821,7 +34972,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Maximo Adams",
@@ -35361,7 +35512,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Ousmane N'Diaye",
@@ -35485,7 +35636,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           1.5,
           -1.5
@@ -35501,7 +35652,7 @@
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           0.5,
           -0.5
@@ -37957,18 +38108,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           13.5,
           -13.5
         ],
-        "total": 162.5,
+        "total": 163.5,
         "side": "Morgan State",
         "sideIndex": 0,
         "spreadLine": 13.5,
         "spreadGap": 0.5,
         "totalDirection": "Under",
-        "totalGap": 7.5
+        "totalGap": 8.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          7.5,
+          -7.5
+        ],
+        "total": 77.5,
+        "sideIndex": 0,
+        "spreadGap": 2.5,
+        "totalDirection": "Under",
+        "totalGap": 2.5
       }
     },
     {
@@ -39188,7 +39353,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           -1.5,
           1.5
@@ -39200,6 +39365,20 @@
         "spreadGap": 0.5,
         "totalDirection": "Under",
         "totalGap": 3.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          -0.5,
+          0.5
+        ],
+        "total": 69.5,
+        "sideIndex": 0,
+        "spreadGap": 0.5,
+        "totalDirection": "Under",
+        "totalGap": 0.5
       }
     },
     {
@@ -41646,18 +41825,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           13.5,
           -13.5
         ],
-        "total": 137.5,
+        "total": 135.5,
         "side": "Eastern Illinois",
         "sideIndex": 0,
         "spreadLine": 13.5,
         "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 10.5
+        "totalGap": 12.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          7.5,
+          -7.5
+        ],
+        "total": 63.5,
+        "sideIndex": 0,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 5.5
       }
     },
     {
@@ -42162,7 +42355,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Lazar Djokovic",
@@ -42701,7 +42894,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Thomas Bassong",
@@ -42825,18 +43018,18 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           -1.5,
           1.5
         ],
-        "total": 144.5,
+        "total": 146.5,
         "side": "Mississippi State",
         "sideIndex": 1,
         "spreadLine": 1.5,
         "spreadGap": 2.5,
         "totalDirection": "Over",
-        "totalGap": 4.5
+        "totalGap": 2.5
       }
     },
     {
@@ -43888,18 +44081,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          6.5,
-          -6.5
+          5.5,
+          -5.5
         ],
-        "total": 142.5,
-        "side": "Bellarmine",
-        "sideIndex": 0,
-        "spreadLine": 6.5,
+        "total": 141.5,
+        "side": "Austin Peay",
+        "sideIndex": 1,
+        "spreadLine": -5.5,
         "spreadGap": 0.5,
-        "totalDirection": "Under",
+        "totalDirection": "Over",
         "totalGap": 0.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          2.5,
+          -2.5
+        ],
+        "total": 66.5,
+        "sideIndex": 1,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 2.5
       }
     },
     {
@@ -45119,18 +45326,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           -3.5,
           3.5
         ],
-        "total": 152.5,
+        "total": 150.5,
         "side": "James Madison",
         "sideIndex": 0,
         "spreadLine": -3.5,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 1.5
+        "totalGap": 3.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          -1.5,
+          1.5
+        ],
+        "total": 70.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
       }
     },
     {
@@ -46322,23 +46543,23 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           13.5,
           -13.5
         ],
-        "total": 177.5,
+        "total": 178.5,
         "side": "Arkansas State",
         "sideIndex": 1,
         "spreadLine": -13.5,
         "spreadGap": 0.5,
         "totalDirection": "Under",
-        "totalGap": 17.5
+        "totalGap": 18.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           7.5,
           -7.5
@@ -47567,23 +47788,23 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          -8.5,
-          8.5
+          -7.5,
+          7.5
         ],
         "total": 163.5,
         "side": "Georgia Tech",
         "sideIndex": 1,
-        "spreadLine": 8.5,
-        "spreadGap": 2.5,
+        "spreadLine": 7.5,
+        "spreadGap": 1.5,
         "totalDirection": "Under",
         "totalGap": 5.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           -4.5,
           4.5
@@ -48756,7 +48977,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           13.5,
           -13.5
@@ -50043,7 +50264,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           5.5,
           -5.5
@@ -50055,6 +50276,20 @@
         "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 2.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          3.5,
+          -3.5
+        ],
+        "total": 60.5,
+        "sideIndex": 0,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
       }
     },
     {
@@ -50589,7 +50824,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Jaden Toombs",
@@ -51129,7 +51364,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Jackson Kiss",
@@ -51253,23 +51488,23 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          -7.5,
-          7.5
+          -6.5,
+          6.5
         ],
-        "total": 155.5,
+        "total": 156.5,
         "side": "UNLV",
         "sideIndex": 1,
-        "spreadLine": 7.5,
-        "spreadGap": 1.5,
+        "spreadLine": 6.5,
+        "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 2.5
+        "totalGap": 1.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           -3.5,
           3.5
@@ -51298,7 +51533,7 @@
               "pos": "PG",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 28.6,
+              "expected": 31.0,
               "logs": [
                 23,
                 26,
@@ -51319,14 +51554,14 @@
               "to": 3.4,
               "blk": 0,
               "stl": 2.6,
-              "tendencies": "Top two in shot volume (14.7/game) \u00b7 Top two in recorded assists (5.8/game) \u00b7 Top two in three-point attempts (6.5/game)"
+              "tendencies": "Top two in shot volume (14.7/game) \u00b7 Top two in free-throw volume (4.6/game) \u00b7 Top two in recorded assists (5.8/game) \u00b7 Top two in three-point attempts (6.5/game)"
             },
             {
               "name": "Brenen Lorient",
               "pos": "PF",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 25.6,
+              "expected": 27.7,
               "logs": [
                 25,
                 30,
@@ -51350,11 +51585,39 @@
               "tendencies": "Top two in offensive rebounding (2.2/game) \u00b7 Top two in recorded assists (2.5/game) \u00b7 Top two in blocks (1/game)"
             },
             {
+              "name": "Joson Sanon",
+              "pos": "SG",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 25.7,
+              "logs": [
+                19,
+                23,
+                22,
+                28,
+                32
+              ],
+              "gp": 12,
+              "usage": 15.8,
+              "minutes": 21.7,
+              "points": 8.2,
+              "fga": 6.2,
+              "three": 4.7,
+              "fta": 0.8,
+              "reb": 3.1,
+              "oreb": 0.8,
+              "ast": 0.1,
+              "to": 0,
+              "blk": 0.1,
+              "stl": 0.5,
+              "tendencies": "Top two in shot volume (6.2/game) \u00b7 Top two in three-point attempts (4.7/game) \u00b7 Limited recorded assists for expected floor time"
+            },
+            {
               "name": "Seydou Traore",
               "pos": "SF",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 20.5,
+              "expected": 22.2,
               "logs": [
                 16,
                 18,
@@ -51382,7 +51645,7 @@
               "pos": "C",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 18.8,
+              "expected": 20.4,
               "logs": [
                 13,
                 21,
@@ -51403,70 +51666,14 @@
               "to": 0.7,
               "blk": 1.2,
               "stl": 0.9,
-              "tendencies": "Top two in blocks (1.2/game)"
-            },
-            {
-              "name": "Finley Bizjack",
-              "pos": "SG",
-              "status": "Game-time decision",
-              "role": "Projected starter",
-              "expected": 15.2,
-              "logs": [
-                26,
-                31,
-                17,
-                null,
-                null
-              ],
-              "gp": 10,
-              "usage": 22.6,
-              "minutes": 26.7,
-              "points": 12.3,
-              "fga": 8.9,
-              "three": 5.2,
-              "fta": 4.8,
-              "reb": 2.7,
-              "oreb": 0.3,
-              "ast": 2,
-              "to": 0.7,
-              "blk": 0,
-              "stl": 0.5,
-              "tendencies": "Top two in shot volume (8.9/game) \u00b7 Top two in free-throw volume (4.8/game) \u00b7 Top two in three-point attempts (5.2/game)"
-            },
-            {
-              "name": "Joson Sanon",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 23.7,
-              "logs": [
-                19,
-                23,
-                22,
-                28,
-                32
-              ],
-              "gp": 12,
-              "usage": 15.8,
-              "minutes": 21.7,
-              "points": 8.2,
-              "fga": 6.2,
-              "three": 4.7,
-              "fta": 0.8,
-              "reb": 3.1,
-              "oreb": 0.8,
-              "ast": 0.1,
-              "to": 0,
-              "blk": 0.1,
-              "stl": 0.5,
-              "tendencies": "Limited recorded assists for expected floor time"
+              "tendencies": "Top two in blocks (1.2/game) \u00b7 Limited recorded assists for expected floor time"
             },
             {
               "name": "Martin Somerville",
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 22.8,
+              "expected": 24.7,
               "logs": [
                 21,
                 23,
@@ -51494,7 +51701,7 @@
               "pos": "F",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 20.5,
+              "expected": 22.2,
               "logs": [
                 19,
                 25,
@@ -51522,7 +51729,7 @@
               "pos": "C",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 13.2,
+              "expected": 14.3,
               "logs": [
                 17,
                 3,
@@ -51550,7 +51757,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 5.0,
+              "expected": 5.4,
               "logs": [
                 6,
                 null,
@@ -51578,7 +51785,7 @@
               "pos": "C",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 1.9,
+              "expected": 2.1,
               "logs": [
                 4,
                 null,
@@ -51606,7 +51813,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 1.4,
+              "expected": 1.5,
               "logs": [
                 4,
                 null,
@@ -51634,7 +51841,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 1.4,
+              "expected": 1.5,
               "logs": [
                 4,
                 null,
@@ -51662,7 +51869,7 @@
               "pos": "F",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 1.2,
+              "expected": 1.3,
               "logs": [
                 3,
                 null,
@@ -51683,6 +51890,34 @@
               "to": 0.6,
               "blk": 0,
               "stl": 0,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Finley Bizjack",
+              "pos": "G",
+              "status": "Out",
+              "role": "Bench / depth",
+              "expected": 0,
+              "logs": [
+                26,
+                31,
+                17,
+                null,
+                null
+              ],
+              "gp": 10,
+              "usage": 22.6,
+              "minutes": 26.7,
+              "points": 12.3,
+              "fga": 8.9,
+              "three": 5.2,
+              "fta": 4.8,
+              "reb": 2.7,
+              "oreb": 0.3,
+              "ast": 2,
+              "to": 0.7,
+              "blk": 0,
+              "stl": 0.5,
               "tendencies": "See box-score profile"
             },
             {
@@ -51721,8 +51956,8 @@
                 "value": 17.6
               },
               {
-                "name": "Finley Bizjack",
-                "value": 12.3
+                "name": "Mouhamed Sylla",
+                "value": 9
               }
             ],
             "reb": [
@@ -51748,11 +51983,11 @@
             "expected": [
               {
                 "name": "Miles Sadler",
-                "value": 28.6
+                "value": 31.0
               },
               {
                 "name": "Brenen Lorient",
-                "value": 25.6
+                "value": 27.7
               }
             ],
             "fga": [
@@ -51761,18 +51996,18 @@
                 "value": 14.7
               },
               {
-                "name": "Finley Bizjack",
-                "value": 8.9
+                "name": "Joson Sanon",
+                "value": 6.2
               }
             ],
             "fta": [
               {
-                "name": "Finley Bizjack",
-                "value": 4.8
-              },
-              {
                 "name": "Javan Buchanan",
                 "value": 4.7
+              },
+              {
+                "name": "Miles Sadler",
+                "value": 4.6
               }
             ],
             "oreb": [
@@ -51801,19 +52036,17 @@
                 "value": 6.5
               },
               {
-                "name": "Finley Bizjack",
-                "value": 5.2
+                "name": "Joson Sanon",
+                "value": 4.7
               }
             ]
           },
           "alerts": [
-            "RotoWire projection differs from the most recent documented starting five.",
-            "Finley Bizjack is a game-time decision. Minutes are conditional on playing.",
             "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Brenen Lorient",
@@ -52382,7 +52615,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Gallagher Placide",
@@ -52429,7 +52662,7 @@
       ],
       "projection": {
         "full": [
-          78,
+          77,
           73
         ],
         "half": [
@@ -52437,16 +52670,16 @@
           36
         ],
         "pace": 67.2,
-        "total": 151,
+        "total": 150,
         "halfTotal": 74,
-        "margin": 5,
+        "margin": 4,
         "winner": "West Virginia"
       },
       "comparison": [
         {
           "label": "Primary scorers",
           "values": [
-            29.900000000000002,
+            26.6,
             32.9
           ],
           "meaning": "Combined per-game averages of the two leaders"
@@ -52470,7 +52703,7 @@
         {
           "label": "Starting five",
           "values": [
-            47.8,
+            53.9,
             null
           ],
           "meaning": "Projected scoring contribution only"
@@ -52478,7 +52711,7 @@
         {
           "label": "Bench",
           "values": [
-            29.0,
+            21.7,
             22.8
           ],
           "meaning": "Projected scoring contribution only"
@@ -52506,7 +52739,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           -6.5,
           6.5
@@ -52515,9 +52748,9 @@
         "side": "Wake Forest",
         "sideIndex": 1,
         "spreadLine": 6.5,
-        "spreadGap": 1.5,
+        "spreadGap": 2.5,
         "totalDirection": "Over",
-        "totalGap": 9.5
+        "totalGap": 8.5
       }
     },
     {
@@ -55951,18 +56184,18 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          -5.5,
-          5.5
+          -6.5,
+          6.5
         ],
-        "total": 168.5,
+        "total": 165.5,
         "side": "North Alabama",
         "sideIndex": 1,
-        "spreadLine": 5.5,
-        "spreadGap": 2.5,
+        "spreadLine": 6.5,
+        "spreadGap": 3.5,
         "totalDirection": "Under",
-        "totalGap": 5.5
+        "totalGap": 2.5
       }
     },
     {
@@ -56496,7 +56729,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Will Garlock",
@@ -57063,7 +57296,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Adam Olsen",
@@ -57187,32 +57420,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           6.5,
           -6.5
         ],
-        "total": 145.5,
+        "total": 144.5,
         "side": "Auburn",
         "sideIndex": 1,
         "spreadLine": -6.5,
         "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 2.5
+        "totalGap": 3.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           3.5,
           -3.5
         ],
-        "total": 68.5,
+        "total": 67.5,
         "sideIndex": 1,
         "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 2.5
+        "totalGap": 3.5
       }
     },
     {
@@ -58376,7 +58609,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           -2.5,
           2.5
@@ -60834,18 +61067,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          6.5,
-          -6.5
+          4.5,
+          -4.5
         ],
-        "total": 149.5,
+        "total": 151.5,
         "side": "Furman",
         "sideIndex": 1,
-        "spreadLine": -6.5,
+        "spreadLine": -4.5,
+        "spreadGap": 2.5,
+        "totalDirection": "Over",
+        "totalGap": 3.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          2.5,
+          -2.5
+        ],
+        "total": 70.5,
+        "sideIndex": 1,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 5.5
+        "totalGap": 4.5
       }
     },
     {
@@ -63096,32 +63343,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          34.5,
-          -34.5
+          33.5,
+          -33.5
         ],
         "total": 146.5,
         "side": "Quinnipiac",
         "sideIndex": 0,
-        "spreadLine": 34.5,
-        "spreadGap": 8.5,
+        "spreadLine": 33.5,
+        "spreadGap": 7.5,
         "totalDirection": "Over",
         "totalGap": 3.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
-          18.5,
-          -18.5
+          19.5,
+          -19.5
         ],
-        "total": 70.5,
+        "total": 69.5,
         "sideIndex": 0,
-        "spreadGap": 4.5,
+        "spreadGap": 5.5,
         "totalDirection": "Over",
-        "totalGap": 1.5
+        "totalGap": 2.5
       }
     },
     {
@@ -64257,23 +64504,23 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           27.5,
           -27.5
         ],
-        "total": 149.5,
+        "total": 150.5,
         "side": "Jacksonville",
         "sideIndex": 0,
         "spreadLine": 27.5,
         "spreadGap": 8.5,
         "totalDirection": "Over",
-        "totalGap": 1.5
+        "totalGap": 0.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           16.5,
           -16.5
@@ -68931,7 +69178,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           5.5,
           -5.5
@@ -69475,7 +69722,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3792",
-            "checked": "2026-12-19T10:52:43.838783+00:00"
+            "checked": "2026-12-19T15:55:12.453779+00:00"
           },
           "lastStarters": [
             "Miles Heide",
@@ -70136,23 +70383,23 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          -1.5,
-          1.5
+          -2.5,
+          2.5
         ],
-        "total": 154.5,
+        "total": 152.5,
         "side": "Virginia Tech",
         "sideIndex": 0,
-        "spreadLine": -1.5,
-        "spreadGap": 1.5,
+        "spreadLine": -2.5,
+        "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 4.5
+        "totalGap": 6.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           -0.5,
           0.5
@@ -71325,1221 +71572,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          5.5,
-          -5.5
+          6.5,
+          -6.5
         ],
         "total": 154.5,
-        "side": "Fresno State",
-        "sideIndex": 1,
-        "spreadLine": -5.5,
+        "side": "Sacramento State",
+        "sideIndex": 0,
+        "spreadLine": 6.5,
         "spreadGap": 0.5,
         "totalDirection": "Under",
         "totalGap": 2.5
-      }
-    },
-    {
-      "id": "401911956",
-      "tip": "2026-12-19T21:30Z",
-      "venue": "Mitchell Center",
-      "neutral": false,
-      "source": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911956",
-      "teams": [
-        {
-          "name": "Old Dominion",
-          "id": "295",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
-          "players": [
-            {
-              "name": "Zacch Wiggins",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 34.0,
-              "logs": [
-                34,
-                27,
-                38,
-                39,
-                37
-              ],
-              "gp": 12,
-              "usage": 24.1,
-              "minutes": 33.3,
-              "points": 14.8,
-              "fga": 10.6,
-              "three": 3,
-              "fta": 4.3,
-              "reb": 4.6,
-              "oreb": 1.1,
-              "ast": 2.8,
-              "to": 2.1,
-              "blk": 0.6,
-              "stl": 0.9,
-              "tendencies": "Top two in shot volume (10.6/game) \u00b7 Top two in free-throw volume (4.3/game) \u00b7 Top two in recorded assists (2.8/game) \u00b7 Top two in blocks (0.6/game)"
-            },
-            {
-              "name": "Bubu Benjamin",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 32.5,
-              "logs": [
-                34,
-                32,
-                37,
-                40,
-                34
-              ],
-              "gp": 12,
-              "usage": 20.4,
-              "minutes": 28.2,
-              "points": 10.3,
-              "fga": 8,
-              "three": 4.2,
-              "fta": 1.9,
-              "reb": 3,
-              "oreb": 0.2,
-              "ast": 1.2,
-              "to": 1.5,
-              "blk": 0.3,
-              "stl": 1,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Jared Turner",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 30.9,
-              "logs": [
-                32,
-                35,
-                24,
-                42,
-                32
-              ],
-              "gp": 12,
-              "usage": 11.8,
-              "minutes": 27.9,
-              "points": 7.2,
-              "fga": 5.3,
-              "three": 4.8,
-              "fta": 0.2,
-              "reb": 5.4,
-              "oreb": 0.9,
-              "ast": 0.4,
-              "to": 0.5,
-              "blk": 0.6,
-              "stl": 0.6,
-              "tendencies": "Top two in three-point attempts (4.8/game) \u00b7 Limited recorded assists for expected floor time"
-            },
-            {
-              "name": "Adante' Holiman",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 27.5,
-              "logs": [
-                30,
-                27,
-                27,
-                29,
-                29
-              ],
-              "gp": 12,
-              "usage": 26.0,
-              "minutes": 26.8,
-              "points": 12.7,
-              "fga": 9.2,
-              "three": 5.8,
-              "fta": 3.6,
-              "reb": 0.8,
-              "oreb": 0.1,
-              "ast": 1.8,
-              "to": 1.8,
-              "blk": 0,
-              "stl": 1,
-              "tendencies": "Top two in shot volume (9.2/game) \u00b7 Top two in free-throw volume (3.6/game) \u00b7 Top two in three-point attempts (5.8/game)"
-            },
-            {
-              "name": "Kylan Howze",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 22.5,
-              "logs": [
-                30,
-                35,
-                28,
-                11,
-                14
-              ],
-              "gp": 12,
-              "usage": 15.6,
-              "minutes": 21.1,
-              "points": 7.1,
-              "fga": 3.7,
-              "three": 0.2,
-              "fta": 2.8,
-              "reb": 6.6,
-              "oreb": 2.2,
-              "ast": 1.1,
-              "to": 1,
-              "blk": 0.9,
-              "stl": 0.7,
-              "tendencies": "Top two in offensive rebounding (2.2/game) \u00b7 Top two in blocks (0.9/game) \u00b7 Low shot volume for expected floor time"
-            },
-            {
-              "name": "Khoi Thurmon",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 15.9,
-              "logs": [
-                20,
-                12,
-                15,
-                18,
-                14
-              ],
-              "gp": 12,
-              "usage": 23.5,
-              "minutes": 16.5,
-              "points": 4.6,
-              "fga": 4.8,
-              "three": 0.7,
-              "fta": 1.6,
-              "reb": 1.2,
-              "oreb": 0.3,
-              "ast": 3,
-              "to": 1.6,
-              "blk": 0.1,
-              "stl": 0.9,
-              "tendencies": "Top two in recorded assists (3/game)"
-            },
-            {
-              "name": "Scottie Hubbard",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 11.3,
-              "logs": [
-                2,
-                13,
-                10,
-                16,
-                18
-              ],
-              "gp": 12,
-              "usage": 20.3,
-              "minutes": 10.7,
-              "points": 4,
-              "fga": 3.2,
-              "three": 2.2,
-              "fta": 1.1,
-              "reb": 2.1,
-              "oreb": 0.8,
-              "ast": 0.2,
-              "to": 0.3,
-              "blk": 0,
-              "stl": 0.2,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Jotham Nweke",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 9.1,
-              "logs": [
-                8,
-                3,
-                9,
-                6,
-                13
-              ],
-              "gp": 12,
-              "usage": 15.5,
-              "minutes": 11.9,
-              "points": 3.8,
-              "fga": 2.6,
-              "three": 0.8,
-              "fta": 0.8,
-              "reb": 2.5,
-              "oreb": 1.2,
-              "ast": 0.3,
-              "to": 0.5,
-              "blk": 0.6,
-              "stl": 0.2,
-              "tendencies": "Top two in offensive rebounding (1.2/game)"
-            },
-            {
-              "name": "Ben Nacey",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 8.7,
-              "logs": [
-                7,
-                5,
-                11,
-                22,
-                2
-              ],
-              "gp": 10,
-              "usage": 16.6,
-              "minutes": 7.8,
-              "points": 1.8,
-              "fga": 1.8,
-              "three": 0,
-              "fta": 0.5,
-              "reb": 2,
-              "oreb": 1.2,
-              "ast": 0.4,
-              "to": 0.3,
-              "blk": 0.1,
-              "stl": 0.2,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Cj Harper",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 4.0,
-              "logs": [
-                3,
-                4,
-                null,
-                null,
-                5
-              ],
-              "gp": 10,
-              "usage": 19.2,
-              "minutes": 4.2,
-              "points": 1,
-              "fga": 1.1,
-              "three": 0.3,
-              "fta": 0.4,
-              "reb": 0.5,
-              "oreb": 0.3,
-              "ast": 0.1,
-              "to": 0.3,
-              "blk": 0,
-              "stl": 0.1,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "CJ Lyons",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 3.5,
-              "logs": [
-                null,
-                7,
-                1,
-                2,
-                2
-              ],
-              "gp": 9,
-              "usage": 27.1,
-              "minutes": 4.6,
-              "points": 2,
-              "fga": 1.9,
-              "three": 0.9,
-              "fta": 0.2,
-              "reb": 0.3,
-              "oreb": 0,
-              "ast": 0.7,
-              "to": 0.4,
-              "blk": 0,
-              "stl": 0.4,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Zamoku Weluche-Ume",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 6,
-              "usage": 19.1,
-              "minutes": 18.7,
-              "points": 4.5,
-              "fga": 4.7,
-              "three": 0.8,
-              "fta": 1,
-              "reb": 5.3,
-              "oreb": 1.7,
-              "ast": 0.8,
-              "to": 1.7,
-              "blk": 0.3,
-              "stl": 0.7,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Lucio Martini",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 2,
-              "usage": 24.6,
-              "minutes": 6,
-              "points": 3.5,
-              "fga": 3,
-              "three": 0,
-              "fta": 0.5,
-              "reb": 2.5,
-              "oreb": 2,
-              "ast": 0,
-              "to": 0,
-              "blk": 0,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Theo Gerges",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 1,
-              "usage": 22.1,
-              "minutes": 6,
-              "points": 0,
-              "fga": 2,
-              "three": 2,
-              "fta": 0,
-              "reb": 1,
-              "oreb": 0,
-              "ast": 1,
-              "to": 1,
-              "blk": 0,
-              "stl": 1,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Rieco Hellams",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 1,
-              "usage": 21.5,
-              "minutes": 8,
-              "points": 4,
-              "fga": 3,
-              "three": 1,
-              "fta": 2,
-              "reb": 0,
-              "oreb": 0,
-              "ast": 1,
-              "to": 0,
-              "blk": 0,
-              "stl": 1,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "CJ Parker",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 1,
-              "usage": 22.1,
-              "minutes": 8,
-              "points": 0,
-              "fga": 3,
-              "three": 3,
-              "fta": 0,
-              "reb": 1,
-              "oreb": 0,
-              "ast": 0,
-              "to": 1,
-              "blk": 0,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            }
-          ],
-          "top": {
-            "points": [
-              {
-                "name": "Zacch Wiggins",
-                "value": 14.8
-              },
-              {
-                "name": "Adante' Holiman",
-                "value": 12.7
-              }
-            ],
-            "reb": [
-              {
-                "name": "Kylan Howze",
-                "value": 6.6
-              },
-              {
-                "name": "Jared Turner",
-                "value": 5.4
-              }
-            ],
-            "ast": [
-              {
-                "name": "Khoi Thurmon",
-                "value": 3
-              },
-              {
-                "name": "Zacch Wiggins",
-                "value": 2.8
-              }
-            ],
-            "expected": [
-              {
-                "name": "Zacch Wiggins",
-                "value": 34.0
-              },
-              {
-                "name": "Bubu Benjamin",
-                "value": 32.5
-              }
-            ],
-            "fga": [
-              {
-                "name": "Zacch Wiggins",
-                "value": 10.6
-              },
-              {
-                "name": "Adante' Holiman",
-                "value": 9.2
-              }
-            ],
-            "fta": [
-              {
-                "name": "Zacch Wiggins",
-                "value": 4.3
-              },
-              {
-                "name": "Adante' Holiman",
-                "value": 3.6
-              }
-            ],
-            "oreb": [
-              {
-                "name": "Kylan Howze",
-                "value": 2.2
-              },
-              {
-                "name": "Jotham Nweke",
-                "value": 1.2
-              }
-            ],
-            "blk": [
-              {
-                "name": "Kylan Howze",
-                "value": 0.9
-              },
-              {
-                "name": "Zacch Wiggins",
-                "value": 0.6
-              }
-            ],
-            "three": [
-              {
-                "name": "Adante' Holiman",
-                "value": 5.8
-              },
-              {
-                "name": "Jared Turner",
-                "value": 4.8
-              }
-            ]
-          },
-          "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched.",
-            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
-          ],
-          "availability": null,
-          "lastStarters": [
-            "Kylan Howze",
-            "Jared Turner",
-            "Zacch Wiggins",
-            "Bubu Benjamin",
-            "Adante' Holiman"
-          ],
-          "stats": {
-            "sample": 12,
-            "adjO": 108.1,
-            "adjD": 108.0,
-            "pace": 62.6,
-            "sos": 1.8,
-            "sosGames": 10,
-            "paint": 24.7,
-            "perimeter": 31.0,
-            "halfShare": 0.4575892599666963
-          },
-          "source": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/295/season/2027",
-          "logs": [
-            {
-              "opponent": "Virginia Tech",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920382"
-            },
-            {
-              "opponent": "Drexel",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401926822"
-            },
-            {
-              "opponent": "Richmond",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911244"
-            },
-            {
-              "opponent": "George Mason",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920080"
-            },
-            {
-              "opponent": "Marshall",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911947"
-            }
-          ]
-        },
-        {
-          "name": "South Alabama",
-          "id": "6",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
-          "players": [
-            {
-              "name": "Jalen Langsy",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 36.1,
-              "logs": [
-                34,
-                34,
-                40,
-                38,
-                35
-              ],
-              "gp": 13,
-              "usage": 26.9,
-              "minutes": 36.1,
-              "points": 20.2,
-              "fga": 14.9,
-              "three": 7.6,
-              "fta": 3.7,
-              "reb": 3.1,
-              "oreb": 0.6,
-              "ast": 2.8,
-              "to": 1.5,
-              "blk": 0,
-              "stl": 1.6,
-              "tendencies": "Top two in shot volume (14.9/game) \u00b7 Top two in free-throw volume (3.7/game) \u00b7 Top two in recorded assists (2.8/game) \u00b7 Top two in three-point attempts (7.6/game)"
-            },
-            {
-              "name": "Peyton Law",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 29.5,
-              "logs": [
-                26,
-                32,
-                37,
-                32,
-                31
-              ],
-              "gp": 12,
-              "usage": 20.9,
-              "minutes": 25.7,
-              "points": 9.8,
-              "fga": 7.9,
-              "three": 2.1,
-              "fta": 2.3,
-              "reb": 5.1,
-              "oreb": 0.8,
-              "ast": 1.8,
-              "to": 0.8,
-              "blk": 0.1,
-              "stl": 1.8,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Stephen Williams",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 27.2,
-              "logs": [
-                25,
-                33,
-                19,
-                33,
-                23
-              ],
-              "gp": 13,
-              "usage": 22.6,
-              "minutes": 28.5,
-              "points": 13.3,
-              "fga": 9.5,
-              "three": 0,
-              "fta": 2.4,
-              "reb": 7.6,
-              "oreb": 3,
-              "ast": 1.2,
-              "to": 1.3,
-              "blk": 0.6,
-              "stl": 0.7,
-              "tendencies": "Top two in shot volume (9.5/game) \u00b7 Top two in free-throw volume (2.4/game) \u00b7 Top two in offensive rebounding (3/game) \u00b7 Top two in blocks (0.6/game)"
-            },
-            {
-              "name": "Samuel Shoptaw",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 24.1,
-              "logs": [
-                25,
-                27,
-                22,
-                27,
-                29
-              ],
-              "gp": 13,
-              "usage": 22.6,
-              "minutes": 20.5,
-              "points": 7.1,
-              "fga": 7,
-              "three": 2.6,
-              "fta": 0.5,
-              "reb": 1.6,
-              "oreb": 0.3,
-              "ast": 1.5,
-              "to": 1.5,
-              "blk": 0,
-              "stl": 0.8,
-              "tendencies": "Top two in three-point attempts (2.6/game)"
-            },
-            {
-              "name": "Diego Roman",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 23.1,
-              "logs": [
-                29,
-                26,
-                21,
-                10,
-                27
-              ],
-              "gp": 13,
-              "usage": 17.2,
-              "minutes": 24.1,
-              "points": 5.4,
-              "fga": 4.6,
-              "three": 0.7,
-              "fta": 2.1,
-              "reb": 4.5,
-              "oreb": 1.5,
-              "ast": 3.1,
-              "to": 2.2,
-              "blk": 0.2,
-              "stl": 0.9,
-              "tendencies": "Top two in offensive rebounding (1.5/game) \u00b7 Top two in recorded assists (3.1/game) \u00b7 Top two in blocks (0.2/game)"
-            },
-            {
-              "name": "Lenni Kunzewitsch",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 20.6,
-              "logs": [
-                19,
-                15,
-                19,
-                30,
-                19
-              ],
-              "gp": 13,
-              "usage": 9.3,
-              "minutes": 21.1,
-              "points": 2.5,
-              "fga": 3,
-              "three": 2.5,
-              "fta": 0.5,
-              "reb": 2.8,
-              "oreb": 0.5,
-              "ast": 1.5,
-              "to": 0.5,
-              "blk": 0.1,
-              "stl": 1,
-              "tendencies": "Low shot volume for expected floor time"
-            },
-            {
-              "name": "Roderick Williams Jr.",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 17.1,
-              "logs": [
-                16,
-                11,
-                24,
-                15,
-                21
-              ],
-              "gp": 13,
-              "usage": 17.0,
-              "minutes": 16.7,
-              "points": 6.2,
-              "fga": 3.5,
-              "three": 0.4,
-              "fta": 1.6,
-              "reb": 3.5,
-              "oreb": 1.3,
-              "ast": 0.9,
-              "to": 1.2,
-              "blk": 0.1,
-              "stl": 0.5,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Desmond Williams",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 15.5,
-              "logs": [
-                18,
-                19,
-                18,
-                15,
-                15
-              ],
-              "gp": 13,
-              "usage": 17.6,
-              "minutes": 12.8,
-              "points": 3.3,
-              "fga": 3.4,
-              "three": 1.5,
-              "fta": 1.2,
-              "reb": 0.9,
-              "oreb": 0.1,
-              "ast": 0.8,
-              "to": 0.5,
-              "blk": 0,
-              "stl": 0.3,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Aedan Lewis",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 2.4,
-              "logs": [
-                3,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 3,
-              "usage": 23.1,
-              "minutes": 5.7,
-              "points": 3.3,
-              "fga": 1.3,
-              "three": 0.3,
-              "fta": 2.3,
-              "reb": 0.7,
-              "oreb": 0.3,
-              "ast": 1,
-              "to": 0.3,
-              "blk": 0,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Alexey Sereda",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 2.3,
-              "logs": [
-                3,
-                3,
-                null,
-                null,
-                null
-              ],
-              "gp": 4,
-              "usage": 27.8,
-              "minutes": 5.5,
-              "points": 3.2,
-              "fga": 2.5,
-              "three": 0.8,
-              "fta": 1.2,
-              "reb": 1,
-              "oreb": 0.5,
-              "ast": 0.2,
-              "to": 0.2,
-              "blk": 0,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Keyne Costa",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 2.0,
-              "logs": [
-                2,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 3,
-              "usage": 4.9,
-              "minutes": 5.7,
-              "points": 1.3,
-              "fga": 0.7,
-              "three": 0,
-              "fta": 0,
-              "reb": 1,
-              "oreb": 0.3,
-              "ast": 1.3,
-              "to": 0,
-              "blk": 0,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Davaughn Hueitt",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 3,
-              "usage": 9.6,
-              "minutes": 23,
-              "points": 3.3,
-              "fga": 3,
-              "three": 1.7,
-              "fta": 1.7,
-              "reb": 3,
-              "oreb": 0.7,
-              "ast": 0.3,
-              "to": 0.3,
-              "blk": 0.3,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Aaron Goldstein",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 4,
-              "usage": 24.1,
-              "minutes": 35.2,
-              "points": 16.8,
-              "fga": 12.8,
-              "three": 9.5,
-              "fta": 3,
-              "reb": 1.8,
-              "oreb": 0.5,
-              "ast": 1.8,
-              "to": 1,
-              "blk": 0,
-              "stl": 0.5,
-              "tendencies": "See box-score profile"
-            }
-          ],
-          "top": {
-            "points": [
-              {
-                "name": "Jalen Langsy",
-                "value": 20.2
-              },
-              {
-                "name": "Stephen Williams",
-                "value": 13.3
-              }
-            ],
-            "reb": [
-              {
-                "name": "Stephen Williams",
-                "value": 7.6
-              },
-              {
-                "name": "Peyton Law",
-                "value": 5.1
-              }
-            ],
-            "ast": [
-              {
-                "name": "Diego Roman",
-                "value": 3.1
-              },
-              {
-                "name": "Jalen Langsy",
-                "value": 2.8
-              }
-            ],
-            "expected": [
-              {
-                "name": "Jalen Langsy",
-                "value": 36.1
-              },
-              {
-                "name": "Peyton Law",
-                "value": 29.5
-              }
-            ],
-            "fga": [
-              {
-                "name": "Jalen Langsy",
-                "value": 14.9
-              },
-              {
-                "name": "Stephen Williams",
-                "value": 9.5
-              }
-            ],
-            "fta": [
-              {
-                "name": "Jalen Langsy",
-                "value": 3.7
-              },
-              {
-                "name": "Stephen Williams",
-                "value": 2.4
-              }
-            ],
-            "oreb": [
-              {
-                "name": "Stephen Williams",
-                "value": 3
-              },
-              {
-                "name": "Diego Roman",
-                "value": 1.5
-              }
-            ],
-            "blk": [
-              {
-                "name": "Stephen Williams",
-                "value": 0.6
-              },
-              {
-                "name": "Diego Roman",
-                "value": 0.2
-              }
-            ],
-            "three": [
-              {
-                "name": "Jalen Langsy",
-                "value": 7.6
-              },
-              {
-                "name": "Samuel Shoptaw",
-                "value": 2.6
-              }
-            ]
-          },
-          "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched.",
-            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
-          ],
-          "availability": null,
-          "lastStarters": [
-            "Peyton Law",
-            "Stephen Williams",
-            "Diego Roman",
-            "Jalen Langsy",
-            "Samuel Shoptaw"
-          ],
-          "stats": {
-            "sample": 13,
-            "adjO": 106.8,
-            "adjD": 112.8,
-            "pace": 62.4,
-            "sos": -3.4,
-            "sosGames": 9,
-            "paint": 17.8,
-            "perimeter": 34.5,
-            "halfShare": 0.459787855339327
-          },
-          "source": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/6/season/2027",
-          "logs": [
-            {
-              "opponent": "Florida A&M",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929421"
-            },
-            {
-              "opponent": "Fresno State",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929181"
-            },
-            {
-              "opponent": "South Dakota State",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929413"
-            },
-            {
-              "opponent": "UTSA",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929621"
-            },
-            {
-              "opponent": "Arkansas State",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911948"
-            }
-          ]
-        }
-      ],
-      "projection": {
-        "full": [
-          70,
-          70
-        ],
-        "half": [
-          33,
-          33
-        ],
-        "pace": 62.5,
-        "total": 140,
-        "halfTotal": 66,
-        "margin": 0,
-        "winner": "Even at displayed precision"
       },
-      "comparison": [
-        {
-          "label": "Primary scorers",
-          "values": [
-            27.5,
-            33.5
-          ],
-          "meaning": "Combined per-game averages of the two leaders"
-        },
-        {
-          "label": "Rebounders",
-          "values": [
-            12.0,
-            12.7
-          ],
-          "meaning": "Combined per-game averages of the two leaders"
-        },
-        {
-          "label": "Playmakers",
-          "values": [
-            5.8,
-            5.9
-          ],
-          "meaning": "Combined per-game averages of the two leaders"
-        },
-        {
-          "label": "Starting five",
-          "values": [
-            55.6,
-            57.7
-          ],
-          "meaning": "Projected scoring contribution only"
-        },
-        {
-          "label": "Bench",
-          "values": [
-            13.6,
-            12.8
-          ],
-          "meaning": "Projected scoring contribution only"
-        },
-        {
-          "label": "Interior defense",
-          "values": [
-            24.7,
-            17.8
-          ],
-          "meaning": "Opponent paint points per game"
-        },
-        {
-          "label": "Perimeter defense",
-          "values": [
-            31.0,
-            34.5
-          ],
-          "meaning": "Opponent three-point FG percentage"
-        }
-      ],
-      "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
-      "market": {
+      "halfMarket": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
-          -1.5,
-          1.5
+          3.5,
+          -3.5
         ],
-        "total": 131.5,
-        "side": "South Alabama",
-        "sideIndex": 1,
-        "spreadLine": 1.5,
+        "total": 73.5,
+        "sideIndex": 0,
         "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 8.5
+        "totalGap": 0.5
       }
     },
     {
@@ -73731,7 +72789,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           1.5,
           -1.5
@@ -74249,7 +73307,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3795",
-            "checked": "2026-12-19T10:52:43.835659+00:00"
+            "checked": "2026-12-19T15:55:12.422779+00:00"
           },
           "lastStarters": [
             "Braden Huff",
@@ -74818,7 +73876,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3795",
-            "checked": "2026-12-19T10:52:43.835659+00:00"
+            "checked": "2026-12-19T15:55:12.422779+00:00"
           },
           "lastStarters": [
             "Jordan Scott",
@@ -74942,32 +74000,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          1.5,
-          -1.5
+          -1.5,
+          1.5
         ],
-        "total": 148.5,
+        "total": 150.5,
         "side": "Gonzaga",
         "sideIndex": 0,
-        "spreadLine": 1.5,
-        "spreadGap": 3.5,
+        "spreadLine": -1.5,
+        "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 5.5
+        "totalGap": 3.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           0.5,
           -0.5
         ],
-        "total": 69.5,
+        "total": 70.5,
         "sideIndex": 0,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 4.5
+        "totalGap": 3.5
       }
     },
     {
@@ -78585,16 +77643,16 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          36.5,
-          -36.5
+          35.5,
+          -35.5
         ],
         "total": 148.5,
         "side": "Holy Cross",
         "sideIndex": 0,
-        "spreadLine": 36.5,
-        "spreadGap": 10.5,
+        "spreadLine": 35.5,
+        "spreadGap": 9.5,
         "totalDirection": "Under",
         "totalGap": 0.5
       }
@@ -79872,7 +78930,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           4.5,
           -4.5
@@ -79882,6 +78940,20 @@
         "sideIndex": 0,
         "spreadLine": 4.5,
         "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 1.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          2.5,
+          -2.5
+        ],
+        "total": 74.5,
+        "sideIndex": 0,
+        "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 1.5
       }
@@ -81075,18 +80147,1249 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          -2.5,
-          2.5
+          -1.5,
+          1.5
         ],
-        "total": 141.5,
+        "total": 144.5,
         "side": "Stephen F. Austin",
         "sideIndex": 0,
-        "spreadLine": -2.5,
+        "spreadLine": -1.5,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 0.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          -0.5,
+          0.5
+        ],
+        "total": 67.5,
+        "sideIndex": 0,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 3.5
+        "totalGap": 1.5
+      }
+    },
+    {
+      "id": "401911956",
+      "tip": "2026-12-19T22:30Z",
+      "venue": "Mitchell Center",
+      "neutral": false,
+      "source": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911956",
+      "teams": [
+        {
+          "name": "Old Dominion",
+          "id": "295",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
+          "players": [
+            {
+              "name": "Zacch Wiggins",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 34.0,
+              "logs": [
+                34,
+                27,
+                38,
+                39,
+                37
+              ],
+              "gp": 12,
+              "usage": 24.1,
+              "minutes": 33.3,
+              "points": 14.8,
+              "fga": 10.6,
+              "three": 3,
+              "fta": 4.3,
+              "reb": 4.6,
+              "oreb": 1.1,
+              "ast": 2.8,
+              "to": 2.1,
+              "blk": 0.6,
+              "stl": 0.9,
+              "tendencies": "Top two in shot volume (10.6/game) \u00b7 Top two in free-throw volume (4.3/game) \u00b7 Top two in recorded assists (2.8/game) \u00b7 Top two in blocks (0.6/game)"
+            },
+            {
+              "name": "Bubu Benjamin",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 32.5,
+              "logs": [
+                34,
+                32,
+                37,
+                40,
+                34
+              ],
+              "gp": 12,
+              "usage": 20.4,
+              "minutes": 28.2,
+              "points": 10.3,
+              "fga": 8,
+              "three": 4.2,
+              "fta": 1.9,
+              "reb": 3,
+              "oreb": 0.2,
+              "ast": 1.2,
+              "to": 1.5,
+              "blk": 0.3,
+              "stl": 1,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Jared Turner",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 30.9,
+              "logs": [
+                32,
+                35,
+                24,
+                42,
+                32
+              ],
+              "gp": 12,
+              "usage": 11.8,
+              "minutes": 27.9,
+              "points": 7.2,
+              "fga": 5.3,
+              "three": 4.8,
+              "fta": 0.2,
+              "reb": 5.4,
+              "oreb": 0.9,
+              "ast": 0.4,
+              "to": 0.5,
+              "blk": 0.6,
+              "stl": 0.6,
+              "tendencies": "Top two in three-point attempts (4.8/game) \u00b7 Limited recorded assists for expected floor time"
+            },
+            {
+              "name": "Adante' Holiman",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 27.5,
+              "logs": [
+                30,
+                27,
+                27,
+                29,
+                29
+              ],
+              "gp": 12,
+              "usage": 26.0,
+              "minutes": 26.8,
+              "points": 12.7,
+              "fga": 9.2,
+              "three": 5.8,
+              "fta": 3.6,
+              "reb": 0.8,
+              "oreb": 0.1,
+              "ast": 1.8,
+              "to": 1.8,
+              "blk": 0,
+              "stl": 1,
+              "tendencies": "Top two in shot volume (9.2/game) \u00b7 Top two in free-throw volume (3.6/game) \u00b7 Top two in three-point attempts (5.8/game)"
+            },
+            {
+              "name": "Kylan Howze",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 22.5,
+              "logs": [
+                30,
+                35,
+                28,
+                11,
+                14
+              ],
+              "gp": 12,
+              "usage": 15.6,
+              "minutes": 21.1,
+              "points": 7.1,
+              "fga": 3.7,
+              "three": 0.2,
+              "fta": 2.8,
+              "reb": 6.6,
+              "oreb": 2.2,
+              "ast": 1.1,
+              "to": 1,
+              "blk": 0.9,
+              "stl": 0.7,
+              "tendencies": "Top two in offensive rebounding (2.2/game) \u00b7 Top two in blocks (0.9/game) \u00b7 Low shot volume for expected floor time"
+            },
+            {
+              "name": "Khoi Thurmon",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 15.9,
+              "logs": [
+                20,
+                12,
+                15,
+                18,
+                14
+              ],
+              "gp": 12,
+              "usage": 23.5,
+              "minutes": 16.5,
+              "points": 4.6,
+              "fga": 4.8,
+              "three": 0.7,
+              "fta": 1.6,
+              "reb": 1.2,
+              "oreb": 0.3,
+              "ast": 3,
+              "to": 1.6,
+              "blk": 0.1,
+              "stl": 0.9,
+              "tendencies": "Top two in recorded assists (3/game)"
+            },
+            {
+              "name": "Scottie Hubbard",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 11.3,
+              "logs": [
+                2,
+                13,
+                10,
+                16,
+                18
+              ],
+              "gp": 12,
+              "usage": 20.3,
+              "minutes": 10.7,
+              "points": 4,
+              "fga": 3.2,
+              "three": 2.2,
+              "fta": 1.1,
+              "reb": 2.1,
+              "oreb": 0.8,
+              "ast": 0.2,
+              "to": 0.3,
+              "blk": 0,
+              "stl": 0.2,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Jotham Nweke",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 9.1,
+              "logs": [
+                8,
+                3,
+                9,
+                6,
+                13
+              ],
+              "gp": 12,
+              "usage": 15.5,
+              "minutes": 11.9,
+              "points": 3.8,
+              "fga": 2.6,
+              "three": 0.8,
+              "fta": 0.8,
+              "reb": 2.5,
+              "oreb": 1.2,
+              "ast": 0.3,
+              "to": 0.5,
+              "blk": 0.6,
+              "stl": 0.2,
+              "tendencies": "Top two in offensive rebounding (1.2/game)"
+            },
+            {
+              "name": "Ben Nacey",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 8.7,
+              "logs": [
+                7,
+                5,
+                11,
+                22,
+                2
+              ],
+              "gp": 10,
+              "usage": 16.6,
+              "minutes": 7.8,
+              "points": 1.8,
+              "fga": 1.8,
+              "three": 0,
+              "fta": 0.5,
+              "reb": 2,
+              "oreb": 1.2,
+              "ast": 0.4,
+              "to": 0.3,
+              "blk": 0.1,
+              "stl": 0.2,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Cj Harper",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 4.0,
+              "logs": [
+                3,
+                4,
+                null,
+                null,
+                5
+              ],
+              "gp": 10,
+              "usage": 19.2,
+              "minutes": 4.2,
+              "points": 1,
+              "fga": 1.1,
+              "three": 0.3,
+              "fta": 0.4,
+              "reb": 0.5,
+              "oreb": 0.3,
+              "ast": 0.1,
+              "to": 0.3,
+              "blk": 0,
+              "stl": 0.1,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "CJ Lyons",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 3.5,
+              "logs": [
+                null,
+                7,
+                1,
+                2,
+                2
+              ],
+              "gp": 9,
+              "usage": 27.1,
+              "minutes": 4.6,
+              "points": 2,
+              "fga": 1.9,
+              "three": 0.9,
+              "fta": 0.2,
+              "reb": 0.3,
+              "oreb": 0,
+              "ast": 0.7,
+              "to": 0.4,
+              "blk": 0,
+              "stl": 0.4,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Zamoku Weluche-Ume",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 6,
+              "usage": 19.1,
+              "minutes": 18.7,
+              "points": 4.5,
+              "fga": 4.7,
+              "three": 0.8,
+              "fta": 1,
+              "reb": 5.3,
+              "oreb": 1.7,
+              "ast": 0.8,
+              "to": 1.7,
+              "blk": 0.3,
+              "stl": 0.7,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Lucio Martini",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 2,
+              "usage": 24.6,
+              "minutes": 6,
+              "points": 3.5,
+              "fga": 3,
+              "three": 0,
+              "fta": 0.5,
+              "reb": 2.5,
+              "oreb": 2,
+              "ast": 0,
+              "to": 0,
+              "blk": 0,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Theo Gerges",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 1,
+              "usage": 22.1,
+              "minutes": 6,
+              "points": 0,
+              "fga": 2,
+              "three": 2,
+              "fta": 0,
+              "reb": 1,
+              "oreb": 0,
+              "ast": 1,
+              "to": 1,
+              "blk": 0,
+              "stl": 1,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Rieco Hellams",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 1,
+              "usage": 21.5,
+              "minutes": 8,
+              "points": 4,
+              "fga": 3,
+              "three": 1,
+              "fta": 2,
+              "reb": 0,
+              "oreb": 0,
+              "ast": 1,
+              "to": 0,
+              "blk": 0,
+              "stl": 1,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "CJ Parker",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 1,
+              "usage": 22.1,
+              "minutes": 8,
+              "points": 0,
+              "fga": 3,
+              "three": 3,
+              "fta": 0,
+              "reb": 1,
+              "oreb": 0,
+              "ast": 0,
+              "to": 1,
+              "blk": 0,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            }
+          ],
+          "top": {
+            "points": [
+              {
+                "name": "Zacch Wiggins",
+                "value": 14.8
+              },
+              {
+                "name": "Adante' Holiman",
+                "value": 12.7
+              }
+            ],
+            "reb": [
+              {
+                "name": "Kylan Howze",
+                "value": 6.6
+              },
+              {
+                "name": "Jared Turner",
+                "value": 5.4
+              }
+            ],
+            "ast": [
+              {
+                "name": "Khoi Thurmon",
+                "value": 3
+              },
+              {
+                "name": "Zacch Wiggins",
+                "value": 2.8
+              }
+            ],
+            "expected": [
+              {
+                "name": "Zacch Wiggins",
+                "value": 34.0
+              },
+              {
+                "name": "Bubu Benjamin",
+                "value": 32.5
+              }
+            ],
+            "fga": [
+              {
+                "name": "Zacch Wiggins",
+                "value": 10.6
+              },
+              {
+                "name": "Adante' Holiman",
+                "value": 9.2
+              }
+            ],
+            "fta": [
+              {
+                "name": "Zacch Wiggins",
+                "value": 4.3
+              },
+              {
+                "name": "Adante' Holiman",
+                "value": 3.6
+              }
+            ],
+            "oreb": [
+              {
+                "name": "Kylan Howze",
+                "value": 2.2
+              },
+              {
+                "name": "Jotham Nweke",
+                "value": 1.2
+              }
+            ],
+            "blk": [
+              {
+                "name": "Kylan Howze",
+                "value": 0.9
+              },
+              {
+                "name": "Zacch Wiggins",
+                "value": 0.6
+              }
+            ],
+            "three": [
+              {
+                "name": "Adante' Holiman",
+                "value": 5.8
+              },
+              {
+                "name": "Jared Turner",
+                "value": 4.8
+              }
+            ]
+          },
+          "alerts": [
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
+          ],
+          "availability": null,
+          "lastStarters": [
+            "Kylan Howze",
+            "Jared Turner",
+            "Zacch Wiggins",
+            "Bubu Benjamin",
+            "Adante' Holiman"
+          ],
+          "stats": {
+            "sample": 12,
+            "adjO": 108.1,
+            "adjD": 108.0,
+            "pace": 62.6,
+            "sos": 1.8,
+            "sosGames": 10,
+            "paint": 24.7,
+            "perimeter": 31.0,
+            "halfShare": 0.4575892599666963
+          },
+          "source": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/295/season/2027",
+          "logs": [
+            {
+              "opponent": "Virginia Tech",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920382"
+            },
+            {
+              "opponent": "Drexel",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401926822"
+            },
+            {
+              "opponent": "Richmond",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911244"
+            },
+            {
+              "opponent": "George Mason",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920080"
+            },
+            {
+              "opponent": "Marshall",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911947"
+            }
+          ]
+        },
+        {
+          "name": "South Alabama",
+          "id": "6",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+          "players": [
+            {
+              "name": "Jalen Langsy",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 36.1,
+              "logs": [
+                34,
+                34,
+                40,
+                38,
+                35
+              ],
+              "gp": 13,
+              "usage": 26.9,
+              "minutes": 36.1,
+              "points": 20.2,
+              "fga": 14.9,
+              "three": 7.6,
+              "fta": 3.7,
+              "reb": 3.1,
+              "oreb": 0.6,
+              "ast": 2.8,
+              "to": 1.5,
+              "blk": 0,
+              "stl": 1.6,
+              "tendencies": "Top two in shot volume (14.9/game) \u00b7 Top two in free-throw volume (3.7/game) \u00b7 Top two in recorded assists (2.8/game) \u00b7 Top two in three-point attempts (7.6/game)"
+            },
+            {
+              "name": "Peyton Law",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 29.5,
+              "logs": [
+                26,
+                32,
+                37,
+                32,
+                31
+              ],
+              "gp": 12,
+              "usage": 20.9,
+              "minutes": 25.7,
+              "points": 9.8,
+              "fga": 7.9,
+              "three": 2.1,
+              "fta": 2.3,
+              "reb": 5.1,
+              "oreb": 0.8,
+              "ast": 1.8,
+              "to": 0.8,
+              "blk": 0.1,
+              "stl": 1.8,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Stephen Williams",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 27.2,
+              "logs": [
+                25,
+                33,
+                19,
+                33,
+                23
+              ],
+              "gp": 13,
+              "usage": 22.6,
+              "minutes": 28.5,
+              "points": 13.3,
+              "fga": 9.5,
+              "three": 0,
+              "fta": 2.4,
+              "reb": 7.6,
+              "oreb": 3,
+              "ast": 1.2,
+              "to": 1.3,
+              "blk": 0.6,
+              "stl": 0.7,
+              "tendencies": "Top two in shot volume (9.5/game) \u00b7 Top two in free-throw volume (2.4/game) \u00b7 Top two in offensive rebounding (3/game) \u00b7 Top two in blocks (0.6/game)"
+            },
+            {
+              "name": "Samuel Shoptaw",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 24.1,
+              "logs": [
+                25,
+                27,
+                22,
+                27,
+                29
+              ],
+              "gp": 13,
+              "usage": 22.6,
+              "minutes": 20.5,
+              "points": 7.1,
+              "fga": 7,
+              "three": 2.6,
+              "fta": 0.5,
+              "reb": 1.6,
+              "oreb": 0.3,
+              "ast": 1.5,
+              "to": 1.5,
+              "blk": 0,
+              "stl": 0.8,
+              "tendencies": "Top two in three-point attempts (2.6/game)"
+            },
+            {
+              "name": "Diego Roman",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 23.1,
+              "logs": [
+                29,
+                26,
+                21,
+                10,
+                27
+              ],
+              "gp": 13,
+              "usage": 17.2,
+              "minutes": 24.1,
+              "points": 5.4,
+              "fga": 4.6,
+              "three": 0.7,
+              "fta": 2.1,
+              "reb": 4.5,
+              "oreb": 1.5,
+              "ast": 3.1,
+              "to": 2.2,
+              "blk": 0.2,
+              "stl": 0.9,
+              "tendencies": "Top two in offensive rebounding (1.5/game) \u00b7 Top two in recorded assists (3.1/game) \u00b7 Top two in blocks (0.2/game)"
+            },
+            {
+              "name": "Lenni Kunzewitsch",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 20.6,
+              "logs": [
+                19,
+                15,
+                19,
+                30,
+                19
+              ],
+              "gp": 13,
+              "usage": 9.3,
+              "minutes": 21.1,
+              "points": 2.5,
+              "fga": 3,
+              "three": 2.5,
+              "fta": 0.5,
+              "reb": 2.8,
+              "oreb": 0.5,
+              "ast": 1.5,
+              "to": 0.5,
+              "blk": 0.1,
+              "stl": 1,
+              "tendencies": "Low shot volume for expected floor time"
+            },
+            {
+              "name": "Roderick Williams Jr.",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 17.1,
+              "logs": [
+                16,
+                11,
+                24,
+                15,
+                21
+              ],
+              "gp": 13,
+              "usage": 17.0,
+              "minutes": 16.7,
+              "points": 6.2,
+              "fga": 3.5,
+              "three": 0.4,
+              "fta": 1.6,
+              "reb": 3.5,
+              "oreb": 1.3,
+              "ast": 0.9,
+              "to": 1.2,
+              "blk": 0.1,
+              "stl": 0.5,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Desmond Williams",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 15.5,
+              "logs": [
+                18,
+                19,
+                18,
+                15,
+                15
+              ],
+              "gp": 13,
+              "usage": 17.6,
+              "minutes": 12.8,
+              "points": 3.3,
+              "fga": 3.4,
+              "three": 1.5,
+              "fta": 1.2,
+              "reb": 0.9,
+              "oreb": 0.1,
+              "ast": 0.8,
+              "to": 0.5,
+              "blk": 0,
+              "stl": 0.3,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Aedan Lewis",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 2.4,
+              "logs": [
+                3,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 3,
+              "usage": 23.1,
+              "minutes": 5.7,
+              "points": 3.3,
+              "fga": 1.3,
+              "three": 0.3,
+              "fta": 2.3,
+              "reb": 0.7,
+              "oreb": 0.3,
+              "ast": 1,
+              "to": 0.3,
+              "blk": 0,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Alexey Sereda",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 2.3,
+              "logs": [
+                3,
+                3,
+                null,
+                null,
+                null
+              ],
+              "gp": 4,
+              "usage": 27.8,
+              "minutes": 5.5,
+              "points": 3.2,
+              "fga": 2.5,
+              "three": 0.8,
+              "fta": 1.2,
+              "reb": 1,
+              "oreb": 0.5,
+              "ast": 0.2,
+              "to": 0.2,
+              "blk": 0,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Keyne Costa",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 2.0,
+              "logs": [
+                2,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 3,
+              "usage": 4.9,
+              "minutes": 5.7,
+              "points": 1.3,
+              "fga": 0.7,
+              "three": 0,
+              "fta": 0,
+              "reb": 1,
+              "oreb": 0.3,
+              "ast": 1.3,
+              "to": 0,
+              "blk": 0,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Davaughn Hueitt",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 3,
+              "usage": 9.6,
+              "minutes": 23,
+              "points": 3.3,
+              "fga": 3,
+              "three": 1.7,
+              "fta": 1.7,
+              "reb": 3,
+              "oreb": 0.7,
+              "ast": 0.3,
+              "to": 0.3,
+              "blk": 0.3,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Aaron Goldstein",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 4,
+              "usage": 24.1,
+              "minutes": 35.2,
+              "points": 16.8,
+              "fga": 12.8,
+              "three": 9.5,
+              "fta": 3,
+              "reb": 1.8,
+              "oreb": 0.5,
+              "ast": 1.8,
+              "to": 1,
+              "blk": 0,
+              "stl": 0.5,
+              "tendencies": "See box-score profile"
+            }
+          ],
+          "top": {
+            "points": [
+              {
+                "name": "Jalen Langsy",
+                "value": 20.2
+              },
+              {
+                "name": "Stephen Williams",
+                "value": 13.3
+              }
+            ],
+            "reb": [
+              {
+                "name": "Stephen Williams",
+                "value": 7.6
+              },
+              {
+                "name": "Peyton Law",
+                "value": 5.1
+              }
+            ],
+            "ast": [
+              {
+                "name": "Diego Roman",
+                "value": 3.1
+              },
+              {
+                "name": "Jalen Langsy",
+                "value": 2.8
+              }
+            ],
+            "expected": [
+              {
+                "name": "Jalen Langsy",
+                "value": 36.1
+              },
+              {
+                "name": "Peyton Law",
+                "value": 29.5
+              }
+            ],
+            "fga": [
+              {
+                "name": "Jalen Langsy",
+                "value": 14.9
+              },
+              {
+                "name": "Stephen Williams",
+                "value": 9.5
+              }
+            ],
+            "fta": [
+              {
+                "name": "Jalen Langsy",
+                "value": 3.7
+              },
+              {
+                "name": "Stephen Williams",
+                "value": 2.4
+              }
+            ],
+            "oreb": [
+              {
+                "name": "Stephen Williams",
+                "value": 3
+              },
+              {
+                "name": "Diego Roman",
+                "value": 1.5
+              }
+            ],
+            "blk": [
+              {
+                "name": "Stephen Williams",
+                "value": 0.6
+              },
+              {
+                "name": "Diego Roman",
+                "value": 0.2
+              }
+            ],
+            "three": [
+              {
+                "name": "Jalen Langsy",
+                "value": 7.6
+              },
+              {
+                "name": "Samuel Shoptaw",
+                "value": 2.6
+              }
+            ]
+          },
+          "alerts": [
+            "Prior starts used for projection. No RotoWire slate entry matched.",
+            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
+          ],
+          "availability": null,
+          "lastStarters": [
+            "Peyton Law",
+            "Stephen Williams",
+            "Diego Roman",
+            "Jalen Langsy",
+            "Samuel Shoptaw"
+          ],
+          "stats": {
+            "sample": 13,
+            "adjO": 106.8,
+            "adjD": 112.8,
+            "pace": 62.4,
+            "sos": -3.4,
+            "sosGames": 9,
+            "paint": 17.8,
+            "perimeter": 34.5,
+            "halfShare": 0.459787855339327
+          },
+          "source": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/6/season/2027",
+          "logs": [
+            {
+              "opponent": "Florida A&M",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929421"
+            },
+            {
+              "opponent": "Fresno State",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929181"
+            },
+            {
+              "opponent": "South Dakota State",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929413"
+            },
+            {
+              "opponent": "UTSA",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929621"
+            },
+            {
+              "opponent": "Arkansas State",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911948"
+            }
+          ]
+        }
+      ],
+      "projection": {
+        "full": [
+          70,
+          70
+        ],
+        "half": [
+          33,
+          33
+        ],
+        "pace": 62.5,
+        "total": 140,
+        "halfTotal": 66,
+        "margin": 0,
+        "winner": "Even at displayed precision"
+      },
+      "comparison": [
+        {
+          "label": "Primary scorers",
+          "values": [
+            27.5,
+            33.5
+          ],
+          "meaning": "Combined per-game averages of the two leaders"
+        },
+        {
+          "label": "Rebounders",
+          "values": [
+            12.0,
+            12.7
+          ],
+          "meaning": "Combined per-game averages of the two leaders"
+        },
+        {
+          "label": "Playmakers",
+          "values": [
+            5.8,
+            5.9
+          ],
+          "meaning": "Combined per-game averages of the two leaders"
+        },
+        {
+          "label": "Starting five",
+          "values": [
+            55.6,
+            57.7
+          ],
+          "meaning": "Projected scoring contribution only"
+        },
+        {
+          "label": "Bench",
+          "values": [
+            13.6,
+            12.8
+          ],
+          "meaning": "Projected scoring contribution only"
+        },
+        {
+          "label": "Interior defense",
+          "values": [
+            24.7,
+            17.8
+          ],
+          "meaning": "Opponent paint points per game"
+        },
+        {
+          "label": "Perimeter defense",
+          "values": [
+            31.0,
+            34.5
+          ],
+          "meaning": "Opponent three-point FG percentage"
+        }
+      ],
+      "scouting": null,
+      "state": "Scheduled",
+      "final": null,
+      "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
+      "market": {
+        "provider": "DraftKings",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
+        "spread": [
+          -1.5,
+          1.5
+        ],
+        "total": 131.5,
+        "side": "South Alabama",
+        "sideIndex": 1,
+        "spreadLine": 1.5,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 8.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          -0.5,
+          0.5
+        ],
+        "total": 61.5,
+        "sideIndex": 1,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
       }
     },
     {
@@ -82306,31 +82609,31 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          7.5,
-          -7.5
+          6.5,
+          -6.5
         ],
-        "total": 140.5,
+        "total": 139.5,
         "side": "Colorado",
         "sideIndex": 0,
-        "spreadLine": 7.5,
-        "spreadGap": 3.5,
+        "spreadLine": 6.5,
+        "spreadGap": 2.5,
         "totalDirection": "Over",
-        "totalGap": 1.5
+        "totalGap": 2.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           3.5,
           -3.5
         ],
-        "total": 66.5,
+        "total": 65.5,
         "sideIndex": 1,
         "spreadGap": 0.5,
-        "totalDirection": "Under",
+        "totalDirection": "Over",
         "totalGap": 0.5
       }
     },
@@ -83439,7 +83742,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           8.5,
           -8.5
@@ -85869,32 +86172,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           6.5,
           -6.5
         ],
-        "total": 139.5,
+        "total": 140.5,
         "side": "George Washington",
         "sideIndex": 1,
         "spreadLine": -6.5,
         "spreadGap": 2.5,
         "totalDirection": "Over",
-        "totalGap": 3.5
+        "totalGap": 2.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           3.5,
           -3.5
         ],
-        "total": 64.5,
+        "total": 65.5,
         "sideIndex": 1,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 3.5
+        "totalGap": 2.5
       }
     },
     {
@@ -87170,32 +87473,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          -1.5,
-          1.5
+          1.5,
+          -1.5
         ],
         "total": 140.5,
         "side": "Liberty",
         "sideIndex": 1,
-        "spreadLine": 1.5,
-        "spreadGap": 5.5,
+        "spreadLine": -1.5,
+        "spreadGap": 2.5,
         "totalDirection": "Over",
         "totalGap": 7.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           0.5,
           -0.5
         ],
-        "total": 64.5,
+        "total": 65.5,
         "sideIndex": 1,
         "spreadGap": 2.5,
         "totalDirection": "Over",
-        "totalGap": 8.5
+        "totalGap": 7.5
       }
     },
     {
@@ -87672,7 +87975,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Miikka Muurinen",
@@ -88267,7 +88570,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Ivan Kharchenkov",
@@ -88391,32 +88694,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          7.5,
-          -7.5
+          6.5,
+          -6.5
         ],
-        "total": 159.5,
+        "total": 158.5,
         "side": "Arkansas",
         "sideIndex": 0,
-        "spreadLine": 7.5,
-        "spreadGap": 1.5,
+        "spreadLine": 6.5,
+        "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 0.5
+        "totalGap": 1.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           3.5,
           -3.5
         ],
-        "total": 74.5,
+        "total": 75.5,
         "sideIndex": 1,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 3.5
+        "totalGap": 2.5
       }
     },
     {
@@ -89006,7 +89309,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Filip Borovicanin",
@@ -89602,7 +89905,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Sananda Fru",
@@ -89726,32 +90029,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           6.5,
           -6.5
         ],
-        "total": 150.5,
+        "total": 148.5,
         "side": "Xavier",
         "sideIndex": 0,
         "spreadLine": 6.5,
         "spreadGap": 0.5,
         "totalDirection": "Under",
-        "totalGap": 2.5
+        "totalGap": 0.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           3.5,
           -3.5
         ],
-        "total": 70.5,
+        "total": 69.5,
         "sideIndex": 1,
         "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 2.5
+        "totalGap": 3.5
       }
     },
     {
@@ -94855,7 +95158,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Devin Royal",
@@ -95422,7 +95725,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Oswin Erhunmwunse",
@@ -95546,7 +95849,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           5.5,
           -5.5
@@ -95562,13 +95865,13 @@
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
-          2.5,
-          -2.5
+          3.5,
+          -3.5
         ],
         "total": 69.5,
-        "sideIndex": 1,
+        "sideIndex": 0,
         "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 3.5
@@ -96791,18 +97094,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           -1.5,
           1.5
         ],
-        "total": 149.5,
+        "total": 151.5,
         "side": "Central Arkansas",
         "sideIndex": 0,
         "spreadLine": -1.5,
         "spreadGap": 1.5,
         "totalDirection": "Under",
-        "totalGap": 0.5
+        "totalGap": 2.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          -0.5,
+          0.5
+        ],
+        "total": 71.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 2.5
       }
     },
     {
@@ -97994,17 +98311,31 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           -10.5,
           10.5
         ],
-        "total": 150.5,
+        "total": 149.5,
         "side": "Portland",
         "sideIndex": 1,
         "spreadLine": 10.5,
         "spreadGap": 5.5,
         "totalDirection": "Under",
+        "totalGap": 0.5
+      },
+      "halfMarket": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
+        "spread": [
+          -5.5,
+          5.5
+        ],
+        "total": 70.5,
+        "sideIndex": 1,
+        "spreadGap": 3.5,
+        "totalDirection": "Over",
         "totalGap": 1.5
       }
     },
@@ -98247,7 +98578,7 @@
             {
               "name": "Kruz McClure",
               "pos": "G",
-              "status": "Game-time decision",
+              "status": "Unconfirmed",
               "role": "Bench / depth",
               "expected": 12.3,
               "logs": [
@@ -98591,12 +98922,11 @@
           },
           "alerts": [
             "RotoWire projection differs from the most recent documented starting five.",
-            "Kruz McClure is a game-time decision. Minutes are conditional on playing.",
             "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3796",
-            "checked": "2026-12-19T10:52:43.837075+00:00"
+            "checked": "2026-12-19T15:55:11.531777+00:00"
           },
           "lastStarters": [
             "Theo Pierre-Justin",
@@ -99191,7 +99521,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3796",
-            "checked": "2026-12-19T10:52:43.837075+00:00"
+            "checked": "2026-12-19T15:55:11.531777+00:00"
           },
           "lastStarters": [
             "Ruben Prey",
@@ -99315,32 +99645,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           11.5,
           -11.5
         ],
-        "total": 146.5,
+        "total": 145.5,
         "side": "St. John's",
         "sideIndex": 1,
         "spreadLine": -11.5,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 1.5
+        "totalGap": 2.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           6.5,
           -6.5
         ],
-        "total": 69.5,
+        "total": 68.5,
         "sideIndex": 1,
         "spreadGap": 1.5,
         "totalDirection": "Over",
-        "totalGap": 0.5
+        "totalGap": 1.5
       }
     },
     {
@@ -100504,29 +100834,29 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           -12.5,
           12.5
         ],
-        "total": 154.5,
+        "total": 153.5,
         "side": "Tulsa",
         "sideIndex": 1,
         "spreadLine": 12.5,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 5.5
+        "totalGap": 6.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
-          -6.5,
-          6.5
+          -7.5,
+          7.5
         ],
         "total": 72.5,
-        "sideIndex": 0,
+        "sideIndex": 1,
         "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 4.5
@@ -101090,7 +101420,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Liutauras Lelevicius",
@@ -101661,7 +101991,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Adlan Elamin",
@@ -101785,7 +102115,7 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           7.5,
           -7.5
@@ -101801,16 +102131,16 @@
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
           4.5,
           -4.5
         ],
-        "total": 65.5,
+        "total": 64.5,
         "sideIndex": 0,
         "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 4.5
+        "totalGap": 5.5
       }
     },
     {
@@ -103431,7 +103761,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Bruce Branch III",
@@ -103998,7 +104328,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Luka Skoric",
@@ -104122,15 +104452,15 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
-          -4.5,
-          4.5
+          -5.5,
+          5.5
         ],
         "total": 157.5,
-        "side": "BYU",
-        "sideIndex": 0,
-        "spreadLine": -4.5,
+        "side": "San Diego State",
+        "sideIndex": 1,
+        "spreadLine": 5.5,
         "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 1.5
@@ -104138,16 +104468,16 @@
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
-          -2.5,
-          2.5
+          -3.5,
+          3.5
         ],
-        "total": 73.5,
+        "total": 74.5,
         "sideIndex": 0,
-        "spreadGap": 1.5,
+        "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 4.5
+        "totalGap": 3.5
       }
     },
     {
@@ -105727,7 +106057,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Elijah Williams",
@@ -106295,7 +106625,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3793",
-            "checked": "2026-12-19T10:52:43.836123+00:00"
+            "checked": "2026-12-19T15:55:11.847778+00:00"
           },
           "lastStarters": [
             "Nikola Dzepina",
@@ -106419,32 +106749,32 @@
       "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-19T10:53:17.842499+00:00",
+        "observed": "2026-12-19T15:55:33.180825+00:00",
         "spread": [
           -7.5,
           7.5
         ],
-        "total": 147.5,
+        "total": 148.5,
         "side": "Washington",
         "sideIndex": 1,
         "spreadLine": 7.5,
         "spreadGap": 3.5,
         "totalDirection": "Over",
-        "totalGap": 4.5
+        "totalGap": 3.5
       },
       "halfMarket": {
         "provider": "DraftKings",
         "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-19T10:53:18.040318+00:00",
+        "observed": "2026-12-19T15:55:33.459000+00:00",
         "spread": [
-          -3.5,
-          3.5
+          -4.5,
+          4.5
         ],
-        "total": 69.5,
+        "total": 70.5,
         "sideIndex": 1,
-        "spreadGap": 1.5,
+        "spreadGap": 2.5,
         "totalDirection": "Over",
-        "totalGap": 6.5
+        "totalGap": 5.5
       }
     }
   ]
