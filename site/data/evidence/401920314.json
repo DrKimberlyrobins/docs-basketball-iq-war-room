@@ -1,0 +1,2784 @@
+{
+  "boxscore": {
+    "teams": [
+      {
+        "team": {
+          "id": "2344",
+          "uid": "s:40~l:41~t:2344",
+          "slug": "longwood-lancers",
+          "location": "Longwood",
+          "name": "Lancers",
+          "abbreviation": "LONG",
+          "displayName": "Longwood Lancers",
+          "shortDisplayName": "Longwood",
+          "color": "003273",
+          "alternateColor": "9ea2a3",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2344.png"
+        },
+        "statistics": [
+          {
+            "name": "fieldGoalsMade-fieldGoalsAttempted",
+            "displayValue": "22-66",
+            "label": "FG"
+          },
+          {
+            "name": "fieldGoalPct",
+            "displayValue": "33",
+            "abbreviation": "FG%",
+            "label": "Field Goal %"
+          },
+          {
+            "name": "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+            "displayValue": "10-41",
+            "label": "3PT"
+          },
+          {
+            "name": "threePointFieldGoalPct",
+            "displayValue": "24",
+            "abbreviation": "3P%",
+            "label": "Three Point %"
+          },
+          {
+            "name": "freeThrowsMade-freeThrowsAttempted",
+            "displayValue": "20-26",
+            "label": "FT"
+          },
+          {
+            "name": "freeThrowPct",
+            "displayValue": "77",
+            "abbreviation": "FT%",
+            "label": "Free Throw %"
+          },
+          {
+            "name": "totalRebounds",
+            "displayValue": "41",
+            "abbreviation": "REB",
+            "label": "Rebounds"
+          },
+          {
+            "name": "offensiveRebounds",
+            "displayValue": "16",
+            "abbreviation": "OR",
+            "label": "Offensive Rebounds"
+          },
+          {
+            "name": "defensiveRebounds",
+            "displayValue": "25",
+            "abbreviation": "DR",
+            "label": "Defensive Rebounds"
+          },
+          {
+            "name": "assists",
+            "displayValue": "10",
+            "abbreviation": "AST",
+            "label": "Assists"
+          },
+          {
+            "name": "steals",
+            "displayValue": "4",
+            "abbreviation": "STL",
+            "label": "Steals"
+          },
+          {
+            "name": "blocks",
+            "displayValue": "1",
+            "abbreviation": "BLK",
+            "label": "Blocks"
+          },
+          {
+            "name": "turnovers",
+            "displayValue": "9",
+            "abbreviation": "TO",
+            "label": "Turnovers"
+          },
+          {
+            "name": "teamTurnovers",
+            "displayValue": "0",
+            "abbreviation": "TTO",
+            "label": "Team Turnovers"
+          },
+          {
+            "name": "totalTurnovers",
+            "displayValue": "9",
+            "abbreviation": "ToTO",
+            "label": "Total Turnovers"
+          },
+          {
+            "name": "technicalFouls",
+            "displayValue": "1",
+            "abbreviation": "TECH",
+            "label": "Technical Fouls"
+          },
+          {
+            "name": "totalTechnicalFouls",
+            "displayValue": "1",
+            "abbreviation": "TECH",
+            "label": "Total Technical Fouls"
+          },
+          {
+            "name": "flagrantFouls",
+            "displayValue": "0",
+            "abbreviation": "FLAG",
+            "label": "Flagrant Fouls"
+          },
+          {
+            "name": "turnoverPoints",
+            "displayValue": "9",
+            "abbreviation": "PTS OFF TO",
+            "label": "Points Off Turnovers"
+          },
+          {
+            "name": "fastBreakPoints",
+            "displayValue": "15",
+            "abbreviation": "FBPs",
+            "label": "Fast Break Points"
+          },
+          {
+            "name": "pointsInPaint",
+            "displayValue": "24",
+            "abbreviation": "PIP",
+            "label": "Points in Paint"
+          },
+          {
+            "name": "fouls",
+            "displayValue": "20",
+            "abbreviation": "PF",
+            "label": "Fouls"
+          },
+          {
+            "name": "largestLead",
+            "displayValue": "9",
+            "abbreviation": "LL",
+            "label": "Largest Lead"
+          },
+          {
+            "name": "leadChanges",
+            "displayValue": "4",
+            "abbreviation": "LC",
+            "label": "Lead Changes"
+          },
+          {
+            "name": "leadPercentage",
+            "displayValue": "78",
+            "abbreviation": "LPCT",
+            "label": "Percent Led"
+          }
+        ],
+        "displayOrder": 1,
+        "homeAway": "away"
+      },
+      {
+        "team": {
+          "id": "59",
+          "uid": "s:40~l:41~t:59",
+          "slug": "georgia-tech-yellow-jackets",
+          "location": "Georgia Tech",
+          "name": "Yellow Jackets",
+          "abbreviation": "GT",
+          "displayName": "Georgia Tech Yellow Jackets",
+          "shortDisplayName": "Georgia Tech",
+          "color": "b3a369",
+          "alternateColor": "ffffff",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png"
+        },
+        "statistics": [
+          {
+            "name": "fieldGoalsMade-fieldGoalsAttempted",
+            "displayValue": "25-56",
+            "label": "FG"
+          },
+          {
+            "name": "fieldGoalPct",
+            "displayValue": "45",
+            "abbreviation": "FG%",
+            "label": "Field Goal %"
+          },
+          {
+            "name": "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+            "displayValue": "14-31",
+            "label": "3PT"
+          },
+          {
+            "name": "threePointFieldGoalPct",
+            "displayValue": "45",
+            "abbreviation": "3P%",
+            "label": "Three Point %"
+          },
+          {
+            "name": "freeThrowsMade-freeThrowsAttempted",
+            "displayValue": "20-24",
+            "label": "FT"
+          },
+          {
+            "name": "freeThrowPct",
+            "displayValue": "83",
+            "abbreviation": "FT%",
+            "label": "Free Throw %"
+          },
+          {
+            "name": "totalRebounds",
+            "displayValue": "36",
+            "abbreviation": "REB",
+            "label": "Rebounds"
+          },
+          {
+            "name": "offensiveRebounds",
+            "displayValue": "8",
+            "abbreviation": "OR",
+            "label": "Offensive Rebounds"
+          },
+          {
+            "name": "defensiveRebounds",
+            "displayValue": "28",
+            "abbreviation": "DR",
+            "label": "Defensive Rebounds"
+          },
+          {
+            "name": "assists",
+            "displayValue": "20",
+            "abbreviation": "AST",
+            "label": "Assists"
+          },
+          {
+            "name": "steals",
+            "displayValue": "4",
+            "abbreviation": "STL",
+            "label": "Steals"
+          },
+          {
+            "name": "blocks",
+            "displayValue": "2",
+            "abbreviation": "BLK",
+            "label": "Blocks"
+          },
+          {
+            "name": "turnovers",
+            "displayValue": "8",
+            "abbreviation": "TO",
+            "label": "Turnovers"
+          },
+          {
+            "name": "teamTurnovers",
+            "displayValue": "0",
+            "abbreviation": "TTO",
+            "label": "Team Turnovers"
+          },
+          {
+            "name": "totalTurnovers",
+            "displayValue": "8",
+            "abbreviation": "ToTO",
+            "label": "Total Turnovers"
+          },
+          {
+            "name": "technicalFouls",
+            "displayValue": "2",
+            "abbreviation": "TECH",
+            "label": "Technical Fouls"
+          },
+          {
+            "name": "totalTechnicalFouls",
+            "displayValue": "2",
+            "abbreviation": "TECH",
+            "label": "Total Technical Fouls"
+          },
+          {
+            "name": "flagrantFouls",
+            "displayValue": "1",
+            "abbreviation": "FLAG",
+            "label": "Flagrant Fouls"
+          },
+          {
+            "name": "turnoverPoints",
+            "displayValue": "7",
+            "abbreviation": "PTS OFF TO",
+            "label": "Points Off Turnovers"
+          },
+          {
+            "name": "fastBreakPoints",
+            "displayValue": "4",
+            "abbreviation": "FBPs",
+            "label": "Fast Break Points"
+          },
+          {
+            "name": "pointsInPaint",
+            "displayValue": "22",
+            "abbreviation": "PIP",
+            "label": "Points in Paint"
+          },
+          {
+            "name": "fouls",
+            "displayValue": "20",
+            "abbreviation": "PF",
+            "label": "Fouls"
+          },
+          {
+            "name": "largestLead",
+            "displayValue": "10",
+            "abbreviation": "LL",
+            "label": "Largest Lead"
+          },
+          {
+            "name": "leadChanges",
+            "displayValue": "4",
+            "abbreviation": "LC",
+            "label": "Lead Changes"
+          },
+          {
+            "name": "leadPercentage",
+            "displayValue": "19",
+            "abbreviation": "LPCT",
+            "label": "Percent Led"
+          }
+        ],
+        "displayOrder": 2,
+        "homeAway": "home"
+      }
+    ],
+    "players": [
+      {
+        "team": {
+          "id": "2344",
+          "uid": "s:40~l:41~t:2344",
+          "slug": "longwood-lancers",
+          "location": "Longwood",
+          "name": "Lancers",
+          "abbreviation": "LONG",
+          "displayName": "Longwood Lancers",
+          "shortDisplayName": "Longwood",
+          "color": "003273",
+          "alternateColor": "9ea2a3",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2344.png"
+        },
+        "statistics": [
+          {
+            "names": [
+              "MIN",
+              "PTS",
+              "FG",
+              "3PT",
+              "FT",
+              "REB",
+              "AST",
+              "TO",
+              "STL",
+              "BLK",
+              "OREB",
+              "DREB",
+              "PF"
+            ],
+            "keys": [
+              "minutes",
+              "points",
+              "fieldGoalsMade-fieldGoalsAttempted",
+              "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+              "freeThrowsMade-freeThrowsAttempted",
+              "rebounds",
+              "assists",
+              "turnovers",
+              "steals",
+              "blocks",
+              "offensiveRebounds",
+              "defensiveRebounds",
+              "fouls"
+            ],
+            "labels": [
+              "MIN",
+              "PTS",
+              "FG",
+              "3PT",
+              "FT",
+              "REB",
+              "AST",
+              "TO",
+              "STL",
+              "BLK",
+              "OREB",
+              "DREB",
+              "PF"
+            ],
+            "descriptions": [
+              "Minutes",
+              "Points",
+              "Field Goals Made/Attempted",
+              "3-Point Field Goals Made/Attempted",
+              "Free Throws Made/Attempted",
+              "Rebounds",
+              "Assists",
+              "Turnovers",
+              "Steals",
+              "Blocks",
+              "Offensive Rebounds",
+              "Defensive Rebounds",
+              "Personal Fouls"
+            ],
+            "athletes": [
+              {
+                "active": true,
+                "athlete": {
+                  "id": "5311860",
+                  "uid": "s:40~l:41~a:5311860",
+                  "guid": "9ccc56cd-3481-37fe-b589-3a650582de3b",
+                  "displayName": "Lazar Milosevic",
+                  "shortName": "L. Milosevic",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5311860/lazar-milosevic",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5311860.png",
+                    "alt": "Lazar Milosevic"
+                  },
+                  "jersey": "27",
+                  "position": {
+                    "name": "Forward",
+                    "displayName": "Forward",
+                    "abbreviation": "F"
+                  }
+                },
+                "starter": true,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "27",
+                  "2",
+                  "0-3",
+                  "0-3",
+                  "2-2",
+                  "2",
+                  "2",
+                  "1",
+                  "0",
+                  "0",
+                  "1",
+                  "1",
+                  "3"
+                ]
+              },
+              {
+                "active": true,
+                "athlete": {
+                  "id": "5313634",
+                  "uid": "s:40~l:41~a:5313634",
+                  "guid": "2772476f-a0a5-3377-bf70-0e8a2ede7a32",
+                  "displayName": "MJ Williams",
+                  "shortName": "MJ Williams",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5313634/mj-williams",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313634.png",
+                    "alt": "MJ Williams"
+                  },
+                  "jersey": "11",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": true,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "30",
+                  "14",
+                  "6-15",
+                  "2-8",
+                  "0-1",
+                  "8",
+                  "3",
+                  "1",
+                  "0",
+                  "0",
+                  "1",
+                  "7",
+                  "1"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5311524",
+                  "uid": "s:40~l:41~a:5311524",
+                  "guid": "f97867cb-599f-32ac-b2f7-ad266a1b4bf2",
+                  "displayName": "Abu Yarmah",
+                  "shortName": "A. Yarmah",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5311524/abu-yarmah",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5311524.png",
+                    "alt": "Abu Yarmah"
+                  },
+                  "jersey": "7",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": true,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "25",
+                  "8",
+                  "2-7",
+                  "2-6",
+                  "2-2",
+                  "2",
+                  "0",
+                  "1",
+                  "0",
+                  "0",
+                  "2",
+                  "0",
+                  "2"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5175669",
+                  "uid": "s:40~l:41~a:5175669",
+                  "guid": "ebdeb7d5-8997-32b4-93b1-070a68f1d687",
+                  "displayName": "Jaylen Benard",
+                  "shortName": "J. Benard",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5175669/jaylen-benard",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5175669.png",
+                    "alt": "Jaylen Benard"
+                  },
+                  "jersey": "4",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": true,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "27",
+                  "23",
+                  "7-15",
+                  "3-11",
+                  "6-6",
+                  "5",
+                  "1",
+                  "1",
+                  "0",
+                  "0",
+                  "1",
+                  "4",
+                  "2"
+                ]
+              },
+              {
+                "active": true,
+                "athlete": {
+                  "id": "5106039",
+                  "uid": "s:40~l:41~a:5106039",
+                  "guid": "3e0156d0-274e-3c25-aa96-4d35f940e83a",
+                  "displayName": "Alphonzo Billups III",
+                  "shortName": "A. Billups III",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5106039/alphonzo-billups-iii",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5106039.png",
+                    "alt": "Alphonzo Billups III"
+                  },
+                  "jersey": "3",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": true,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "26",
+                  "12",
+                  "4-10",
+                  "1-4",
+                  "3-4",
+                  "6",
+                  "0",
+                  "2",
+                  "1",
+                  "0",
+                  "4",
+                  "2",
+                  "4"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5313509",
+                  "uid": "s:40~l:41~a:5313509",
+                  "guid": "c3c20e41-d479-3e30-8ef2-126b4914208a",
+                  "displayName": "Isaiah Kalala",
+                  "shortName": "I. Kalala",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5313509/isaiah-kalala",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313509.png",
+                    "alt": "Isaiah Kalala"
+                  },
+                  "jersey": "8",
+                  "position": {
+                    "name": "Forward",
+                    "displayName": "Forward",
+                    "abbreviation": "F"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "10",
+                  "4",
+                  "1-2",
+                  "0-0",
+                  "2-2",
+                  "1",
+                  "0",
+                  "1",
+                  "0",
+                  "1",
+                  "1",
+                  "0",
+                  "2"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5061602",
+                  "uid": "s:40~l:41~a:5061602",
+                  "guid": "c69fc61b-9494-37e5-a8a0-40e915ebfae9",
+                  "displayName": "Kany Musungay",
+                  "shortName": "K. Musungay",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5061602/kany-musungay",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5061602.png",
+                    "alt": "Kany Musungay"
+                  },
+                  "jersey": "23",
+                  "position": {
+                    "name": "Forward",
+                    "displayName": "Forward",
+                    "abbreviation": "F"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "5",
+                  "0",
+                  "0-2",
+                  "0-0",
+                  "0-0",
+                  "2",
+                  "0",
+                  "0",
+                  "1",
+                  "0",
+                  "1",
+                  "1",
+                  "0"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5456904",
+                  "uid": "s:40~l:41~a:5456904",
+                  "guid": "7bb3652a-24d9-3689-ad8c-339374d74576",
+                  "displayName": "Will Dopfer",
+                  "shortName": "W. Dopfer",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5456904/will-dopfer",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5456904.png",
+                    "alt": "Will Dopfer"
+                  },
+                  "jersey": "14",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "1",
+                  "0",
+                  "0-0",
+                  "0-0",
+                  "0-0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              {
+                "active": true,
+                "athlete": {
+                  "id": "5456902",
+                  "uid": "s:40~l:41~a:5456902",
+                  "guid": "b343b90e-24b3-310b-92de-b2e86aa198c9",
+                  "displayName": "Jorke Aav",
+                  "shortName": "J. Aav",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5456902/jorke-aav",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5456902.png",
+                    "alt": "Jorke Aav"
+                  },
+                  "jersey": "0",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "26",
+                  "3",
+                  "1-6",
+                  "1-6",
+                  "0-0",
+                  "8",
+                  "1",
+                  "0",
+                  "0",
+                  "0",
+                  "4",
+                  "4",
+                  "2"
+                ]
+              },
+              {
+                "active": true,
+                "athlete": {
+                  "id": "5314168",
+                  "uid": "s:40~l:41~a:5314168",
+                  "guid": "ae237761-05c6-3544-981a-56bed5ac635f",
+                  "displayName": "TJ Robinson",
+                  "shortName": "TJ Robinson",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5314168/tj-robinson",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5314168.png",
+                    "alt": "TJ Robinson"
+                  },
+                  "jersey": "2",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "20",
+                  "8",
+                  "1-6",
+                  "1-3",
+                  "5-9",
+                  "2",
+                  "3",
+                  "1",
+                  "2",
+                  "0",
+                  "1",
+                  "1",
+                  "4"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5239824",
+                  "uid": "s:40~l:41~a:5239824",
+                  "guid": "482dfa89-bd7c-364e-8170-4114f926163a",
+                  "displayName": "Ben Wesson",
+                  "shortName": "B. Wesson",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5239824/ben-wesson",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5239824.png",
+                    "alt": "Ben Wesson"
+                  },
+                  "jersey": "12",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "3",
+                  "0",
+                  "0-0",
+                  "0-0",
+                  "0-0",
+                  "0",
+                  "0",
+                  "1",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5176222",
+                  "uid": "s:40~l:41~a:5176222",
+                  "guid": "dcfc0699-5946-31c8-8d3d-c521d5e8276e",
+                  "displayName": "Domas Kauzonas",
+                  "shortName": "D. Kauzonas",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5176222/domas-kauzonas",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176222.png",
+                    "alt": "Domas Kauzonas"
+                  },
+                  "jersey": "16",
+                  "position": {
+                    "name": "Forward",
+                    "displayName": "Forward",
+                    "abbreviation": "F"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": true,
+                "ejected": false,
+                "stats": []
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5456903",
+                  "uid": "s:40~l:41~a:5456903",
+                  "guid": "1ad9af6d-d75e-3096-9bb8-f22e369db1e6",
+                  "displayName": "Elijah Thomas",
+                  "shortName": "E. Thomas",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5456903/elijah-thomas",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5456903.png",
+                    "alt": "Elijah Thomas"
+                  },
+                  "jersey": "5",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": true,
+                "ejected": false,
+                "stats": []
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5313510",
+                  "uid": "s:40~l:41~a:5313510",
+                  "guid": "4b263ea2-162e-3e99-a9e9-ada747e1fc29",
+                  "displayName": "Gerald Burr III",
+                  "shortName": "G. Burr III",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5313510/gerald-burr-iii",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313510.png",
+                    "alt": "Gerald Burr III"
+                  },
+                  "jersey": "10",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": true,
+                "ejected": false,
+                "stats": []
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5313508",
+                  "uid": "s:40~l:41~a:5313508",
+                  "guid": "2f287fe5-c97c-3df9-8d32-0cff2e8f2768",
+                  "displayName": "Elijah Kelly",
+                  "shortName": "E. Kelly",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5313508/elijah-kelly",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313508.png",
+                    "alt": "Elijah Kelly"
+                  },
+                  "jersey": "1",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": true,
+                "ejected": false,
+                "stats": []
+              }
+            ],
+            "totals": [
+              "",
+              "74",
+              "22-66",
+              "10-41",
+              "20-26",
+              "41",
+              "10",
+              "9",
+              "4",
+              "1",
+              "16",
+              "25",
+              "20"
+            ]
+          }
+        ],
+        "displayOrder": 1
+      },
+      {
+        "team": {
+          "id": "59",
+          "uid": "s:40~l:41~t:59",
+          "slug": "georgia-tech-yellow-jackets",
+          "location": "Georgia Tech",
+          "name": "Yellow Jackets",
+          "abbreviation": "GT",
+          "displayName": "Georgia Tech Yellow Jackets",
+          "shortDisplayName": "Georgia Tech",
+          "color": "b3a369",
+          "alternateColor": "ffffff",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png"
+        },
+        "statistics": [
+          {
+            "names": [
+              "MIN",
+              "PTS",
+              "FG",
+              "3PT",
+              "FT",
+              "REB",
+              "AST",
+              "TO",
+              "STL",
+              "BLK",
+              "OREB",
+              "DREB",
+              "PF"
+            ],
+            "keys": [
+              "minutes",
+              "points",
+              "fieldGoalsMade-fieldGoalsAttempted",
+              "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+              "freeThrowsMade-freeThrowsAttempted",
+              "rebounds",
+              "assists",
+              "turnovers",
+              "steals",
+              "blocks",
+              "offensiveRebounds",
+              "defensiveRebounds",
+              "fouls"
+            ],
+            "labels": [
+              "MIN",
+              "PTS",
+              "FG",
+              "3PT",
+              "FT",
+              "REB",
+              "AST",
+              "TO",
+              "STL",
+              "BLK",
+              "OREB",
+              "DREB",
+              "PF"
+            ],
+            "descriptions": [
+              "Minutes",
+              "Points",
+              "Field Goals Made/Attempted",
+              "3-Point Field Goals Made/Attempted",
+              "Free Throws Made/Attempted",
+              "Rebounds",
+              "Assists",
+              "Turnovers",
+              "Steals",
+              "Blocks",
+              "Offensive Rebounds",
+              "Defensive Rebounds",
+              "Personal Fouls"
+            ],
+            "athletes": [
+              {
+                "active": true,
+                "athlete": {
+                  "id": "5106449",
+                  "uid": "s:40~l:41~a:5106449",
+                  "guid": "a08524b4-662e-3460-bde2-6db3b7c61fd5",
+                  "displayName": "Jackson Fields",
+                  "shortName": "J. Fields",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5106449/jackson-fields",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5106449.png",
+                    "alt": "Jackson Fields"
+                  },
+                  "jersey": "7",
+                  "position": {
+                    "name": "Forward",
+                    "displayName": "Forward",
+                    "abbreviation": "F"
+                  }
+                },
+                "starter": true,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "21",
+                  "7",
+                  "2-4",
+                  "1-3",
+                  "2-2",
+                  "7",
+                  "2",
+                  "2",
+                  "0",
+                  "0",
+                  "1",
+                  "6",
+                  "3"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5172343",
+                  "uid": "s:40~l:41~a:5172343",
+                  "guid": "27a810db-9b0e-3df4-af27-2bbfcdeab07b",
+                  "displayName": "Cole Kirouac",
+                  "shortName": "C. Kirouac",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5172343/cole-kirouac",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5172343.png",
+                    "alt": "Cole Kirouac"
+                  },
+                  "jersey": "8",
+                  "position": {
+                    "name": "Center",
+                    "displayName": "Center",
+                    "abbreviation": "C"
+                  }
+                },
+                "starter": true,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "7",
+                  "1",
+                  "0-0",
+                  "0-0",
+                  "1-2",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5174455",
+                  "uid": "s:40~l:41~a:5174455",
+                  "guid": "79af8fce-af66-3894-8e56-ec75c43c048d",
+                  "displayName": "Kayden Allen",
+                  "shortName": "K. Allen",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5174455/kayden-allen",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174455.png",
+                    "alt": "Kayden Allen"
+                  },
+                  "jersey": "1",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": true,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "16",
+                  "7",
+                  "2-5",
+                  "1-2",
+                  "2-2",
+                  "0",
+                  "1",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              {
+                "active": true,
+                "athlete": {
+                  "id": "5144491",
+                  "uid": "s:40~l:41~a:5144491",
+                  "guid": "b72ff309-e235-3931-8d5e-908588bd4fdf",
+                  "displayName": "Kaiden Bailey",
+                  "shortName": "K. Bailey",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5144491/kaiden-bailey",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5144491.png",
+                    "alt": "Kaiden Bailey"
+                  },
+                  "jersey": "2",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": true,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "21",
+                  "11",
+                  "4-9",
+                  "3-6",
+                  "0-0",
+                  "3",
+                  "2",
+                  "0",
+                  "1",
+                  "0",
+                  "0",
+                  "3",
+                  "3"
+                ]
+              },
+              {
+                "active": true,
+                "athlete": {
+                  "id": "5105607",
+                  "uid": "s:40~l:41~a:5105607",
+                  "guid": "a320877d-07ce-3819-9d09-7e4b3111a8d6",
+                  "displayName": "Kam Craft",
+                  "shortName": "K. Craft",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5105607/kam-craft",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105607.png",
+                    "alt": "Kam Craft"
+                  },
+                  "jersey": "12",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": true,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "34",
+                  "20",
+                  "6-11",
+                  "6-10",
+                  "2-2",
+                  "3",
+                  "1",
+                  "1",
+                  "0",
+                  "0",
+                  "1",
+                  "2",
+                  "3"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5454822",
+                  "uid": "s:40~l:41~a:5454822",
+                  "guid": "b2ab1511-724b-370b-a1d6-4b3cbcb16598",
+                  "displayName": "Ilja Kurucs",
+                  "shortName": "I. Kurucs",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5454822/ilja-kurucs",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5454822.png",
+                    "alt": "Ilja Kurucs"
+                  },
+                  "jersey": "6",
+                  "position": {
+                    "name": "Forward",
+                    "displayName": "Forward",
+                    "abbreviation": "F"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "5",
+                  "0",
+                  "0-0",
+                  "0-0",
+                  "0-0",
+                  "1",
+                  "0",
+                  "0",
+                  "1",
+                  "0",
+                  "0",
+                  "1",
+                  "4"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5210396",
+                  "uid": "s:40~l:41~a:5210396",
+                  "guid": "695c6658-743d-3bae-8e11-c540d6995991",
+                  "displayName": "Moustapha Diop",
+                  "shortName": "M. Diop",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5210396/moustapha-diop",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5210396.png",
+                    "alt": "Moustapha Diop"
+                  },
+                  "jersey": "5",
+                  "position": {
+                    "name": "Forward",
+                    "displayName": "Forward",
+                    "abbreviation": "F"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "10",
+                  "2",
+                  "1-2",
+                  "0-0",
+                  "0-0",
+                  "3",
+                  "1",
+                  "1",
+                  "0",
+                  "0",
+                  "1",
+                  "2",
+                  "2"
+                ]
+              },
+              {
+                "active": true,
+                "athlete": {
+                  "id": "5176736",
+                  "uid": "s:40~l:41~a:5176736",
+                  "guid": "87d60ef9-d031-3900-9046-c6fc2ad95e45",
+                  "displayName": "Victor Valdes",
+                  "shortName": "V. Vald\u00e9s",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5176736/victor-valdes",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176736.png",
+                    "alt": "Victor Valdes"
+                  },
+                  "jersey": "11",
+                  "position": {
+                    "name": "Forward",
+                    "displayName": "Forward",
+                    "abbreviation": "F"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "24",
+                  "9",
+                  "2-6",
+                  "2-4",
+                  "3-4",
+                  "4",
+                  "6",
+                  "2",
+                  "2",
+                  "1",
+                  "1",
+                  "3",
+                  "2"
+                ]
+              },
+              {
+                "active": true,
+                "athlete": {
+                  "id": "5144115",
+                  "uid": "s:40~l:41~a:5144115",
+                  "guid": "35ccbdaa-8fa0-3598-b616-5786879407e4",
+                  "displayName": "Tylis Jordan",
+                  "shortName": "T. Jordan",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5144115/tylis-jordan",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5144115.png",
+                    "alt": "Tylis Jordan"
+                  },
+                  "jersey": "10",
+                  "position": {
+                    "name": "Forward",
+                    "displayName": "Forward",
+                    "abbreviation": "F"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "30",
+                  "16",
+                  "4-10",
+                  "0-3",
+                  "8-9",
+                  "3",
+                  "1",
+                  "2",
+                  "0",
+                  "0",
+                  "0",
+                  "3",
+                  "1"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5144145",
+                  "uid": "s:40~l:41~a:5144145",
+                  "guid": "e558bded-eb8e-3fc3-82b4-1d764a5a6b15",
+                  "displayName": "Jackson McVey",
+                  "shortName": "J. McVey",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5144145/jackson-mcvey",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5144145.png",
+                    "alt": "Jackson McVey"
+                  },
+                  "jersey": "14",
+                  "position": {
+                    "name": "Center",
+                    "displayName": "Center",
+                    "abbreviation": "C"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "12",
+                  "7",
+                  "2-4",
+                  "1-1",
+                  "2-2",
+                  "6",
+                  "2",
+                  "0",
+                  "0",
+                  "1",
+                  "2",
+                  "4",
+                  "1"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5176076",
+                  "uid": "s:40~l:41~a:5176076",
+                  "guid": "1183fcb9-ff9e-34eb-b841-439ad274d652",
+                  "displayName": "Nasir Whitlock",
+                  "shortName": "N. Whitlock",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5176076/nasir-whitlock",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176076.png",
+                    "alt": "Nasir Whitlock"
+                  },
+                  "jersey": "3",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": false,
+                "ejected": false,
+                "stats": [
+                  "20",
+                  "4",
+                  "2-5",
+                  "0-2",
+                  "0-1",
+                  "3",
+                  "4",
+                  "0",
+                  "0",
+                  "0",
+                  "1",
+                  "2",
+                  "1"
+                ]
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5454821",
+                  "uid": "s:40~l:41~a:5454821",
+                  "guid": "49be97f8-99b8-37f7-95c3-84001e14c050",
+                  "displayName": "Cody Cross",
+                  "shortName": "C. Cross",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5454821/cody-cross",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5454821.png",
+                    "alt": "Cody Cross"
+                  },
+                  "jersey": "35",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": true,
+                "ejected": false,
+                "stats": []
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5345510",
+                  "uid": "s:40~l:41~a:5345510",
+                  "guid": "6c3d59fd-0a9e-3a96-a30e-cdad6fc31ea0",
+                  "displayName": "Haiden Harper",
+                  "shortName": "H. Harper",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5345510/haiden-harper",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5345510.png",
+                    "alt": "Haiden Harper"
+                  },
+                  "jersey": "9",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": true,
+                "ejected": false,
+                "stats": []
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5221320",
+                  "uid": "s:40~l:41~a:5221320",
+                  "guid": "b6caceec-23c4-32cb-a971-2539d9e95ca1",
+                  "displayName": "Courtland Muldrew",
+                  "shortName": "C. Muldrew",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5221320/courtland-muldrew",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5221320.png",
+                    "alt": "Courtland Muldrew"
+                  },
+                  "jersey": "30",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": true,
+                "ejected": false,
+                "stats": []
+              },
+              {
+                "active": false,
+                "athlete": {
+                  "id": "5176315",
+                  "uid": "s:40~l:41~a:5176315",
+                  "guid": "45ea316e-40a1-30cc-9a3d-6e1ee9d0fc37",
+                  "displayName": "Colby Garland",
+                  "shortName": "C. Garland",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5176315/colby-garland",
+                      "text": "Player Card"
+                    }
+                  ],
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176315.png",
+                    "alt": "Colby Garland"
+                  },
+                  "jersey": "0",
+                  "position": {
+                    "name": "Guard",
+                    "displayName": "Guard",
+                    "abbreviation": "G"
+                  }
+                },
+                "starter": false,
+                "didNotPlay": true,
+                "ejected": false,
+                "stats": []
+              }
+            ],
+            "totals": [
+              "",
+              "84",
+              "25-56",
+              "14-31",
+              "20-24",
+              "36",
+              "20",
+              "8",
+              "4",
+              "2",
+              "8",
+              "28",
+              "20"
+            ]
+          }
+        ],
+        "displayOrder": 2
+      }
+    ]
+  },
+  "header": {
+    "id": "401920314",
+    "uid": "s:40~l:41~e:401920314",
+    "season": {
+      "year": 2027,
+      "current": true,
+      "type": 2
+    },
+    "timeValid": true,
+    "competitions": [
+      {
+        "id": "401920314",
+        "uid": "s:40~l:41~e:401920314~c:401920314",
+        "date": "2026-12-23T00:00Z",
+        "neutralSite": false,
+        "conferenceCompetition": false,
+        "boxscoreAvailable": true,
+        "commentaryAvailable": false,
+        "liveAvailable": false,
+        "shotChartAvailable": true,
+        "timeoutsAvailable": false,
+        "possessionArrowAvailable": false,
+        "onWatchESPN": true,
+        "recent": false,
+        "wallclockAvailable": true,
+        "boxscoreSource": "full",
+        "playByPlaySource": "full",
+        "competitors": [
+          {
+            "id": "59",
+            "uid": "s:40~l:41~t:59",
+            "order": 0,
+            "homeAway": "home",
+            "winner": true,
+            "team": {
+              "id": "59",
+              "guid": "95e576dc-b77b-e00f-194d-4bb7538fa60d",
+              "uid": "s:40~l:41~t:59",
+              "location": "Georgia Tech",
+              "name": "Yellow Jackets",
+              "nickname": "Georgia Tech",
+              "abbreviation": "GT",
+              "displayName": "Georgia Tech Yellow Jackets",
+              "color": "b3a369",
+              "alternateColor": "ffffff",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2025-12-19T22:33Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/59.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2025-12-19T22:35Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/95e576dc-b77b-e00f-194d-4bb7538fa60d/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-23T17:27Z"
+                }
+              ],
+              "groups": {
+                "id": "2",
+                "parent": {
+                  "id": "50",
+                  "name": "NCAA Division I",
+                  "slug": "ncaa-division-i"
+                },
+                "isConference": true,
+                "slug": "atlantic-coast-conference"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/mens-college-basketball/team/_/id/59/georgia-tech-yellow-jackets",
+                  "text": "Clubhouse"
+                }
+              ]
+            },
+            "score": "84",
+            "linescores": [
+              {
+                "displayValue": "37"
+              },
+              {
+                "displayValue": "47"
+              }
+            ],
+            "record": [
+              {
+                "type": "total",
+                "summary": "8-6",
+                "displayValue": "8-6"
+              },
+              {
+                "type": "home",
+                "summary": "8-2",
+                "displayValue": "8-2"
+              },
+              {
+                "type": "vsconf",
+                "summary": "0-0",
+                "displayValue": "0-0"
+              }
+            ],
+            "possession": false
+          },
+          {
+            "id": "2344",
+            "uid": "s:40~l:41~t:2344",
+            "order": 1,
+            "homeAway": "away",
+            "winner": false,
+            "team": {
+              "id": "2344",
+              "guid": "b216cf7b-d484-f505-f9a3-f9abd7d508f7",
+              "uid": "s:40~l:41~t:2344",
+              "location": "Longwood",
+              "name": "Lancers",
+              "nickname": "Longwood",
+              "abbreviation": "LONG",
+              "displayName": "Longwood Lancers",
+              "color": "003273",
+              "alternateColor": "9ea2a3",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2344.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2026-08-26T17:22Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2344.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2026-08-26T17:22Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-08-26T18:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-08-26T18:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-23T17:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-23T17:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-23T17:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-23T17:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b216cf7b-d484-f505-f9a3-f9abd7d508f7/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-23T17:31Z"
+                }
+              ],
+              "groups": {
+                "id": "6",
+                "parent": {
+                  "id": "50",
+                  "name": "NCAA Division I",
+                  "slug": "ncaa-division-i"
+                },
+                "isConference": true,
+                "slug": "big-south-conference"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/mens-college-basketball/team/_/id/2344/longwood-lancers",
+                  "text": "Clubhouse"
+                }
+              ]
+            },
+            "score": "74",
+            "linescores": [
+              {
+                "displayValue": "43"
+              },
+              {
+                "displayValue": "31"
+              }
+            ],
+            "record": [
+              {
+                "type": "total",
+                "summary": "8-7",
+                "displayValue": "8-7"
+              },
+              {
+                "type": "road",
+                "summary": "1-7",
+                "displayValue": "1-7"
+              },
+              {
+                "type": "vsconf",
+                "summary": "0-0",
+                "displayValue": "0-0"
+              }
+            ],
+            "possession": false
+          }
+        ],
+        "status": {
+          "type": {
+            "id": "3",
+            "name": "STATUS_FINAL",
+            "state": "post",
+            "completed": true,
+            "description": "Final",
+            "detail": "Final",
+            "shortDetail": "Final"
+          }
+        },
+        "broadcasts": [
+          {
+            "type": {
+              "id": "4",
+              "shortName": "Streaming"
+            },
+            "market": {
+              "id": "1",
+              "type": "National"
+            },
+            "media": {
+              "shortName": "ACCNX"
+            },
+            "lang": "en",
+            "region": "us",
+            "isNational": true
+          }
+        ],
+        "boxscoreMinutes": true
+      }
+    ],
+    "links": [
+      {
+        "rel": [
+          "summary",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920314/longwood-georgia-tech",
+        "text": "Gamecast",
+        "shortText": "Summary",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "recap",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/mens-college-basketball/recap?gameId=401920314",
+        "text": "Recap",
+        "shortText": "Recap",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "boxscore",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920314",
+        "text": "Box Score",
+        "shortText": "Box Score",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "pbp",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/mens-college-basketball/playbyplay/_/gameId/401920314",
+        "text": "Play-by-Play",
+        "shortText": "Play-by-Play",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "teamstats",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/mens-college-basketball/matchup?gameId=401920314",
+        "text": "Team Stats",
+        "shortText": "Team Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "videos",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/mens-college-basketball/video?gameId=401920314",
+        "text": "Videos",
+        "shortText": "Videos",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "week": 8,
+    "league": {
+      "id": "41",
+      "uid": "s:40~l:41",
+      "name": "NCAA Men's Basketball",
+      "abbreviation": "NCAAM",
+      "shortName": "NCAAM",
+      "midsizeName": "NCAAM Basketball",
+      "slug": "mens-college-basketball",
+      "isTournament": false,
+      "links": [
+        {
+          "rel": [
+            "index",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/",
+          "text": "Index"
+        },
+        {
+          "rel": [
+            "index",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:41",
+          "text": "Index"
+        },
+        {
+          "rel": [
+            "schedule",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/schedule",
+          "text": "Schedule"
+        },
+        {
+          "rel": [
+            "schedule",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:41&section=scores",
+          "text": "Schedule"
+        },
+        {
+          "rel": [
+            "standings",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/standings",
+          "text": "Standings"
+        },
+        {
+          "rel": [
+            "standings",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:41&section=standings",
+          "text": "Standings"
+        },
+        {
+          "rel": [
+            "rankings",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/rankings",
+          "text": "Rankings"
+        },
+        {
+          "rel": [
+            "rankings",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:41&section=rankings",
+          "text": "Rankings"
+        },
+        {
+          "rel": [
+            "scores",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/scoreboard",
+          "text": "Scores"
+        },
+        {
+          "rel": [
+            "scores",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:41&section=scores",
+          "text": "Scores"
+        },
+        {
+          "rel": [
+            "stats",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/stats",
+          "text": "Stats"
+        },
+        {
+          "rel": [
+            "stats",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:41&section=stats",
+          "text": "Stats"
+        },
+        {
+          "rel": [
+            "teams",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/teams",
+          "text": "Teams"
+        },
+        {
+          "rel": [
+            "injuries",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/injuries",
+          "text": "Injuries"
+        },
+        {
+          "rel": [
+            "odds",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/odds",
+          "text": "Odds"
+        },
+        {
+          "rel": [
+            "odds",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:41&section=odds",
+          "text": "Odds"
+        },
+        {
+          "rel": [
+            "playoff-bracket",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/bracket",
+          "text": "Bracket"
+        },
+        {
+          "rel": [
+            "playoff-bracket",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:41&section=bracket",
+          "text": "Bracket"
+        },
+        {
+          "rel": [
+            "bpi_overview",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/bpi",
+          "text": "Overview"
+        },
+        {
+          "rel": [
+            "bpi_bpi",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/bpi/_/view/bpi",
+          "text": "BPI"
+        },
+        {
+          "rel": [
+            "bpi_resume",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/bpi/_/view/resume",
+          "text": "Resume"
+        },
+        {
+          "rel": [
+            "bpi_projections",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/bpi/_/view/projections",
+          "text": "Projections"
+        },
+        {
+          "rel": [
+            "bpi_predictions",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/bpi/_/view/predictions",
+          "text": "Daily Predictions"
+        },
+        {
+          "rel": [
+            "bpi_tournament",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/bpi/_/view/tournament",
+          "text": "Tournament"
+        }
+      ],
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+          "rel": [
+            "full",
+            "default"
+          ]
+        },
+        {
+          "href": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_MensBasketball.png",
+          "rel": [
+            "full",
+            "dark"
+          ]
+        }
+      ]
+    }
+  },
+  "gameInfo": {
+    "venue": {
+      "id": "2206",
+      "guid": "e670c3d3-8efe-380e-8cdd-17ebf4c8bcc3",
+      "fullName": "McCamish Pavilion",
+      "address": {
+        "city": "Atlanta",
+        "state": "GA"
+      },
+      "grass": false,
+      "images": [
+        {
+          "href": "https://a.espncdn.com/i/venues/mens-college-basketball/day/2206.jpg",
+          "width": 2000,
+          "height": 1125,
+          "alt": "",
+          "rel": [
+            "full",
+            "day"
+          ]
+        }
+      ]
+    },
+    "attendance": 5515,
+    "officials": [
+      {
+        "fullName": "Tony Chiazza",
+        "displayName": "Tony Chiazza",
+        "position": {
+          "name": "Referee",
+          "displayName": "Referee",
+          "id": "40"
+        },
+        "order": 1
+      },
+      {
+        "fullName": "Isaac Barnett",
+        "displayName": "Isaac Barnett",
+        "position": {
+          "name": "Referee",
+          "displayName": "Referee",
+          "id": "40"
+        },
+        "order": 2
+      },
+      {
+        "fullName": "Kellen Miliner",
+        "displayName": "Kellen Miliner",
+        "position": {
+          "name": "Referee",
+          "displayName": "Referee",
+          "id": "40"
+        },
+        "order": 3
+      }
+    ]
+  }
+}
