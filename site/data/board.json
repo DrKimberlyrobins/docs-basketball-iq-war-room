@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "captured": "2026-12-23T21:21:41.837403+00:00",
+  "captured": "2026-12-24T01:57:45.479244+00:00",
   "ratingSource": "https://barttorvik.com/trank.php?year=2027",
   "scheduleSource": "https://www.cbssports.com/college-basketball/schedule/ALL/20261223/",
   "matchups": [
@@ -2282,7 +2282,7 @@
           "players": [
             {
               "name": "Kayvaun Mulready",
-              "pos": "SF",
+              "pos": "G",
               "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 33.5,
@@ -2310,7 +2310,7 @@
             },
             {
               "name": "Jaland Lowe",
-              "pos": "PG",
+              "pos": "G",
               "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 32.9,
@@ -2338,7 +2338,7 @@
             },
             {
               "name": "Elmarko Jackson",
-              "pos": "SG",
+              "pos": "G",
               "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 31.6,
@@ -2394,7 +2394,7 @@
             },
             {
               "name": "Josiah Parker",
-              "pos": "PF",
+              "pos": "F",
               "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 20.9,
@@ -2671,62 +2671,6 @@
               "blk": 0,
               "stl": 0,
               "tendencies": "See box-score profile"
-            },
-            {
-              "name": "NJ Benson",
-              "pos": "F",
-              "status": "Out",
-              "role": "Bench / depth",
-              "expected": 0,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 0,
-              "usage": null,
-              "minutes": null,
-              "points": null,
-              "fga": null,
-              "three": null,
-              "fta": null,
-              "reb": null,
-              "oreb": null,
-              "ast": null,
-              "to": null,
-              "blk": null,
-              "stl": null,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Vyctorius Miller",
-              "pos": "G",
-              "status": "Out",
-              "role": "Bench / depth",
-              "expected": 0,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 0,
-              "usage": null,
-              "minutes": null,
-              "points": null,
-              "fga": null,
-              "three": null,
-              "fta": null,
-              "reb": null,
-              "oreb": null,
-              "ast": null,
-              "to": null,
-              "blk": null,
-              "stl": null,
-              "tendencies": "See box-score profile"
             }
           ],
           "top": {
@@ -2821,11 +2765,10 @@
               }
             ]
           },
-          "alerts": [],
-          "availability": {
-            "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3810",
-            "checked": "2026-12-23T21:21:41.082945+00:00"
-          },
+          "alerts": [
+            "Prior starts used for projection. No RotoWire slate entry matched."
+          ],
+          "availability": null,
           "lastStarters": [
             "Josiah Parker",
             "Vince Iwuchukwu",
@@ -3493,8 +3436,11 @@
         }
       ],
       "scouting": null,
-      "state": "In Progress",
-      "final": null
+      "state": "Final",
+      "final": [
+        63,
+        87
+      ]
     },
     {
       "id": "401929173",
@@ -3938,12 +3884,9 @@
             ]
           },
           "alerts": [
-            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback."
+            "Prior starts used for projection. No RotoWire slate entry matched."
           ],
-          "availability": {
-            "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3809",
-            "checked": "2026-12-23T21:21:41.533381+00:00"
-          },
+          "availability": null,
           "lastStarters": [
             "Fynn Lastring",
             "Tunde Vahlberg Fasasi",
@@ -3993,7 +3936,7 @@
           "players": [
             {
               "name": "Damari Wheeler-Thomas",
-              "pos": "PG",
+              "pos": "G",
               "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 27.5,
@@ -4021,7 +3964,7 @@
             },
             {
               "name": "Aginaldo Neto",
-              "pos": "SG",
+              "pos": "G",
               "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 27.0,
@@ -4049,7 +3992,7 @@
             },
             {
               "name": "Dovydas Butka",
-              "pos": "PF",
+              "pos": "F",
               "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 26.2,
@@ -4077,7 +4020,7 @@
             },
             {
               "name": "Spencer Ahrens",
-              "pos": "C",
+              "pos": "F",
               "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 25.1,
@@ -4105,7 +4048,7 @@
             },
             {
               "name": "Julian Bowie",
-              "pos": "SF",
+              "pos": "G",
               "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 17.2,
@@ -4504,11 +4447,10 @@
               }
             ]
           },
-          "alerts": [],
-          "availability": {
-            "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3809",
-            "checked": "2026-12-23T21:21:41.533381+00:00"
-          },
+          "alerts": [
+            "Prior starts used for projection. No RotoWire slate entry matched."
+          ],
+          "availability": null,
           "lastStarters": [
             "Dovydas Butka",
             "Spencer Ahrens",
@@ -4612,8 +4554,11 @@
         }
       ],
       "scouting": null,
-      "state": "In Progress",
-      "final": null
+      "state": "Final",
+      "final": [
+        73,
+        61
+      ]
     },
     {
       "id": "401920576",
@@ -4632,7 +4577,7 @@
               "pos": "PF",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 32.0,
+              "expected": 32.2,
               "logs": [
                 26,
                 32,
@@ -4660,7 +4605,7 @@
               "pos": "SG",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 27.8,
+              "expected": 27.9,
               "logs": [
                 23,
                 32,
@@ -4688,7 +4633,7 @@
               "pos": "C",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 26.5,
+              "expected": 26.7,
               "logs": [
                 25,
                 25,
@@ -4716,7 +4661,7 @@
               "pos": "SF",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 20.0,
+              "expected": 20.1,
               "logs": [
                 16,
                 19,
@@ -4772,7 +4717,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 21.5,
+              "expected": 21.6,
               "logs": [
                 14,
                 20,
@@ -4800,7 +4745,7 @@
               "pos": "F",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 18.4,
+              "expected": 18.5,
               "logs": [
                 19,
                 16,
@@ -4828,7 +4773,7 @@
               "pos": "SF",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 13.7,
+              "expected": 13.8,
               "logs": [
                 15,
                 10,
@@ -4884,7 +4829,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 8.4,
+              "expected": 8.5,
               "logs": [
                 6,
                 null,
@@ -4912,7 +4857,7 @@
               "pos": "F",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 5.7,
+              "expected": 5.8,
               "logs": [
                 8,
                 3,
@@ -4992,34 +4937,6 @@
               "tendencies": "See box-score profile"
             },
             {
-              "name": "Colton Crowdis",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 1.1,
-              "logs": [
-                null,
-                null,
-                1,
-                null,
-                1
-              ],
-              "gp": 5,
-              "usage": 19.4,
-              "minutes": 1,
-              "points": 0,
-              "fga": 0.4,
-              "three": 0,
-              "fta": 0,
-              "reb": 0.2,
-              "oreb": 0,
-              "ast": 0.2,
-              "to": 0,
-              "blk": 0.2,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            },
-            {
               "name": "Nigel James Jr.",
               "pos": "G",
               "status": "Out",
@@ -5074,6 +4991,34 @@
               "blk": 0,
               "stl": 0,
               "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Colton Crowdis",
+              "pos": "G",
+              "status": "Out",
+              "role": "Bench / depth",
+              "expected": 0,
+              "logs": [
+                null,
+                null,
+                1,
+                null,
+                1
+              ],
+              "gp": 5,
+              "usage": 19.4,
+              "minutes": 1,
+              "points": 0,
+              "fga": 0.4,
+              "three": 0,
+              "fta": 0,
+              "reb": 0.2,
+              "oreb": 0,
+              "ast": 0.2,
+              "to": 0,
+              "blk": 0.2,
+              "stl": 0,
+              "tendencies": "See box-score profile"
             }
           ],
           "top": {
@@ -5110,11 +5055,11 @@
             "expected": [
               {
                 "name": "Royce Parham",
-                "value": 32.0
+                "value": 32.2
               },
               {
                 "name": "Adrien Stevens",
-                "value": 27.8
+                "value": 27.9
               }
             ],
             "fga": [
@@ -5169,12 +5114,11 @@
             ]
           },
           "alerts": [
-            "RotoWire projection differs from the most recent documented starting five.",
-            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
+            "RotoWire projection differs from the most recent documented starting five."
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3809",
-            "checked": "2026-12-23T21:21:41.533381+00:00"
+            "checked": "2026-12-24T01:57:43.783879+00:00"
           },
           "lastStarters": [
             "Sananda Fru",
@@ -5337,7 +5281,7 @@
             {
               "name": "Jalen Jackson",
               "pos": "PG",
-              "status": "Game-time decision",
+              "status": "Unconfirmed",
               "role": "Projected starter",
               "expected": 15.1,
               "logs": [
@@ -5736,13 +5680,11 @@
             ]
           },
           "alerts": [
-            "RotoWire projection differs from the most recent documented starting five.",
-            "Jalen Jackson is a game-time decision. Minutes are conditional on playing.",
-            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
+            "RotoWire projection differs from the most recent documented starting five."
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3809",
-            "checked": "2026-12-23T21:21:41.533381+00:00"
+            "checked": "2026-12-24T01:57:43.783879+00:00"
           },
           "lastStarters": [
             "Asim Djulovic",
@@ -5787,21 +5729,7 @@
           ]
         }
       ],
-      "projection": {
-        "full": [
-          75,
-          71
-        ],
-        "half": [
-          38,
-          34
-        ],
-        "pace": 68.6,
-        "total": 146,
-        "halfTotal": 72,
-        "margin": 4,
-        "winner": "Marquette"
-      },
+      "projection": null,
       "comparison": [
         {
           "label": "Primary scorers",
@@ -5830,7 +5758,7 @@
         {
           "label": "Starting five",
           "values": [
-            48.1,
+            48.3,
             47.8
           ],
           "meaning": "Projected scoring contribution only"
@@ -5838,7 +5766,7 @@
         {
           "label": "Bench",
           "values": [
-            25.4,
+            25.5,
             27.5
           ],
           "meaning": "Projected scoring contribution only"
@@ -5861,38 +5789,11 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
-      "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-23T21:21:53.785691+00:00",
-        "spread": [
-          -8.5,
-          8.5
-        ],
-        "total": 145.5,
-        "side": "Butler",
-        "sideIndex": 1,
-        "spreadLine": 8.5,
-        "spreadGap": 4.5,
-        "totalDirection": "Over",
-        "totalGap": 0.5
-      },
-      "halfMarket": {
-        "provider": "DraftKings",
-        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-23T21:21:54.242276+00:00",
-        "spread": [
-          -4.5,
-          4.5
-        ],
-        "total": 67.5,
-        "sideIndex": 1,
-        "spreadGap": 0.5,
-        "totalDirection": "Over",
-        "totalGap": 4.5
-      }
+      "state": "Final",
+      "final": [
+        80,
+        77
+      ]
     },
     {
       "id": "401917589",
@@ -6420,12 +6321,11 @@
             ]
           },
           "alerts": [
-            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback.",
-            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
+            "RotoWire lineup contains a duplicate or unavailable starter. Using prior starters as a fallback."
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3809",
-            "checked": "2026-12-23T21:21:41.533381+00:00"
+            "checked": "2026-12-24T01:57:43.783879+00:00"
           },
           "lastStarters": [
             "Elijah Mahi",
@@ -6931,12 +6831,10 @@
               }
             ]
           },
-          "alerts": [
-            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
-          ],
+          "alerts": [],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3809",
-            "checked": "2026-12-23T21:21:41.533381+00:00"
+            "checked": "2026-12-24T01:57:43.783879+00:00"
           },
           "lastStarters": [
             "DeShawn Gory",
@@ -6981,21 +6879,7 @@
           ]
         }
       ],
-      "projection": {
-        "full": [
-          82,
-          85
-        ],
-        "half": [
-          41,
-          41
-        ],
-        "pace": 72.0,
-        "total": 167,
-        "halfTotal": 82,
-        "margin": 3,
-        "winner": "Oregon State"
-      },
+      "projection": null,
       "comparison": [
         {
           "label": "Primary scorers",
@@ -7055,38 +6939,11 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
-      "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-23T21:21:53.785691+00:00",
-        "spread": [
-          2.5,
-          -2.5
-        ],
-        "total": 167.5,
-        "side": "Oregon State",
-        "sideIndex": 1,
-        "spreadLine": -2.5,
-        "spreadGap": 0.5,
-        "totalDirection": "Under",
-        "totalGap": 0.5
-      },
-      "halfMarket": {
-        "provider": "DraftKings",
-        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-23T21:21:54.242276+00:00",
-        "spread": [
-          1.5,
-          -1.5
-        ],
-        "total": 78.5,
-        "sideIndex": 0,
-        "spreadGap": 1.5,
-        "totalDirection": "Over",
-        "totalGap": 3.5
-      }
+      "state": "Final",
+      "final": [
+        100,
+        85
+      ]
     },
     {
       "id": "401920863",
@@ -8132,8 +7989,11 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null
+      "state": "Final",
+      "final": [
+        60,
+        105
+      ]
     },
     {
       "id": "401911194",
@@ -9443,8 +9303,11 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null
+      "state": "Final",
+      "final": [
+        54,
+        71
+      ]
     },
     {
       "id": "401920577",
@@ -10000,12 +9863,11 @@
             ]
           },
           "alerts": [
-            "RotoWire projection differs from the most recent documented starting five.",
-            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
+            "RotoWire projection differs from the most recent documented starting five."
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3811",
-            "checked": "2026-12-23T21:21:41.533667+00:00"
+            "checked": "2026-12-24T01:57:45.148290+00:00"
           },
           "lastStarters": [
             "Ruben Prey",
@@ -10058,7 +9920,7 @@
               "pos": "SG",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 25.4,
+              "expected": 25.8,
               "logs": [
                 33,
                 22,
@@ -10086,7 +9948,7 @@
               "pos": "SF",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 23.8,
+              "expected": 24.2,
               "logs": [
                 21,
                 26,
@@ -10114,7 +9976,7 @@
               "pos": "PF",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 20.3,
+              "expected": 20.6,
               "logs": [
                 29,
                 12,
@@ -10142,7 +10004,7 @@
               "pos": "C",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 18.6,
+              "expected": 18.9,
               "logs": [
                 35,
                 11,
@@ -10170,7 +10032,7 @@
               "pos": "PG",
               "status": "Unconfirmed",
               "role": "Projected starter",
-              "expected": 17.3,
+              "expected": 17.6,
               "logs": [
                 29,
                 19,
@@ -10198,7 +10060,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 20.0,
+              "expected": 20.3,
               "logs": [
                 26,
                 16,
@@ -10226,7 +10088,7 @@
               "pos": "F",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 15.4,
+              "expected": 15.7,
               "logs": [
                 null,
                 7,
@@ -10254,7 +10116,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 11.8,
+              "expected": 12.0,
               "logs": [
                 13,
                 17,
@@ -10282,7 +10144,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 11.5,
+              "expected": 11.7,
               "logs": [
                 null,
                 null,
@@ -10310,7 +10172,7 @@
               "pos": "F",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 11.5,
+              "expected": 11.7,
               "logs": [
                 3,
                 21,
@@ -10338,7 +10200,7 @@
               "pos": "G",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 10.9,
+              "expected": 11.1,
               "logs": [
                 null,
                 24,
@@ -10366,7 +10228,7 @@
               "pos": "F",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 7.5,
+              "expected": 7.7,
               "logs": [
                 5,
                 20,
@@ -10390,39 +10252,11 @@
               "tendencies": "See box-score profile"
             },
             {
-              "name": "Theo Airhienbuwa",
-              "pos": "F",
-              "status": "Game-time decision",
-              "role": "Bench / depth",
-              "expected": 3.5,
-              "logs": [
-                6,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 3,
-              "usage": 11.4,
-              "minutes": 7.7,
-              "points": 1,
-              "fga": 1,
-              "three": 0,
-              "fta": 0.7,
-              "reb": 1.3,
-              "oreb": 0.7,
-              "ast": 0,
-              "to": 0.3,
-              "blk": 0.3,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            },
-            {
               "name": "Abdulai Fanta Kabba",
               "pos": "C",
               "status": "Unconfirmed",
               "role": "Bench / depth",
-              "expected": 2.5,
+              "expected": 2.6,
               "logs": [
                 null,
                 5,
@@ -10472,6 +10306,34 @@
               "blk": 0.1,
               "stl": 0.8,
               "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Theo Airhienbuwa",
+              "pos": "F",
+              "status": "Out",
+              "role": "Bench / depth",
+              "expected": 0,
+              "logs": [
+                6,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 3,
+              "usage": 11.4,
+              "minutes": 7.7,
+              "points": 1,
+              "fga": 1,
+              "three": 0,
+              "fta": 0.7,
+              "reb": 1.3,
+              "oreb": 0.7,
+              "ast": 0,
+              "to": 0.3,
+              "blk": 0.3,
+              "stl": 0,
+              "tendencies": "See box-score profile"
             }
           ],
           "top": {
@@ -10508,11 +10370,11 @@
             "expected": [
               {
                 "name": "Roddie Anderson III",
-                "value": 25.4
+                "value": 25.8
               },
               {
                 "name": "Rodney Brown Jr.",
-                "value": 23.8
+                "value": 24.2
               }
             ],
             "fga": [
@@ -10566,13 +10428,10 @@
               }
             ]
           },
-          "alerts": [
-            "Theo Airhienbuwa is a game-time decision. Minutes are conditional on playing.",
-            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
-          ],
+          "alerts": [],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3811",
-            "checked": "2026-12-23T21:21:41.533667+00:00"
+            "checked": "2026-12-24T01:57:45.148290+00:00"
           },
           "lastStarters": [
             "Devin Williams",
@@ -10617,21 +10476,7 @@
           ]
         }
       ],
-      "projection": {
-        "full": [
-          75,
-          71
-        ],
-        "half": [
-          36,
-          34
-        ],
-        "pace": 69.2,
-        "total": 146,
-        "halfTotal": 70,
-        "margin": 4,
-        "winner": "St. John's"
-      },
+      "projection": null,
       "comparison": [
         {
           "label": "Primary scorers",
@@ -10661,7 +10506,7 @@
           "label": "Starting five",
           "values": [
             67.7,
-            38.3
+            38.9
           ],
           "meaning": "Projected scoring contribution only"
         },
@@ -10669,7 +10514,7 @@
           "label": "Bench",
           "values": [
             9.7,
-            30.9
+            31.4
           ],
           "meaning": "Projected scoring contribution only"
         },
@@ -10691,38 +10536,8 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
-      "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-23T21:21:53.785691+00:00",
-        "spread": [
-          -7.5,
-          7.5
-        ],
-        "total": 140.5,
-        "side": "Seton Hall",
-        "sideIndex": 1,
-        "spreadLine": 7.5,
-        "spreadGap": 3.5,
-        "totalDirection": "Over",
-        "totalGap": 5.5
-      },
-      "halfMarket": {
-        "provider": "DraftKings",
-        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-23T21:21:54.242276+00:00",
-        "spread": [
-          -3.5,
-          3.5
-        ],
-        "total": 65.5,
-        "sideIndex": 1,
-        "spreadGap": 1.5,
-        "totalDirection": "Over",
-        "totalGap": 4.5
-      }
+      "state": "In Progress",
+      "final": null
     },
     {
       "id": "401921738",
@@ -11222,8 +11037,7 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched.",
-            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
+            "Prior starts used for projection. No RotoWire slate entry matched."
           ],
           "availability": null,
           "lastStarters": [
@@ -11731,8 +11545,7 @@
             ]
           },
           "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched.",
-            "Bart Torvik ratings retrieved at 2026-12-19T05:17:04.984782+00:00"
+            "Prior starts used for projection. No RotoWire slate entry matched."
           ],
           "availability": null,
           "lastStarters": [
@@ -11778,21 +11591,7 @@
           ]
         }
       ],
-      "projection": {
-        "full": [
-          69,
-          80
-        ],
-        "half": [
-          34,
-          39
-        ],
-        "pace": 66.5,
-        "total": 149,
-        "halfTotal": 73,
-        "margin": 11,
-        "winner": "Arizona State"
-      },
+      "projection": null,
       "comparison": [
         {
           "label": "Primary scorers",
@@ -11852,38 +11651,8 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null,
-      "ratingsAsOf": "2026-12-19T05:17:04.984782+00:00",
-      "market": {
-        "provider": "Draft Kings",
-        "observed": "2026-12-23T21:21:53.785691+00:00",
-        "spread": [
-          21.5,
-          -21.5
-        ],
-        "total": 145.5,
-        "side": "Idaho",
-        "sideIndex": 0,
-        "spreadLine": 21.5,
-        "spreadGap": 10.5,
-        "totalDirection": "Over",
-        "totalGap": 3.5
-      },
-      "halfMarket": {
-        "provider": "DraftKings",
-        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
-        "observed": "2026-12-23T21:21:54.242276+00:00",
-        "spread": [
-          12.5,
-          -12.5
-        ],
-        "total": 69.5,
-        "sideIndex": 0,
-        "spreadGap": 7.5,
-        "totalDirection": "Over",
-        "totalGap": 3.5
-      }
+      "state": "Halftime",
+      "final": null
     }
   ]
 }
