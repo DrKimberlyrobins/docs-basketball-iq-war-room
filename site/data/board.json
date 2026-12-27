@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "captured": "2026-12-27T16:39:24.165554+00:00",
+  "captured": "2026-12-27T21:04:24.022350+00:00",
   "ratingSource": "https://barttorvik.com/trank.php?year=2027",
   "scheduleSource": "https://www.cbssports.com/college-basketball/schedule/ALL/20261227/",
   "matchups": [
@@ -1076,8 +1076,11 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null
+      "state": "Final",
+      "final": [
+        77,
+        100
+      ]
     },
     {
       "id": "401911260",
@@ -2227,7 +2230,7 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
+      "state": "Halftime",
       "final": null
     },
     {
@@ -3254,7 +3257,7 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
+      "state": "In Progress",
       "final": null
     },
     {
@@ -4505,7 +4508,7 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
+      "state": "In Progress",
       "final": null
     }
   ]
