@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "captured": "2026-12-28T08:11:40.083052+00:00",
+  "captured": "2026-12-28T19:06:11.423904+00:00",
   "ratingSource": "https://barttorvik.com/trank.php?year=2027",
   "scheduleSource": "https://www.cbssports.com/college-basketball/schedule/ALL/20261228/",
   "matchups": [
@@ -616,8 +616,11 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null
+      "state": "Final",
+      "final": [
+        48,
+        121
+      ]
     },
     {
       "id": "401919767",
@@ -1287,8 +1290,11 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null
+      "state": "Final",
+      "final": [
+        46,
+        89
+      ]
     },
     {
       "id": "401923267",
@@ -1930,7 +1936,7 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
+      "state": "In Progress",
       "final": null
     },
     {
@@ -2573,1094 +2579,7 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
-      "final": null
-    },
-    {
-      "id": "401922289",
-      "tip": "2026-12-28T19:00Z",
-      "venue": "G.B. Hodge Center",
-      "neutral": false,
-      "source": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922289",
-      "teams": [
-        {
-          "name": "Virginia Lynchburg",
-          "id": "3229",
-          "logo": "https://a.espncdn.com/guid/8f1a710b-059e-e163-011f-4accd52cd3dc/logos/default.png",
-          "players": [
-            {
-              "name": "Jacob Newman",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 32.1,
-              "logs": [
-                40,
-                40,
-                40,
-                40,
-                40
-              ],
-              "gp": 12,
-              "usage": 24.6,
-              "minutes": 36.2,
-              "points": 13.7,
-              "fga": 13,
-              "three": 0.3,
-              "fta": 6.6,
-              "reb": 1.7,
-              "oreb": 0.4,
-              "ast": 2,
-              "to": 3.2,
-              "blk": 0,
-              "stl": 0.7,
-              "tendencies": "Top two in free-throw volume (6.6/game) \u00b7 Top two in recorded assists (2/game)"
-            },
-            {
-              "name": "Raheem Bradley",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 31.1,
-              "logs": [
-                40,
-                40,
-                40,
-                34,
-                40
-              ],
-              "gp": 11,
-              "usage": 18.6,
-              "minutes": 34.8,
-              "points": 9,
-              "fga": 11.3,
-              "three": 6.2,
-              "fta": 1.5,
-              "reb": 4.1,
-              "oreb": 1,
-              "ast": 1.5,
-              "to": 1.9,
-              "blk": 0.2,
-              "stl": 1.3,
-              "tendencies": "Top two in offensive rebounding (1/game) \u00b7 Top two in blocks (0.2/game) \u00b7 Top two in three-point attempts (6.2/game)"
-            },
-            {
-              "name": "Isaiah Robinson",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 27.4,
-              "logs": [
-                40,
-                32,
-                32,
-                31,
-                30
-              ],
-              "gp": 5,
-              "usage": 10.8,
-              "minutes": 33,
-              "points": 3.8,
-              "fga": 5.2,
-              "three": 1.4,
-              "fta": 1.2,
-              "reb": 2.6,
-              "oreb": 0.6,
-              "ast": 0.6,
-              "to": 1.6,
-              "blk": 0.2,
-              "stl": 0.2,
-              "tendencies": "Limited recorded assists for expected floor time"
-            },
-            {
-              "name": "Zephaniah Williams",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 26.9,
-              "logs": [
-                40,
-                32,
-                29,
-                31,
-                36
-              ],
-              "gp": 10,
-              "usage": 16.4,
-              "minutes": 30,
-              "points": 8.2,
-              "fga": 8.4,
-              "three": 1.7,
-              "fta": 1.8,
-              "reb": 3.1,
-              "oreb": 0.8,
-              "ast": 0.7,
-              "to": 1.4,
-              "blk": 0.1,
-              "stl": 0.9,
-              "tendencies": "Limited recorded assists for expected floor time"
-            },
-            {
-              "name": "Donovan Peterson",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 25.8,
-              "logs": [
-                null,
-                16,
-                null,
-                34,
-                40
-              ],
-              "gp": 10,
-              "usage": 24.5,
-              "minutes": 32.8,
-              "points": 13,
-              "fga": 13.3,
-              "three": 5.9,
-              "fta": 3.7,
-              "reb": 5.4,
-              "oreb": 0.8,
-              "ast": 1.7,
-              "to": 2.5,
-              "blk": 0.2,
-              "stl": 0.7,
-              "tendencies": "Top two in shot volume (13.3/game) \u00b7 Top two in free-throw volume (3.7/game) \u00b7 Top two in recorded assists (1.7/game) \u00b7 Top two in three-point attempts (5.9/game)"
-            },
-            {
-              "name": "Mohamed Diaby",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 17.5,
-              "logs": [
-                null,
-                40,
-                31,
-                null,
-                null
-              ],
-              "gp": 9,
-              "usage": 23.0,
-              "minutes": 34.6,
-              "points": 12.1,
-              "fga": 15.2,
-              "three": 4.8,
-              "fta": 2.4,
-              "reb": 8.1,
-              "oreb": 2,
-              "ast": 1.1,
-              "to": 1.1,
-              "blk": 1.4,
-              "stl": 1.1,
-              "tendencies": "Top two in shot volume (15.2/game) \u00b7 Top two in offensive rebounding (2/game) \u00b7 Top two in blocks (1.4/game)"
-            },
-            {
-              "name": "Aeneas Davis",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 17.5,
-              "logs": [
-                null,
-                null,
-                28,
-                null,
-                14
-              ],
-              "gp": 2,
-              "usage": 6.6,
-              "minutes": 21,
-              "points": 0,
-              "fga": 1.5,
-              "three": 1,
-              "fta": 0,
-              "reb": 2,
-              "oreb": 0.5,
-              "ast": 0,
-              "to": 1.5,
-              "blk": 0,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Jeremiah Streeter",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 13.1,
-              "logs": [
-                40,
-                null,
-                null,
-                17,
-                null
-              ],
-              "gp": 6,
-              "usage": 14.8,
-              "minutes": 22,
-              "points": 5.2,
-              "fga": 5,
-              "three": 3.3,
-              "fta": 0.3,
-              "reb": 2.3,
-              "oreb": 0.5,
-              "ast": 0.7,
-              "to": 1.7,
-              "blk": 0,
-              "stl": 1.5,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Jordan Barr",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 8.6,
-              "logs": [
-                null,
-                null,
-                null,
-                11,
-                null
-              ],
-              "gp": 7,
-              "usage": 18.1,
-              "minutes": 29,
-              "points": 6.6,
-              "fga": 8.9,
-              "three": 3.9,
-              "fta": 1.3,
-              "reb": 2,
-              "oreb": 0.3,
-              "ast": 1.1,
-              "to": 2,
-              "blk": 0,
-              "stl": 1.3,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Teryck White",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 3,
-              "usage": 20.3,
-              "minutes": 19,
-              "points": 7.7,
-              "fga": 6.7,
-              "three": 2.7,
-              "fta": 2,
-              "reb": 1,
-              "oreb": 0.3,
-              "ast": 0.3,
-              "to": 1,
-              "blk": 0.3,
-              "stl": 2.7,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Isaiah Dennis",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 3,
-              "usage": 25.8,
-              "minutes": 14.3,
-              "points": 8,
-              "fga": 6.7,
-              "three": 3.3,
-              "fta": 2,
-              "reb": 1.7,
-              "oreb": 1,
-              "ast": 1.3,
-              "to": 0.7,
-              "blk": 0.7,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            }
-          ],
-          "top": {
-            "points": [
-              {
-                "name": "Jacob Newman",
-                "value": 13.7
-              },
-              {
-                "name": "Donovan Peterson",
-                "value": 13
-              }
-            ],
-            "reb": [
-              {
-                "name": "Mohamed Diaby",
-                "value": 8.1
-              },
-              {
-                "name": "Donovan Peterson",
-                "value": 5.4
-              }
-            ],
-            "ast": [
-              {
-                "name": "Jacob Newman",
-                "value": 2
-              },
-              {
-                "name": "Donovan Peterson",
-                "value": 1.7
-              }
-            ],
-            "expected": [
-              {
-                "name": "Jacob Newman",
-                "value": 32.1
-              },
-              {
-                "name": "Raheem Bradley",
-                "value": 31.1
-              }
-            ],
-            "fga": [
-              {
-                "name": "Mohamed Diaby",
-                "value": 15.2
-              },
-              {
-                "name": "Donovan Peterson",
-                "value": 13.3
-              }
-            ],
-            "fta": [
-              {
-                "name": "Jacob Newman",
-                "value": 6.6
-              },
-              {
-                "name": "Donovan Peterson",
-                "value": 3.7
-              }
-            ],
-            "oreb": [
-              {
-                "name": "Mohamed Diaby",
-                "value": 2
-              },
-              {
-                "name": "Raheem Bradley",
-                "value": 1
-              }
-            ],
-            "blk": [
-              {
-                "name": "Mohamed Diaby",
-                "value": 1.4
-              },
-              {
-                "name": "Raheem Bradley",
-                "value": 0.2
-              }
-            ],
-            "three": [
-              {
-                "name": "Raheem Bradley",
-                "value": 6.2
-              },
-              {
-                "name": "Donovan Peterson",
-                "value": 5.9
-              }
-            ]
-          },
-          "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
-          ],
-          "availability": null,
-          "lastStarters": [
-            "Isaiah Robinson",
-            "Donovan Peterson",
-            "Raheem Bradley",
-            "Zephaniah Williams",
-            "Jacob Newman"
-          ],
-          "stats": {
-            "sample": 12,
-            "adjO": null,
-            "adjD": null,
-            "pace": null,
-            "sos": -8.5,
-            "sosGames": 8,
-            "paint": 58.8,
-            "perimeter": 41.8,
-            "halfShare": 0.47381656620577556
-          },
-          "source": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/3229/season/2027",
-          "logs": [
-            {
-              "opponent": "James Madison",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929452"
-            },
-            {
-              "opponent": "East Tennessee State",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401926107"
-            },
-            {
-              "opponent": "Radford",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401922056"
-            },
-            {
-              "opponent": "Wofford",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401926213"
-            },
-            {
-              "opponent": "Norfolk State",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401925902"
-            }
-          ]
-        },
-        {
-          "name": "South Carolina Upstate",
-          "id": "2908",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
-          "players": [
-            {
-              "name": "Ries Naugle",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 25.7,
-              "logs": [
-                33,
-                32,
-                29,
-                29,
-                20
-              ],
-              "gp": 15,
-              "usage": 14.2,
-              "minutes": 28.7,
-              "points": 7.8,
-              "fga": 6.9,
-              "three": 3.9,
-              "fta": 1,
-              "reb": 2.6,
-              "oreb": 0.5,
-              "ast": 2.1,
-              "to": 0.9,
-              "blk": 0.6,
-              "stl": 0.7,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Derek Edmond",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 24.3,
-              "logs": [
-                30,
-                37,
-                27,
-                23,
-                20
-              ],
-              "gp": 15,
-              "usage": 17.5,
-              "minutes": 26.6,
-              "points": 7.2,
-              "fga": 7.5,
-              "three": 4.9,
-              "fta": 2,
-              "reb": 4.1,
-              "oreb": 1.4,
-              "ast": 1.1,
-              "to": 1.1,
-              "blk": 0.3,
-              "stl": 0.9,
-              "tendencies": "Top two in three-point attempts (4.9/game)"
-            },
-            {
-              "name": "Miles Webb",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 23.9,
-              "logs": [
-                31,
-                29,
-                21,
-                24,
-                33
-              ],
-              "gp": 14,
-              "usage": 26.5,
-              "minutes": 24.9,
-              "points": 13.9,
-              "fga": 9.6,
-              "three": 0.4,
-              "fta": 4,
-              "reb": 6.4,
-              "oreb": 1.8,
-              "ast": 0.7,
-              "to": 1.9,
-              "blk": 0.8,
-              "stl": 0.4,
-              "tendencies": "Top two in shot volume (9.6/game) \u00b7 Top two in free-throw volume (4/game) \u00b7 Top two in offensive rebounding (1.8/game) \u00b7 Top two in blocks (0.8/game) \u00b7 Limited recorded assists for expected floor time"
-            },
-            {
-              "name": "Jalyn Patterson",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 23.8,
-              "logs": [
-                30,
-                25,
-                34,
-                18,
-                26
-              ],
-              "gp": 15,
-              "usage": 25.2,
-              "minutes": 26.5,
-              "points": 11.5,
-              "fga": 9.6,
-              "three": 4.7,
-              "fta": 2.7,
-              "reb": 2.4,
-              "oreb": 0.6,
-              "ast": 2.7,
-              "to": 2.7,
-              "blk": 0.3,
-              "stl": 1.2,
-              "tendencies": "Top two in shot volume (9.6/game) \u00b7 Top two in recorded assists (2.7/game)"
-            },
-            {
-              "name": "David Tubek",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Projected starter",
-              "expected": 21.4,
-              "logs": [
-                25,
-                24,
-                25,
-                23,
-                26
-              ],
-              "gp": 14,
-              "usage": 26.8,
-              "minutes": 22.5,
-              "points": 11,
-              "fga": 9.6,
-              "three": 3.8,
-              "fta": 2,
-              "reb": 6.1,
-              "oreb": 0.9,
-              "ast": 0.8,
-              "to": 1.4,
-              "blk": 0.1,
-              "stl": 0.3,
-              "tendencies": "Limited recorded assists for expected floor time"
-            },
-            {
-              "name": "Waqo Tessema",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 22.9,
-              "logs": [
-                null,
-                null,
-                null,
-                24,
-                27
-              ],
-              "gp": 2,
-              "usage": 19.0,
-              "minutes": 25.5,
-              "points": 9,
-              "fga": 7.5,
-              "three": 7,
-              "fta": 1,
-              "reb": 2.5,
-              "oreb": 0.5,
-              "ast": 1.5,
-              "to": 1,
-              "blk": 0,
-              "stl": 0.5,
-              "tendencies": "Top two in three-point attempts (7/game)"
-            },
-            {
-              "name": "Amont'e Allen-Johnson",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 19.8,
-              "logs": [
-                21,
-                15,
-                27,
-                19,
-                21
-              ],
-              "gp": 15,
-              "usage": 19.0,
-              "minutes": 24.9,
-              "points": 6.5,
-              "fga": 6,
-              "three": 1.3,
-              "fta": 2.7,
-              "reb": 3,
-              "oreb": 0.9,
-              "ast": 3.7,
-              "to": 2.3,
-              "blk": 0.3,
-              "stl": 0.9,
-              "tendencies": "Top two in recorded assists (3.7/game)"
-            },
-            {
-              "name": "Alessandro Perotti",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 15.7,
-              "logs": [
-                12,
-                16,
-                23,
-                19,
-                18
-              ],
-              "gp": 14,
-              "usage": 19.8,
-              "minutes": 17.3,
-              "points": 6.9,
-              "fga": 4.1,
-              "three": 0,
-              "fta": 3.2,
-              "reb": 4.6,
-              "oreb": 1.5,
-              "ast": 0.4,
-              "to": 1.4,
-              "blk": 0.8,
-              "stl": 0.4,
-              "tendencies": "Top two in free-throw volume (3.2/game) \u00b7 Top two in offensive rebounding (1.5/game) \u00b7 Top two in blocks (0.8/game)"
-            },
-            {
-              "name": "Coen Collier",
-              "pos": "C",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 10.9,
-              "logs": [
-                12,
-                11,
-                11,
-                15,
-                7
-              ],
-              "gp": 15,
-              "usage": 10.9,
-              "minutes": 13.9,
-              "points": 2.4,
-              "fga": 2.5,
-              "three": 0.2,
-              "fta": 0.3,
-              "reb": 2.7,
-              "oreb": 1.1,
-              "ast": 0.9,
-              "to": 0.4,
-              "blk": 0.5,
-              "stl": 0.1,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Zachary Johnson",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 5.8,
-              "logs": [
-                6,
-                11,
-                null,
-                3,
-                2
-              ],
-              "gp": 12,
-              "usage": 20.0,
-              "minutes": 8.3,
-              "points": 2.6,
-              "fga": 3.2,
-              "three": 2.4,
-              "fta": 0.4,
-              "reb": 1,
-              "oreb": 0.7,
-              "ast": 0.2,
-              "to": 0.2,
-              "blk": 0.2,
-              "stl": 0.2,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Kejuan Payne II",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 3.4,
-              "logs": [
-                null,
-                null,
-                3,
-                null,
-                null
-              ],
-              "gp": 4,
-              "usage": 23.6,
-              "minutes": 12.5,
-              "points": 3.5,
-              "fga": 3.8,
-              "three": 0,
-              "fta": 1.2,
-              "reb": 1.8,
-              "oreb": 0.8,
-              "ast": 0.8,
-              "to": 1.2,
-              "blk": 0,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "CJ Rich",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": 2.3,
-              "logs": [
-                null,
-                null,
-                null,
-                3,
-                null
-              ],
-              "gp": 5,
-              "usage": 9.6,
-              "minutes": 6.8,
-              "points": 0.8,
-              "fga": 1,
-              "three": 0.4,
-              "fta": 0,
-              "reb": 1.2,
-              "oreb": 0.2,
-              "ast": 0.4,
-              "to": 0.4,
-              "blk": 0,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Joe Baldwin",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 5,
-              "usage": 15.4,
-              "minutes": 2.6,
-              "points": 1.2,
-              "fga": 0.4,
-              "three": 0.2,
-              "fta": 1,
-              "reb": 2,
-              "oreb": 1,
-              "ast": 0.4,
-              "to": 0,
-              "blk": 0,
-              "stl": 0.2,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Noah Mvula",
-              "pos": "G",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 3,
-              "usage": 13.4,
-              "minutes": 3.3,
-              "points": 0.3,
-              "fga": 0.7,
-              "three": 0.3,
-              "fta": 0.7,
-              "reb": 0.3,
-              "oreb": 0.3,
-              "ast": 0,
-              "to": 0,
-              "blk": 0,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            },
-            {
-              "name": "Andrej Radivojevic",
-              "pos": "F",
-              "status": "Unconfirmed",
-              "role": "Bench / depth",
-              "expected": null,
-              "logs": [
-                null,
-                null,
-                null,
-                null,
-                null
-              ],
-              "gp": 3,
-              "usage": 10.2,
-              "minutes": 9.7,
-              "points": 0.7,
-              "fga": 1,
-              "three": 0.3,
-              "fta": 0,
-              "reb": 1.3,
-              "oreb": 0,
-              "ast": 0.3,
-              "to": 1,
-              "blk": 0,
-              "stl": 0,
-              "tendencies": "See box-score profile"
-            }
-          ],
-          "top": {
-            "points": [
-              {
-                "name": "Miles Webb",
-                "value": 13.9
-              },
-              {
-                "name": "Jalyn Patterson",
-                "value": 11.5
-              }
-            ],
-            "reb": [
-              {
-                "name": "Miles Webb",
-                "value": 6.4
-              },
-              {
-                "name": "David Tubek",
-                "value": 6.1
-              }
-            ],
-            "ast": [
-              {
-                "name": "Amont'e Allen-Johnson",
-                "value": 3.7
-              },
-              {
-                "name": "Jalyn Patterson",
-                "value": 2.7
-              }
-            ],
-            "expected": [
-              {
-                "name": "Ries Naugle",
-                "value": 25.7
-              },
-              {
-                "name": "Derek Edmond",
-                "value": 24.3
-              }
-            ],
-            "fga": [
-              {
-                "name": "Miles Webb",
-                "value": 9.6
-              },
-              {
-                "name": "Jalyn Patterson",
-                "value": 9.6
-              }
-            ],
-            "fta": [
-              {
-                "name": "Miles Webb",
-                "value": 4
-              },
-              {
-                "name": "Alessandro Perotti",
-                "value": 3.2
-              }
-            ],
-            "oreb": [
-              {
-                "name": "Miles Webb",
-                "value": 1.8
-              },
-              {
-                "name": "Alessandro Perotti",
-                "value": 1.5
-              }
-            ],
-            "blk": [
-              {
-                "name": "Miles Webb",
-                "value": 0.8
-              },
-              {
-                "name": "Alessandro Perotti",
-                "value": 0.8
-              }
-            ],
-            "three": [
-              {
-                "name": "Waqo Tessema",
-                "value": 7
-              },
-              {
-                "name": "Derek Edmond",
-                "value": 4.9
-              }
-            ]
-          },
-          "alerts": [
-            "Prior starts used for projection. No RotoWire slate entry matched."
-          ],
-          "availability": null,
-          "lastStarters": [
-            "Derek Edmond",
-            "David Tubek",
-            "Miles Webb",
-            "Jalyn Patterson",
-            "Ries Naugle"
-          ],
-          "stats": {
-            "sample": 15,
-            "adjO": null,
-            "adjD": null,
-            "pace": null,
-            "sos": -3.8,
-            "sosGames": 12,
-            "paint": 32.3,
-            "perimeter": 34.9,
-            "halfShare": 0.4506805546312497
-          },
-          "source": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2908/season/2027",
-          "logs": [
-            {
-              "opponent": "Georgia Southern",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401921032"
-            },
-            {
-              "opponent": "North Carolina Central",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401922286"
-            },
-            {
-              "opponent": "Davidson",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401922287"
-            },
-            {
-              "opponent": "Butler",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401902285"
-            },
-            {
-              "opponent": "Miami",
-              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401921726"
-            }
-          ]
-        }
-      ],
-      "projection": null,
-      "comparison": [
-        {
-          "label": "Primary scorers",
-          "values": [
-            26.7,
-            25.4
-          ],
-          "meaning": "Combined per-game averages of the two leaders"
-        },
-        {
-          "label": "Rebounders",
-          "values": [
-            13.5,
-            12.5
-          ],
-          "meaning": "Combined per-game averages of the two leaders"
-        },
-        {
-          "label": "Playmakers",
-          "values": [
-            3.7,
-            6.4
-          ],
-          "meaning": "Combined per-game averages of the two leaders"
-        },
-        {
-          "label": "Starting five",
-          "values": [
-            40.9,
-            47.7
-          ],
-          "meaning": "Projected scoring contribution only"
-        },
-        {
-          "label": "Bench",
-          "values": [
-            11.2,
-            21.4
-          ],
-          "meaning": "Projected scoring contribution only"
-        },
-        {
-          "label": "Interior defense",
-          "values": [
-            58.8,
-            32.3
-          ],
-          "meaning": "Opponent paint points per game"
-        },
-        {
-          "label": "Perimeter defense",
-          "values": [
-            41.8,
-            34.9
-          ],
-          "meaning": "Opponent three-point FG percentage"
-        }
-      ],
-      "scouting": null,
-      "state": "Scheduled",
+      "state": "In Progress",
       "final": null
     },
     {
@@ -4359,7 +3278,7 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
+      "state": "In Progress",
       "final": null
     },
     {
@@ -5358,7 +4277,7 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
+      "state": "In Progress",
       "final": null
     },
     {
@@ -6485,7 +5404,1094 @@
         }
       ],
       "scouting": null,
-      "state": "Scheduled",
+      "state": "In Progress",
+      "final": null
+    },
+    {
+      "id": "401922289",
+      "tip": "2026-12-28T19:00Z",
+      "venue": "G.B. Hodge Center",
+      "neutral": false,
+      "source": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922289",
+      "teams": [
+        {
+          "name": "Virginia Lynchburg",
+          "id": "3229",
+          "logo": "https://a.espncdn.com/guid/8f1a710b-059e-e163-011f-4accd52cd3dc/logos/default.png",
+          "players": [
+            {
+              "name": "Jacob Newman",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 32.1,
+              "logs": [
+                40,
+                40,
+                40,
+                40,
+                40
+              ],
+              "gp": 12,
+              "usage": 24.6,
+              "minutes": 36.2,
+              "points": 13.7,
+              "fga": 13,
+              "three": 0.3,
+              "fta": 6.6,
+              "reb": 1.7,
+              "oreb": 0.4,
+              "ast": 2,
+              "to": 3.2,
+              "blk": 0,
+              "stl": 0.7,
+              "tendencies": "Top two in free-throw volume (6.6/game) \u00b7 Top two in recorded assists (2/game)"
+            },
+            {
+              "name": "Raheem Bradley",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 31.1,
+              "logs": [
+                40,
+                40,
+                40,
+                34,
+                40
+              ],
+              "gp": 11,
+              "usage": 18.6,
+              "minutes": 34.8,
+              "points": 9,
+              "fga": 11.3,
+              "three": 6.2,
+              "fta": 1.5,
+              "reb": 4.1,
+              "oreb": 1,
+              "ast": 1.5,
+              "to": 1.9,
+              "blk": 0.2,
+              "stl": 1.3,
+              "tendencies": "Top two in offensive rebounding (1/game) \u00b7 Top two in blocks (0.2/game) \u00b7 Top two in three-point attempts (6.2/game)"
+            },
+            {
+              "name": "Isaiah Robinson",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 27.4,
+              "logs": [
+                40,
+                32,
+                32,
+                31,
+                30
+              ],
+              "gp": 5,
+              "usage": 10.8,
+              "minutes": 33,
+              "points": 3.8,
+              "fga": 5.2,
+              "three": 1.4,
+              "fta": 1.2,
+              "reb": 2.6,
+              "oreb": 0.6,
+              "ast": 0.6,
+              "to": 1.6,
+              "blk": 0.2,
+              "stl": 0.2,
+              "tendencies": "Limited recorded assists for expected floor time"
+            },
+            {
+              "name": "Zephaniah Williams",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 26.9,
+              "logs": [
+                40,
+                32,
+                29,
+                31,
+                36
+              ],
+              "gp": 10,
+              "usage": 16.4,
+              "minutes": 30,
+              "points": 8.2,
+              "fga": 8.4,
+              "three": 1.7,
+              "fta": 1.8,
+              "reb": 3.1,
+              "oreb": 0.8,
+              "ast": 0.7,
+              "to": 1.4,
+              "blk": 0.1,
+              "stl": 0.9,
+              "tendencies": "Limited recorded assists for expected floor time"
+            },
+            {
+              "name": "Donovan Peterson",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 25.8,
+              "logs": [
+                null,
+                16,
+                null,
+                34,
+                40
+              ],
+              "gp": 10,
+              "usage": 24.5,
+              "minutes": 32.8,
+              "points": 13,
+              "fga": 13.3,
+              "three": 5.9,
+              "fta": 3.7,
+              "reb": 5.4,
+              "oreb": 0.8,
+              "ast": 1.7,
+              "to": 2.5,
+              "blk": 0.2,
+              "stl": 0.7,
+              "tendencies": "Top two in shot volume (13.3/game) \u00b7 Top two in free-throw volume (3.7/game) \u00b7 Top two in recorded assists (1.7/game) \u00b7 Top two in three-point attempts (5.9/game)"
+            },
+            {
+              "name": "Mohamed Diaby",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 17.5,
+              "logs": [
+                null,
+                40,
+                31,
+                null,
+                null
+              ],
+              "gp": 9,
+              "usage": 23.0,
+              "minutes": 34.6,
+              "points": 12.1,
+              "fga": 15.2,
+              "three": 4.8,
+              "fta": 2.4,
+              "reb": 8.1,
+              "oreb": 2,
+              "ast": 1.1,
+              "to": 1.1,
+              "blk": 1.4,
+              "stl": 1.1,
+              "tendencies": "Top two in shot volume (15.2/game) \u00b7 Top two in offensive rebounding (2/game) \u00b7 Top two in blocks (1.4/game)"
+            },
+            {
+              "name": "Aeneas Davis",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 17.5,
+              "logs": [
+                null,
+                null,
+                28,
+                null,
+                14
+              ],
+              "gp": 2,
+              "usage": 6.6,
+              "minutes": 21,
+              "points": 0,
+              "fga": 1.5,
+              "three": 1,
+              "fta": 0,
+              "reb": 2,
+              "oreb": 0.5,
+              "ast": 0,
+              "to": 1.5,
+              "blk": 0,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Jeremiah Streeter",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 13.1,
+              "logs": [
+                40,
+                null,
+                null,
+                17,
+                null
+              ],
+              "gp": 6,
+              "usage": 14.8,
+              "minutes": 22,
+              "points": 5.2,
+              "fga": 5,
+              "three": 3.3,
+              "fta": 0.3,
+              "reb": 2.3,
+              "oreb": 0.5,
+              "ast": 0.7,
+              "to": 1.7,
+              "blk": 0,
+              "stl": 1.5,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Jordan Barr",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 8.6,
+              "logs": [
+                null,
+                null,
+                null,
+                11,
+                null
+              ],
+              "gp": 7,
+              "usage": 18.1,
+              "minutes": 29,
+              "points": 6.6,
+              "fga": 8.9,
+              "three": 3.9,
+              "fta": 1.3,
+              "reb": 2,
+              "oreb": 0.3,
+              "ast": 1.1,
+              "to": 2,
+              "blk": 0,
+              "stl": 1.3,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Teryck White",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 3,
+              "usage": 20.3,
+              "minutes": 19,
+              "points": 7.7,
+              "fga": 6.7,
+              "three": 2.7,
+              "fta": 2,
+              "reb": 1,
+              "oreb": 0.3,
+              "ast": 0.3,
+              "to": 1,
+              "blk": 0.3,
+              "stl": 2.7,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Isaiah Dennis",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 3,
+              "usage": 25.8,
+              "minutes": 14.3,
+              "points": 8,
+              "fga": 6.7,
+              "three": 3.3,
+              "fta": 2,
+              "reb": 1.7,
+              "oreb": 1,
+              "ast": 1.3,
+              "to": 0.7,
+              "blk": 0.7,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            }
+          ],
+          "top": {
+            "points": [
+              {
+                "name": "Jacob Newman",
+                "value": 13.7
+              },
+              {
+                "name": "Donovan Peterson",
+                "value": 13
+              }
+            ],
+            "reb": [
+              {
+                "name": "Mohamed Diaby",
+                "value": 8.1
+              },
+              {
+                "name": "Donovan Peterson",
+                "value": 5.4
+              }
+            ],
+            "ast": [
+              {
+                "name": "Jacob Newman",
+                "value": 2
+              },
+              {
+                "name": "Donovan Peterson",
+                "value": 1.7
+              }
+            ],
+            "expected": [
+              {
+                "name": "Jacob Newman",
+                "value": 32.1
+              },
+              {
+                "name": "Raheem Bradley",
+                "value": 31.1
+              }
+            ],
+            "fga": [
+              {
+                "name": "Mohamed Diaby",
+                "value": 15.2
+              },
+              {
+                "name": "Donovan Peterson",
+                "value": 13.3
+              }
+            ],
+            "fta": [
+              {
+                "name": "Jacob Newman",
+                "value": 6.6
+              },
+              {
+                "name": "Donovan Peterson",
+                "value": 3.7
+              }
+            ],
+            "oreb": [
+              {
+                "name": "Mohamed Diaby",
+                "value": 2
+              },
+              {
+                "name": "Raheem Bradley",
+                "value": 1
+              }
+            ],
+            "blk": [
+              {
+                "name": "Mohamed Diaby",
+                "value": 1.4
+              },
+              {
+                "name": "Raheem Bradley",
+                "value": 0.2
+              }
+            ],
+            "three": [
+              {
+                "name": "Raheem Bradley",
+                "value": 6.2
+              },
+              {
+                "name": "Donovan Peterson",
+                "value": 5.9
+              }
+            ]
+          },
+          "alerts": [
+            "Prior starts used for projection. No RotoWire slate entry matched."
+          ],
+          "availability": null,
+          "lastStarters": [
+            "Isaiah Robinson",
+            "Donovan Peterson",
+            "Raheem Bradley",
+            "Zephaniah Williams",
+            "Jacob Newman"
+          ],
+          "stats": {
+            "sample": 12,
+            "adjO": null,
+            "adjD": null,
+            "pace": null,
+            "sos": -8.5,
+            "sosGames": 8,
+            "paint": 58.8,
+            "perimeter": 41.8,
+            "halfShare": 0.47381656620577556
+          },
+          "source": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/3229/season/2027",
+          "logs": [
+            {
+              "opponent": "James Madison",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929452"
+            },
+            {
+              "opponent": "East Tennessee State",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401926107"
+            },
+            {
+              "opponent": "Radford",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401922056"
+            },
+            {
+              "opponent": "Wofford",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401926213"
+            },
+            {
+              "opponent": "Norfolk State",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401925902"
+            }
+          ]
+        },
+        {
+          "name": "South Carolina Upstate",
+          "id": "2908",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
+          "players": [
+            {
+              "name": "Ries Naugle",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 25.7,
+              "logs": [
+                33,
+                32,
+                29,
+                29,
+                20
+              ],
+              "gp": 15,
+              "usage": 14.2,
+              "minutes": 28.7,
+              "points": 7.8,
+              "fga": 6.9,
+              "three": 3.9,
+              "fta": 1,
+              "reb": 2.6,
+              "oreb": 0.5,
+              "ast": 2.1,
+              "to": 0.9,
+              "blk": 0.6,
+              "stl": 0.7,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Derek Edmond",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 24.3,
+              "logs": [
+                30,
+                37,
+                27,
+                23,
+                20
+              ],
+              "gp": 15,
+              "usage": 17.5,
+              "minutes": 26.6,
+              "points": 7.2,
+              "fga": 7.5,
+              "three": 4.9,
+              "fta": 2,
+              "reb": 4.1,
+              "oreb": 1.4,
+              "ast": 1.1,
+              "to": 1.1,
+              "blk": 0.3,
+              "stl": 0.9,
+              "tendencies": "Top two in three-point attempts (4.9/game)"
+            },
+            {
+              "name": "Miles Webb",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 23.9,
+              "logs": [
+                31,
+                29,
+                21,
+                24,
+                33
+              ],
+              "gp": 14,
+              "usage": 26.5,
+              "minutes": 24.9,
+              "points": 13.9,
+              "fga": 9.6,
+              "three": 0.4,
+              "fta": 4,
+              "reb": 6.4,
+              "oreb": 1.8,
+              "ast": 0.7,
+              "to": 1.9,
+              "blk": 0.8,
+              "stl": 0.4,
+              "tendencies": "Top two in shot volume (9.6/game) \u00b7 Top two in free-throw volume (4/game) \u00b7 Top two in offensive rebounding (1.8/game) \u00b7 Top two in blocks (0.8/game) \u00b7 Limited recorded assists for expected floor time"
+            },
+            {
+              "name": "Jalyn Patterson",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 23.8,
+              "logs": [
+                30,
+                25,
+                34,
+                18,
+                26
+              ],
+              "gp": 15,
+              "usage": 25.2,
+              "minutes": 26.5,
+              "points": 11.5,
+              "fga": 9.6,
+              "three": 4.7,
+              "fta": 2.7,
+              "reb": 2.4,
+              "oreb": 0.6,
+              "ast": 2.7,
+              "to": 2.7,
+              "blk": 0.3,
+              "stl": 1.2,
+              "tendencies": "Top two in shot volume (9.6/game) \u00b7 Top two in recorded assists (2.7/game)"
+            },
+            {
+              "name": "David Tubek",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Projected starter",
+              "expected": 21.4,
+              "logs": [
+                25,
+                24,
+                25,
+                23,
+                26
+              ],
+              "gp": 14,
+              "usage": 26.8,
+              "minutes": 22.5,
+              "points": 11,
+              "fga": 9.6,
+              "three": 3.8,
+              "fta": 2,
+              "reb": 6.1,
+              "oreb": 0.9,
+              "ast": 0.8,
+              "to": 1.4,
+              "blk": 0.1,
+              "stl": 0.3,
+              "tendencies": "Limited recorded assists for expected floor time"
+            },
+            {
+              "name": "Waqo Tessema",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 22.9,
+              "logs": [
+                null,
+                null,
+                null,
+                24,
+                27
+              ],
+              "gp": 2,
+              "usage": 19.0,
+              "minutes": 25.5,
+              "points": 9,
+              "fga": 7.5,
+              "three": 7,
+              "fta": 1,
+              "reb": 2.5,
+              "oreb": 0.5,
+              "ast": 1.5,
+              "to": 1,
+              "blk": 0,
+              "stl": 0.5,
+              "tendencies": "Top two in three-point attempts (7/game)"
+            },
+            {
+              "name": "Amont'e Allen-Johnson",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 19.8,
+              "logs": [
+                21,
+                15,
+                27,
+                19,
+                21
+              ],
+              "gp": 15,
+              "usage": 19.0,
+              "minutes": 24.9,
+              "points": 6.5,
+              "fga": 6,
+              "three": 1.3,
+              "fta": 2.7,
+              "reb": 3,
+              "oreb": 0.9,
+              "ast": 3.7,
+              "to": 2.3,
+              "blk": 0.3,
+              "stl": 0.9,
+              "tendencies": "Top two in recorded assists (3.7/game)"
+            },
+            {
+              "name": "Alessandro Perotti",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 15.7,
+              "logs": [
+                12,
+                16,
+                23,
+                19,
+                18
+              ],
+              "gp": 14,
+              "usage": 19.8,
+              "minutes": 17.3,
+              "points": 6.9,
+              "fga": 4.1,
+              "three": 0,
+              "fta": 3.2,
+              "reb": 4.6,
+              "oreb": 1.5,
+              "ast": 0.4,
+              "to": 1.4,
+              "blk": 0.8,
+              "stl": 0.4,
+              "tendencies": "Top two in free-throw volume (3.2/game) \u00b7 Top two in offensive rebounding (1.5/game) \u00b7 Top two in blocks (0.8/game)"
+            },
+            {
+              "name": "Coen Collier",
+              "pos": "C",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 10.9,
+              "logs": [
+                12,
+                11,
+                11,
+                15,
+                7
+              ],
+              "gp": 15,
+              "usage": 10.9,
+              "minutes": 13.9,
+              "points": 2.4,
+              "fga": 2.5,
+              "three": 0.2,
+              "fta": 0.3,
+              "reb": 2.7,
+              "oreb": 1.1,
+              "ast": 0.9,
+              "to": 0.4,
+              "blk": 0.5,
+              "stl": 0.1,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Zachary Johnson",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 5.8,
+              "logs": [
+                6,
+                11,
+                null,
+                3,
+                2
+              ],
+              "gp": 12,
+              "usage": 20.0,
+              "minutes": 8.3,
+              "points": 2.6,
+              "fga": 3.2,
+              "three": 2.4,
+              "fta": 0.4,
+              "reb": 1,
+              "oreb": 0.7,
+              "ast": 0.2,
+              "to": 0.2,
+              "blk": 0.2,
+              "stl": 0.2,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Kejuan Payne II",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 3.4,
+              "logs": [
+                null,
+                null,
+                3,
+                null,
+                null
+              ],
+              "gp": 4,
+              "usage": 23.6,
+              "minutes": 12.5,
+              "points": 3.5,
+              "fga": 3.8,
+              "three": 0,
+              "fta": 1.2,
+              "reb": 1.8,
+              "oreb": 0.8,
+              "ast": 0.8,
+              "to": 1.2,
+              "blk": 0,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "CJ Rich",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": 2.3,
+              "logs": [
+                null,
+                null,
+                null,
+                3,
+                null
+              ],
+              "gp": 5,
+              "usage": 9.6,
+              "minutes": 6.8,
+              "points": 0.8,
+              "fga": 1,
+              "three": 0.4,
+              "fta": 0,
+              "reb": 1.2,
+              "oreb": 0.2,
+              "ast": 0.4,
+              "to": 0.4,
+              "blk": 0,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Joe Baldwin",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 5,
+              "usage": 15.4,
+              "minutes": 2.6,
+              "points": 1.2,
+              "fga": 0.4,
+              "three": 0.2,
+              "fta": 1,
+              "reb": 2,
+              "oreb": 1,
+              "ast": 0.4,
+              "to": 0,
+              "blk": 0,
+              "stl": 0.2,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Noah Mvula",
+              "pos": "G",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 3,
+              "usage": 13.4,
+              "minutes": 3.3,
+              "points": 0.3,
+              "fga": 0.7,
+              "three": 0.3,
+              "fta": 0.7,
+              "reb": 0.3,
+              "oreb": 0.3,
+              "ast": 0,
+              "to": 0,
+              "blk": 0,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            },
+            {
+              "name": "Andrej Radivojevic",
+              "pos": "F",
+              "status": "Unconfirmed",
+              "role": "Bench / depth",
+              "expected": null,
+              "logs": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "gp": 3,
+              "usage": 10.2,
+              "minutes": 9.7,
+              "points": 0.7,
+              "fga": 1,
+              "three": 0.3,
+              "fta": 0,
+              "reb": 1.3,
+              "oreb": 0,
+              "ast": 0.3,
+              "to": 1,
+              "blk": 0,
+              "stl": 0,
+              "tendencies": "See box-score profile"
+            }
+          ],
+          "top": {
+            "points": [
+              {
+                "name": "Miles Webb",
+                "value": 13.9
+              },
+              {
+                "name": "Jalyn Patterson",
+                "value": 11.5
+              }
+            ],
+            "reb": [
+              {
+                "name": "Miles Webb",
+                "value": 6.4
+              },
+              {
+                "name": "David Tubek",
+                "value": 6.1
+              }
+            ],
+            "ast": [
+              {
+                "name": "Amont'e Allen-Johnson",
+                "value": 3.7
+              },
+              {
+                "name": "Jalyn Patterson",
+                "value": 2.7
+              }
+            ],
+            "expected": [
+              {
+                "name": "Ries Naugle",
+                "value": 25.7
+              },
+              {
+                "name": "Derek Edmond",
+                "value": 24.3
+              }
+            ],
+            "fga": [
+              {
+                "name": "Miles Webb",
+                "value": 9.6
+              },
+              {
+                "name": "Jalyn Patterson",
+                "value": 9.6
+              }
+            ],
+            "fta": [
+              {
+                "name": "Miles Webb",
+                "value": 4
+              },
+              {
+                "name": "Alessandro Perotti",
+                "value": 3.2
+              }
+            ],
+            "oreb": [
+              {
+                "name": "Miles Webb",
+                "value": 1.8
+              },
+              {
+                "name": "Alessandro Perotti",
+                "value": 1.5
+              }
+            ],
+            "blk": [
+              {
+                "name": "Miles Webb",
+                "value": 0.8
+              },
+              {
+                "name": "Alessandro Perotti",
+                "value": 0.8
+              }
+            ],
+            "three": [
+              {
+                "name": "Waqo Tessema",
+                "value": 7
+              },
+              {
+                "name": "Derek Edmond",
+                "value": 4.9
+              }
+            ]
+          },
+          "alerts": [
+            "Prior starts used for projection. No RotoWire slate entry matched."
+          ],
+          "availability": null,
+          "lastStarters": [
+            "Derek Edmond",
+            "David Tubek",
+            "Miles Webb",
+            "Jalyn Patterson",
+            "Ries Naugle"
+          ],
+          "stats": {
+            "sample": 15,
+            "adjO": null,
+            "adjD": null,
+            "pace": null,
+            "sos": -3.8,
+            "sosGames": 12,
+            "paint": 32.3,
+            "perimeter": 34.9,
+            "halfShare": 0.4506805546312497
+          },
+          "source": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2908/season/2027",
+          "logs": [
+            {
+              "opponent": "Georgia Southern",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401921032"
+            },
+            {
+              "opponent": "North Carolina Central",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401922286"
+            },
+            {
+              "opponent": "Davidson",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401922287"
+            },
+            {
+              "opponent": "Butler",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401902285"
+            },
+            {
+              "opponent": "Miami",
+              "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401921726"
+            }
+          ]
+        }
+      ],
+      "projection": null,
+      "comparison": [
+        {
+          "label": "Primary scorers",
+          "values": [
+            26.7,
+            25.4
+          ],
+          "meaning": "Combined per-game averages of the two leaders"
+        },
+        {
+          "label": "Rebounders",
+          "values": [
+            13.5,
+            12.5
+          ],
+          "meaning": "Combined per-game averages of the two leaders"
+        },
+        {
+          "label": "Playmakers",
+          "values": [
+            3.7,
+            6.4
+          ],
+          "meaning": "Combined per-game averages of the two leaders"
+        },
+        {
+          "label": "Starting five",
+          "values": [
+            40.9,
+            47.7
+          ],
+          "meaning": "Projected scoring contribution only"
+        },
+        {
+          "label": "Bench",
+          "values": [
+            11.2,
+            21.4
+          ],
+          "meaning": "Projected scoring contribution only"
+        },
+        {
+          "label": "Interior defense",
+          "values": [
+            58.8,
+            32.3
+          ],
+          "meaning": "Opponent paint points per game"
+        },
+        {
+          "label": "Perimeter defense",
+          "values": [
+            41.8,
+            34.9
+          ],
+          "meaning": "Opponent three-point FG percentage"
+        }
+      ],
+      "scouting": null,
+      "state": "Postponed",
       "final": null
     },
     {
@@ -13798,17 +13804,17 @@
       "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-28T08:11:50.783853+00:00",
+        "observed": "2026-12-28T19:06:24.181315+00:00",
         "spread": [
           12.5,
           -12.5
         ],
-        "total": 144.5,
+        "total": 145.5,
         "side": "Charleston Southern",
         "sideIndex": 0,
         "spreadLine": 12.5,
         "spreadGap": 3.5,
-        "totalDirection": "Over",
+        "totalDirection": "Under",
         "totalGap": 0.5
       }
     },
@@ -15041,7 +15047,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3812",
-            "checked": "2026-12-28T08:11:34.957155+00:00"
+            "checked": "2026-12-28T19:06:05.272368+00:00"
           },
           "lastStarters": [
             "Nikk Williams",
@@ -16216,7 +16222,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3812",
-            "checked": "2026-12-28T08:11:34.957155+00:00"
+            "checked": "2026-12-28T19:06:05.272368+00:00"
           },
           "lastStarters": [
             "Mikhail Pocknett",
@@ -16757,7 +16763,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3812",
-            "checked": "2026-12-28T08:11:34.957155+00:00"
+            "checked": "2026-12-28T19:06:05.272368+00:00"
           },
           "lastStarters": [
             "Milan Momcilovic",
@@ -16881,16 +16887,16 @@
       "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-28T08:11:50.783853+00:00",
+        "observed": "2026-12-28T19:06:24.181315+00:00",
         "spread": [
-          30.5,
-          -30.5
+          29.5,
+          -29.5
         ],
         "total": 146.5,
         "side": "Gardner-Webb",
         "sideIndex": 0,
-        "spreadLine": 30.5,
-        "spreadGap": 6.5,
+        "spreadLine": 29.5,
+        "spreadGap": 5.5,
         "totalDirection": "Over",
         "totalGap": 3.5
       }
@@ -21948,7 +21954,7 @@
           "alerts": [],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3812",
-            "checked": "2026-12-28T08:11:34.957155+00:00"
+            "checked": "2026-12-28T19:06:05.272368+00:00"
           },
           "lastStarters": [
             "Jamichael Stillwell",
@@ -23916,18 +23922,18 @@
       "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-28T08:11:50.783853+00:00",
+        "observed": "2026-12-28T19:06:24.181315+00:00",
         "spread": [
           14.5,
           -14.5
         ],
-        "total": 156.5,
+        "total": 157.5,
         "side": "Stetson",
         "sideIndex": 0,
         "spreadLine": 14.5,
         "spreadGap": 2.5,
         "totalDirection": "Under",
-        "totalGap": 0.5
+        "totalGap": 1.5
       }
     },
     {
@@ -25091,18 +25097,18 @@
       "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-28T08:11:50.783853+00:00",
+        "observed": "2026-12-28T19:06:24.181315+00:00",
         "spread": [
           18.5,
           -18.5
         ],
-        "total": 153.5,
+        "total": 152.5,
         "side": "Campbell",
         "sideIndex": 0,
         "spreadLine": 18.5,
         "spreadGap": 4.5,
         "totalDirection": "Over",
-        "totalGap": 0.5
+        "totalGap": 1.5
       }
     },
     {
@@ -25637,7 +25643,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3813",
-            "checked": "2026-12-28T08:11:34.958155+00:00"
+            "checked": "2026-12-28T19:06:05.241098+00:00"
           },
           "lastStarters": [
             "Dominik Robinson",
@@ -26326,16 +26332,16 @@
       "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-28T08:11:50.783853+00:00",
+        "observed": "2026-12-28T19:06:24.181315+00:00",
         "spread": [
-          20.5,
-          -20.5
+          19.5,
+          -19.5
         ],
         "total": 152.5,
         "side": "Washington State",
         "sideIndex": 0,
-        "spreadLine": 20.5,
-        "spreadGap": 1.5,
+        "spreadLine": 19.5,
+        "spreadGap": 0.5,
         "totalDirection": "Over",
         "totalGap": 2.5
       }
@@ -29413,18 +29419,18 @@
       "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-28T08:11:50.783853+00:00",
+        "observed": "2026-12-28T19:06:24.181315+00:00",
         "spread": [
-          6.5,
-          -6.5
+          8.5,
+          -8.5
         ],
-        "total": 143.5,
+        "total": 139.5,
         "side": "Tarleton State",
         "sideIndex": 1,
-        "spreadLine": -6.5,
-        "spreadGap": 2.5,
+        "spreadLine": -8.5,
+        "spreadGap": 0.5,
         "totalDirection": "Over",
-        "totalGap": 3.5
+        "totalGap": 7.5
       }
     },
     {
@@ -32076,7 +32082,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3812",
-            "checked": "2026-12-28T08:11:34.957155+00:00"
+            "checked": "2026-12-28T19:06:05.272368+00:00"
           },
           "lastStarters": [
             "Krisnan-Cole Ioane",
@@ -32673,7 +32679,7 @@
           ],
           "availability": {
             "source": "https://www.rotowire.com/daily/ncaab/lineups.php?site=DraftKings&slateID=3812",
-            "checked": "2026-12-28T08:11:34.957155+00:00"
+            "checked": "2026-12-28T19:06:05.272368+00:00"
           },
           "lastStarters": [
             "Ugnius Jarusevicius",
@@ -32797,18 +32803,18 @@
       "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-28T08:11:50.783853+00:00",
+        "observed": "2026-12-28T19:06:24.181315+00:00",
         "spread": [
           36.5,
           -36.5
         ],
-        "total": 151.5,
+        "total": 153.5,
         "side": "Incarnate Word",
         "sideIndex": 0,
         "spreadLine": 36.5,
         "spreadGap": 5.5,
         "totalDirection": "Under",
-        "totalGap": 4.5
+        "totalGap": 6.5
       }
     },
     {
@@ -36370,18 +36376,18 @@
       "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
       "market": {
         "provider": "DraftKings",
-        "observed": "2026-12-28T08:11:50.783853+00:00",
+        "observed": "2026-12-28T19:06:24.181315+00:00",
         "spread": [
-          14.5,
-          -14.5
+          15.5,
+          -15.5
         ],
-        "total": 159.5,
+        "total": 161.5,
         "side": "Cornell",
         "sideIndex": 0,
-        "spreadLine": 14.5,
-        "spreadGap": 5.5,
+        "spreadLine": 15.5,
+        "spreadGap": 6.5,
         "totalDirection": "Under",
-        "totalGap": 2.5
+        "totalGap": 4.5
       }
     }
   ]
