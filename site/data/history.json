@@ -65700,7 +65700,23 @@
       "totalDirection": "Over",
       "totalGap": 0.5
     },
-    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
+    "grade": {
+      "final": [
+        83,
+        84
+      ],
+      "half": [
+        42.0,
+        38.0
+      ],
+      "gameError": 22,
+      "halfError": 11.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": false,
+      "spreadResult": "Win",
+      "totalResult": "Win"
+    }
   },
   "401911400": {
     "tip": "2026-12-29T00:00Z",
@@ -65739,7 +65755,23 @@
       "totalDirection": "Over",
       "totalGap": 3.5
     },
-    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
+    "grade": {
+      "final": [
+        60,
+        73
+      ],
+      "half": [
+        29.0,
+        39.0
+      ],
+      "gameError": 17,
+      "halfError": 5.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Win",
+      "totalResult": "Loss"
+    }
   },
   "401917946": {
     "tip": "2026-12-29T00:30Z",
@@ -65973,6 +66005,27 @@
       "totalDirection": "Under",
       "totalGap": 2.5
     },
-    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-29T02:26:38.777419+00:00",
+        "spread": [
+          9.5,
+          -9.5
+        ],
+        "total": 77.5,
+        "sideIndex": 0,
+        "spreadGap": 5.5,
+        "totalDirection": "Over",
+        "totalGap": 0.5
+      },
+      "score": [
+        37,
+        41
+      ],
+      "projectedAt": "2026-12-29T02:26:31.051383+00:00"
+    }
   }
 }
