@@ -65810,7 +65810,23 @@
       "totalDirection": "Under",
       "totalGap": 0.5
     },
-    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
+    "grade": {
+      "final": [
+        77,
+        79
+      ],
+      "half": [
+        37.0,
+        39.0
+      ],
+      "gameError": 0,
+      "halfError": 1.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Win",
+      "totalResult": "Win"
+    }
   },
   "401906799": {
     "tip": "2026-12-29T00:30Z",
@@ -65849,7 +65865,23 @@
       "totalDirection": "Over",
       "totalGap": 0.5
     },
-    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
+    "grade": {
+      "final": [
+        67,
+        89
+      ],
+      "half": [
+        36.0,
+        42.0
+      ],
+      "gameError": 2,
+      "halfError": 3.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Loss",
+      "totalResult": "Win"
+    }
   },
   "401921814": {
     "tip": "2026-12-29T01:00Z",
@@ -65888,7 +65920,23 @@
       "totalDirection": "Over",
       "totalGap": 2.5
     },
-    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
+    "grade": {
+      "final": [
+        63,
+        86
+      ],
+      "half": [
+        29.0,
+        44.0
+      ],
+      "gameError": 6,
+      "halfError": 1.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Loss",
+      "totalResult": "Loss"
+    }
   },
   "401922258": {
     "tip": "2026-12-29T01:00Z",
@@ -65927,7 +65975,23 @@
       "totalDirection": "Over",
       "totalGap": 3.5
     },
-    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
+    "grade": {
+      "final": [
+        70,
+        77
+      ],
+      "half": [
+        38.0,
+        33.0
+      ],
+      "gameError": 0,
+      "halfError": 0.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": false,
+      "spreadResult": "Win",
+      "totalResult": "Win"
+    }
   },
   "401909749": {
     "tip": "2026-12-29T02:00Z",
@@ -65966,7 +66030,23 @@
       "totalDirection": "Under",
       "totalGap": 4.5
     },
-    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
+    "grade": {
+      "final": [
+        61,
+        91
+      ],
+      "half": [
+        24.0,
+        55.0
+      ],
+      "gameError": 5,
+      "halfError": 7.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Win",
+      "totalResult": "Loss"
+    }
   },
   "401924726": {
     "tip": "2026-12-29T03:00Z",
@@ -66026,6 +66106,1842 @@
         41
       ],
       "projectedAt": "2026-12-29T02:26:31.051383+00:00"
+    },
+    "grade": {
+      "final": [
+        64,
+        85
+      ],
+      "half": [
+        25.0,
+        42.0
+      ],
+      "gameError": 8,
+      "halfError": 11.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Loss",
+      "totalResult": "Win",
+      "halfSpreadResult": "Loss",
+      "halfTotalResult": "Loss"
     }
+  },
+  "401918095": {
+    "tip": "2026-12-29T17:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Virginia",
+      "Clemson"
+    ],
+    "projection": {
+      "full": [
+        79,
+        67
+      ],
+      "half": [
+        39,
+        32
+      ],
+      "pace": 67.7,
+      "total": 146,
+      "halfTotal": 71,
+      "margin": 12,
+      "winner": "Virginia"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        -10.5,
+        10.5
+      ],
+      "total": 140.5,
+      "side": "Virginia",
+      "sideIndex": 0,
+      "spreadLine": -10.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 5.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-29T10:03:53.348741+00:00",
+        "spread": [
+          -5.5,
+          5.5
+        ],
+        "total": 66.5,
+        "sideIndex": 0,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
+      },
+      "score": [
+        39,
+        32
+      ],
+      "projectedAt": "2026-12-29T10:03:38.773557+00:00"
+    }
+  },
+  "401920361": {
+    "tip": "2026-12-29T19:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Harvard",
+      "Bryant"
+    ],
+    "projection": {
+      "full": [
+        66,
+        67
+      ],
+      "half": [
+        33,
+        32
+      ],
+      "pace": 65.0,
+      "total": 133,
+      "halfTotal": 65,
+      "margin": 1,
+      "winner": "Bryant"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        -1.5,
+        1.5
+      ],
+      "total": 131.5,
+      "side": "Bryant",
+      "sideIndex": 1,
+      "spreadLine": 1.5,
+      "spreadGap": 2.5,
+      "totalDirection": "Over",
+      "totalGap": 1.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401919855": {
+    "tip": "2026-12-29T19:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Stonehill",
+      "Dartmouth"
+    ],
+    "projection": {
+      "full": [
+        68,
+        76
+      ],
+      "half": [
+        34,
+        36
+      ],
+      "pace": 68.0,
+      "total": 144,
+      "halfTotal": 70,
+      "margin": 8,
+      "winner": "Dartmouth"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        6.5,
+        -6.5
+      ],
+      "total": 140.5,
+      "side": "Dartmouth",
+      "sideIndex": 1,
+      "spreadLine": -6.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 3.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401919046": {
+    "tip": "2026-12-29T19:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Houston Christian",
+      "Oklahoma State"
+    ],
+    "projection": {
+      "full": [
+        73,
+        90
+      ],
+      "half": [
+        36,
+        44
+      ],
+      "pace": 70.0,
+      "total": 163,
+      "halfTotal": 80,
+      "margin": 17,
+      "winner": "Oklahoma State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        23.5,
+        -23.5
+      ],
+      "total": 157.5,
+      "side": "Houston Christian",
+      "sideIndex": 0,
+      "spreadLine": 23.5,
+      "spreadGap": 6.5,
+      "totalDirection": "Over",
+      "totalGap": 5.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401921752": {
+    "tip": "2026-12-29T22:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Bethune-Cookman",
+      "Cincinnati"
+    ],
+    "projection": {
+      "full": [
+        64,
+        81
+      ],
+      "half": [
+        30,
+        39
+      ],
+      "pace": 69.0,
+      "total": 145,
+      "halfTotal": 69,
+      "margin": 17,
+      "winner": "Cincinnati"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        24.5,
+        -24.5
+      ],
+      "total": 147.5,
+      "side": "Bethune-Cookman",
+      "sideIndex": 0,
+      "spreadLine": 24.5,
+      "spreadGap": 7.5,
+      "totalDirection": "Under",
+      "totalGap": 2.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401926137": {
+    "tip": "2026-12-29T23:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Delaware State",
+      "Rutgers"
+    ],
+    "projection": {
+      "full": [
+        65,
+        85
+      ],
+      "half": [
+        31,
+        41
+      ],
+      "pace": 68.7,
+      "total": 150,
+      "halfTotal": 72,
+      "margin": 20,
+      "winner": "Rutgers"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        28.5,
+        -28.5
+      ],
+      "total": 149.5,
+      "side": "Delaware State",
+      "sideIndex": 0,
+      "spreadLine": 28.5,
+      "spreadGap": 8.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401921092": {
+    "tip": "2026-12-29T23:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Coppin State",
+      "UMBC"
+    ],
+    "projection": {
+      "full": [
+        62,
+        68
+      ],
+      "half": [
+        31,
+        33
+      ],
+      "pace": 68.8,
+      "total": 130,
+      "halfTotal": 64,
+      "margin": 6,
+      "winner": "UMBC"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        5.5,
+        -5.5
+      ],
+      "total": 136.5,
+      "side": "UMBC",
+      "sideIndex": 1,
+      "spreadLine": -5.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Under",
+      "totalGap": 6.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401918093": {
+    "tip": "2026-12-29T23:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Syracuse",
+      "Florida State"
+    ],
+    "projection": {
+      "full": [
+        78,
+        80
+      ],
+      "half": [
+        37,
+        39
+      ],
+      "pace": 70.7,
+      "total": 158,
+      "halfTotal": 76,
+      "margin": 2,
+      "winner": "Florida State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        -2.5,
+        2.5
+      ],
+      "total": 153.5,
+      "side": "Florida State",
+      "sideIndex": 1,
+      "spreadLine": 2.5,
+      "spreadGap": 4.5,
+      "totalDirection": "Over",
+      "totalGap": 4.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401911318": {
+    "tip": "2026-12-29T23:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Maine",
+      "Brown"
+    ],
+    "projection": {
+      "full": [
+        63,
+        72
+      ],
+      "half": [
+        30,
+        35
+      ],
+      "pace": 67.7,
+      "total": 135,
+      "halfTotal": 65,
+      "margin": 9,
+      "winner": "Brown"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        9.5,
+        -9.5
+      ],
+      "total": 135.5,
+      "side": "Maine",
+      "sideIndex": 0,
+      "spreadLine": 9.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Under",
+      "totalGap": 0.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401916302": {
+    "tip": "2026-12-29T23:30Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Radford",
+      "Maryland"
+    ],
+    "projection": {
+      "full": [
+        68,
+        81
+      ],
+      "half": [
+        34,
+        39
+      ],
+      "pace": 67.7,
+      "total": 149,
+      "halfTotal": 73,
+      "margin": 13,
+      "winner": "Maryland"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        21.5,
+        -21.5
+      ],
+      "total": 144.5,
+      "side": "Radford",
+      "sideIndex": 0,
+      "spreadLine": 21.5,
+      "spreadGap": 8.5,
+      "totalDirection": "Over",
+      "totalGap": 4.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401906859": {
+    "tip": "2026-12-30T00:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Norfolk State",
+      "Tennessee"
+    ],
+    "projection": {
+      "full": [
+        61,
+        85
+      ],
+      "half": [
+        29,
+        41
+      ],
+      "pace": 67.2,
+      "total": 146,
+      "halfTotal": 70,
+      "margin": 24,
+      "winner": "Tennessee"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        30.5,
+        -30.5
+      ],
+      "total": 141.5,
+      "side": "Norfolk State",
+      "sideIndex": 0,
+      "spreadLine": 30.5,
+      "spreadGap": 6.5,
+      "totalDirection": "Over",
+      "totalGap": 4.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401928839": {
+    "tip": "2026-12-30T00:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Fairleigh Dickinson",
+      "Villanova"
+    ],
+    "projection": {
+      "full": [
+        63,
+        80
+      ],
+      "half": [
+        31,
+        38
+      ],
+      "pace": 67.6,
+      "total": 143,
+      "halfTotal": 69,
+      "margin": 17,
+      "winner": "Villanova"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        25.5,
+        -25.5
+      ],
+      "total": 144.5,
+      "side": "Fairleigh Dickinson",
+      "sideIndex": 0,
+      "spreadLine": 25.5,
+      "spreadGap": 8.5,
+      "totalDirection": "Under",
+      "totalGap": 1.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401924864": {
+    "tip": "2026-12-30T00:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Quinnipiac",
+      "Rider"
+    ],
+    "projection": {
+      "full": [
+        73,
+        69
+      ],
+      "half": [
+        34,
+        32
+      ],
+      "pace": 67.8,
+      "total": 142,
+      "halfTotal": 66,
+      "margin": 4,
+      "winner": "Quinnipiac"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        -6.5,
+        6.5
+      ],
+      "total": 141.5,
+      "side": "Rider",
+      "sideIndex": 1,
+      "spreadLine": 6.5,
+      "spreadGap": 2.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401924767": {
+    "tip": "2026-12-30T00:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Siena",
+      "Fairfield"
+    ],
+    "projection": {
+      "full": [
+        82,
+        76
+      ],
+      "half": [
+        40,
+        36
+      ],
+      "pace": 73.2,
+      "total": 158,
+      "halfTotal": 76,
+      "margin": 6,
+      "winner": "Siena"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        -2.5,
+        2.5
+      ],
+      "total": 168.5,
+      "side": "Siena",
+      "sideIndex": 0,
+      "spreadLine": -2.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Under",
+      "totalGap": 10.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401922524": {
+    "tip": "2026-12-30T00:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Northern Iowa",
+      "Belmont"
+    ],
+    "projection": {
+      "full": [
+        71,
+        76
+      ],
+      "half": [
+        35,
+        37
+      ],
+      "pace": 67.5,
+      "total": 147,
+      "halfTotal": 72,
+      "margin": 5,
+      "winner": "Belmont"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        5.5,
+        -5.5
+      ],
+      "total": 144.5,
+      "side": "Northern Iowa",
+      "sideIndex": 0,
+      "spreadLine": 5.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Over",
+      "totalGap": 2.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401922521": {
+    "tip": "2026-12-30T00:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Drake",
+      "Indiana State"
+    ],
+    "projection": {
+      "full": [
+        73,
+        70
+      ],
+      "half": [
+        35,
+        34
+      ],
+      "pace": 66.7,
+      "total": 143,
+      "halfTotal": 69,
+      "margin": 3,
+      "winner": "Drake"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        -4.5,
+        4.5
+      ],
+      "total": 139.5,
+      "side": "Indiana State",
+      "sideIndex": 1,
+      "spreadLine": 4.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 3.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401921196": {
+    "tip": "2026-12-30T00:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Iona",
+      "Merrimack"
+    ],
+    "projection": {
+      "full": [
+        63,
+        67
+      ],
+      "half": [
+        30,
+        32
+      ],
+      "pace": 63.7,
+      "total": 130,
+      "halfTotal": 62,
+      "margin": 4,
+      "winner": "Merrimack"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        3.5,
+        -3.5
+      ],
+      "total": 127.5,
+      "side": "Merrimack",
+      "sideIndex": 1,
+      "spreadLine": -3.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Over",
+      "totalGap": 2.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401920929": {
+    "tip": "2026-12-30T00:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Marist",
+      "Mount St. Mary's"
+    ],
+    "projection": {
+      "full": [
+        64,
+        64
+      ],
+      "half": [
+        30,
+        30
+      ],
+      "pace": 67.0,
+      "total": 128,
+      "halfTotal": 60,
+      "margin": 0,
+      "winner": "Even at displayed precision"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        -1.5,
+        1.5
+      ],
+      "total": 125.5,
+      "side": "Mount St. Mary's",
+      "sideIndex": 1,
+      "spreadLine": 1.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 2.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401906790": {
+    "tip": "2026-12-30T00:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "North Florida",
+      "Georgia"
+    ],
+    "projection": {
+      "full": [
+        71,
+        87
+      ],
+      "half": [
+        34,
+        42
+      ],
+      "pace": 71.8,
+      "total": 158,
+      "halfTotal": 76,
+      "margin": 16,
+      "winner": "Georgia"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        25.5,
+        -25.5
+      ],
+      "total": 168.5,
+      "side": "North Florida",
+      "sideIndex": 0,
+      "spreadLine": 25.5,
+      "spreadGap": 9.5,
+      "totalDirection": "Under",
+      "totalGap": 10.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401906875": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "East Texas A&M",
+      "Texas"
+    ],
+    "projection": {
+      "full": [
+        63,
+        91
+      ],
+      "half": [
+        30,
+        45
+      ],
+      "pace": 69.2,
+      "total": 154,
+      "halfTotal": 75,
+      "margin": 28,
+      "winner": "Texas"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        36.5,
+        -36.5
+      ],
+      "total": 155.5,
+      "side": "East Texas A&M",
+      "sideIndex": 0,
+      "spreadLine": 36.5,
+      "spreadGap": 8.5,
+      "totalDirection": "Under",
+      "totalGap": 1.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401921190": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Pennsylvania",
+      "Michigan State"
+    ],
+    "projection": {
+      "full": [
+        70,
+        85
+      ],
+      "half": [
+        34,
+        41
+      ],
+      "pace": 70.0,
+      "total": 155,
+      "halfTotal": 75,
+      "margin": 15,
+      "winner": "Michigan State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        24.5,
+        -24.5
+      ],
+      "total": 151.5,
+      "side": "Pennsylvania",
+      "sideIndex": 0,
+      "spreadLine": 24.5,
+      "spreadGap": 9.5,
+      "totalDirection": "Over",
+      "totalGap": 3.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401921830": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Alcorn State",
+      "Vanderbilt"
+    ],
+    "projection": {
+      "full": [
+        59,
+        96
+      ],
+      "half": [
+        27,
+        46
+      ],
+      "pace": 72.2,
+      "total": 155,
+      "halfTotal": 73,
+      "margin": 37,
+      "winner": "Vanderbilt"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        49.5,
+        -49.5
+      ],
+      "total": 166.5,
+      "side": "Alcorn State",
+      "sideIndex": 0,
+      "spreadLine": 49.5,
+      "spreadGap": 12.5,
+      "totalDirection": "Under",
+      "totalGap": 11.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401918094": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "NC State",
+      "Miami"
+    ],
+    "projection": {
+      "full": [
+        75,
+        85
+      ],
+      "half": [
+        35,
+        42
+      ],
+      "pace": 68.0,
+      "total": 160,
+      "halfTotal": 77,
+      "margin": 10,
+      "winner": "Miami"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        9.5,
+        -9.5
+      ],
+      "total": 153.5,
+      "side": "Miami",
+      "sideIndex": 1,
+      "spreadLine": -9.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Over",
+      "totalGap": 6.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-29T10:03:53.348741+00:00",
+        "spread": [
+          5.5,
+          -5.5
+        ],
+        "total": 73.5,
+        "sideIndex": 1,
+        "spreadGap": 1.5,
+        "totalDirection": "Over",
+        "totalGap": 3.5
+      },
+      "score": [
+        35,
+        42
+      ],
+      "projectedAt": "2026-12-29T10:03:38.773557+00:00"
+    }
+  },
+  "401920815": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Prairie View A&M",
+      "Texas A&M"
+    ],
+    "projection": {
+      "full": [
+        65,
+        91
+      ],
+      "half": [
+        32,
+        44
+      ],
+      "pace": 72.2,
+      "total": 156,
+      "halfTotal": 76,
+      "margin": 26,
+      "winner": "Texas A&M"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        36.5,
+        -36.5
+      ],
+      "total": 162.5,
+      "side": "Prairie View A&M",
+      "sideIndex": 0,
+      "spreadLine": 36.5,
+      "spreadGap": 10.5,
+      "totalDirection": "Under",
+      "totalGap": 6.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401925111": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "UT Rio Grande Valley",
+      "Arkansas"
+    ],
+    "projection": {
+      "full": [
+        64,
+        82
+      ],
+      "half": [
+        31,
+        40
+      ],
+      "pace": 66.0,
+      "total": 146,
+      "halfTotal": 71,
+      "margin": 18,
+      "winner": "Arkansas"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        23.5,
+        -23.5
+      ],
+      "total": 144.5,
+      "side": "UT Rio Grande Valley",
+      "sideIndex": 0,
+      "spreadLine": 23.5,
+      "spreadGap": 5.5,
+      "totalDirection": "Over",
+      "totalGap": 1.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401922522": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Illinois State",
+      "Evansville"
+    ],
+    "projection": {
+      "full": [
+        77,
+        73
+      ],
+      "half": [
+        37,
+        35
+      ],
+      "pace": 66.8,
+      "total": 150,
+      "halfTotal": 72,
+      "margin": 4,
+      "winner": "Illinois State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        -7.5,
+        7.5
+      ],
+      "total": 146.5,
+      "side": "Evansville",
+      "sideIndex": 1,
+      "spreadLine": 7.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Over",
+      "totalGap": 3.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401919743": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Chicago State",
+      "Northwestern"
+    ],
+    "projection": {
+      "full": [
+        60,
+        75
+      ],
+      "half": [
+        29,
+        37
+      ],
+      "pace": 65.8,
+      "total": 135,
+      "halfTotal": 66,
+      "margin": 15,
+      "winner": "Northwestern"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        15.5,
+        -15.5
+      ],
+      "total": 134.5,
+      "side": "Chicago State",
+      "sideIndex": 0,
+      "spreadLine": 15.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401919055": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Oral Roberts",
+      "TCU"
+    ],
+    "projection": {
+      "full": [
+        69,
+        85
+      ],
+      "half": [
+        34,
+        41
+      ],
+      "pace": 68.2,
+      "total": 154,
+      "halfTotal": 75,
+      "margin": 16,
+      "winner": "TCU"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        23.5,
+        -23.5
+      ],
+      "total": 152.5,
+      "side": "Oral Roberts",
+      "sideIndex": 0,
+      "spreadLine": 23.5,
+      "spreadGap": 7.5,
+      "totalDirection": "Over",
+      "totalGap": 1.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401916312": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "UTSA",
+      "Minnesota"
+    ],
+    "projection": {
+      "full": [
+        66,
+        84
+      ],
+      "half": [
+        32,
+        40
+      ],
+      "pace": 66.9,
+      "total": 150,
+      "halfTotal": 72,
+      "margin": 18,
+      "winner": "Minnesota"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        21.5,
+        -21.5
+      ],
+      "total": 147.5,
+      "side": "UTSA",
+      "sideIndex": 0,
+      "spreadLine": 21.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Over",
+      "totalGap": 2.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401909806": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Omaha",
+      "Kansas State"
+    ],
+    "projection": {
+      "full": [
+        65,
+        79
+      ],
+      "half": [
+        31,
+        38
+      ],
+      "pace": 69.2,
+      "total": 144,
+      "halfTotal": 69,
+      "margin": 14,
+      "winner": "Kansas State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        17.5,
+        -17.5
+      ],
+      "total": 148.5,
+      "side": "Omaha",
+      "sideIndex": 0,
+      "spreadLine": 17.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Under",
+      "totalGap": 4.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401909782": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "New Hampshire",
+      "Iowa State"
+    ],
+    "projection": {
+      "full": [
+        55,
+        79
+      ],
+      "half": [
+        27,
+        39
+      ],
+      "pace": 67.9,
+      "total": 134,
+      "halfTotal": 66,
+      "margin": 24,
+      "winner": "Iowa State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        36.5,
+        -36.5
+      ],
+      "total": 135.5,
+      "side": "New Hampshire",
+      "sideIndex": 0,
+      "spreadLine": 36.5,
+      "spreadGap": 12.5,
+      "totalDirection": "Under",
+      "totalGap": 1.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401909770": {
+    "tip": "2026-12-30T01:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Denver",
+      "Colorado"
+    ],
+    "projection": {
+      "full": [
+        67,
+        80
+      ],
+      "half": [
+        32,
+        37
+      ],
+      "pace": 66.3,
+      "total": 147,
+      "halfTotal": 69,
+      "margin": 13,
+      "winner": "Colorado"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        15.5,
+        -15.5
+      ],
+      "total": 145.5,
+      "side": "Denver",
+      "sideIndex": 0,
+      "spreadLine": 15.5,
+      "spreadGap": 2.5,
+      "totalDirection": "Over",
+      "totalGap": 1.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401920805": {
+    "tip": "2026-12-30T01:30Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Morgan State",
+      "Auburn"
+    ],
+    "projection": {
+      "full": [
+        61,
+        89
+      ],
+      "half": [
+        30,
+        43
+      ],
+      "pace": 69.7,
+      "total": 150,
+      "halfTotal": 73,
+      "margin": 28,
+      "winner": "Auburn"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        39.5,
+        -39.5
+      ],
+      "total": 155.5,
+      "side": "Morgan State",
+      "sideIndex": 0,
+      "spreadLine": 39.5,
+      "spreadGap": 11.5,
+      "totalDirection": "Under",
+      "totalGap": 5.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401920731": {
+    "tip": "2026-12-30T01:30Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "South Dakota",
+      "Iowa"
+    ],
+    "projection": {
+      "full": [
+        65,
+        82
+      ],
+      "half": [
+        31,
+        39
+      ],
+      "pace": 64.3,
+      "total": 147,
+      "halfTotal": 70,
+      "margin": 17,
+      "winner": "Iowa"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        22.5,
+        -22.5
+      ],
+      "total": 135.5,
+      "side": "South Dakota",
+      "sideIndex": 0,
+      "spreadLine": 22.5,
+      "spreadGap": 5.5,
+      "totalDirection": "Over",
+      "totalGap": 11.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401917592": {
+    "tip": "2026-12-30T02:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Pacific",
+      "Utah State"
+    ],
+    "projection": {
+      "full": [
+        68,
+        86
+      ],
+      "half": [
+        33,
+        42
+      ],
+      "pace": 67.9,
+      "total": 154,
+      "halfTotal": 75,
+      "margin": 18,
+      "winner": "Utah State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        22.5,
+        -22.5
+      ],
+      "total": 153.5,
+      "side": "Pacific",
+      "sideIndex": 0,
+      "spreadLine": 22.5,
+      "spreadGap": 4.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401929183": {
+    "tip": "2026-12-30T02:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Fresno State",
+      "UC Irvine"
+    ],
+    "projection": {
+      "full": [
+        70,
+        80
+      ],
+      "half": [
+        34,
+        39
+      ],
+      "pace": 69.1,
+      "total": 150,
+      "halfTotal": 73,
+      "margin": 10,
+      "winner": "UC Irvine"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        11.5,
+        -11.5
+      ],
+      "total": 149.5,
+      "side": "Fresno State",
+      "sideIndex": 0,
+      "spreadLine": 11.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401925019": {
+    "tip": "2026-12-30T02:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Lamar",
+      "Boise State"
+    ],
+    "projection": {
+      "full": [
+        77,
+        86
+      ],
+      "half": [
+        37,
+        41
+      ],
+      "pace": 74.1,
+      "total": 163,
+      "halfTotal": 78,
+      "margin": 9,
+      "winner": "Boise State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        18.5,
+        -18.5
+      ],
+      "total": 170.5,
+      "side": "Lamar",
+      "sideIndex": 0,
+      "spreadLine": 18.5,
+      "spreadGap": 9.5,
+      "totalDirection": "Under",
+      "totalGap": 7.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401922525": {
+    "tip": "2026-12-30T02:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Valparaiso",
+      "Bradley"
+    ],
+    "projection": {
+      "full": [
+        72,
+        67
+      ],
+      "half": [
+        34,
+        33
+      ],
+      "pace": 68.0,
+      "total": 139,
+      "halfTotal": 67,
+      "margin": 5,
+      "winner": "Valparaiso"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        -5.5,
+        5.5
+      ],
+      "total": 138.5,
+      "side": "Bradley",
+      "sideIndex": 1,
+      "spreadLine": 5.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401920958": {
+    "tip": "2026-12-30T02:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Southern Illinois",
+      "Arizona State"
+    ],
+    "projection": {
+      "full": [
+        70,
+        80
+      ],
+      "half": [
+        34,
+        38
+      ],
+      "pace": 67.8,
+      "total": 150,
+      "halfTotal": 72,
+      "margin": 10,
+      "winner": "Arizona State"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        16.5,
+        -16.5
+      ],
+      "total": 147.5,
+      "side": "Southern Illinois",
+      "sideIndex": 0,
+      "spreadLine": 16.5,
+      "spreadGap": 6.5,
+      "totalDirection": "Over",
+      "totalGap": 2.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401926140": {
+    "tip": "2026-12-30T03:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "San Diego State",
+      "UCLA"
+    ],
+    "projection": {
+      "full": [
+        73,
+        81
+      ],
+      "half": [
+        35,
+        40
+      ],
+      "pace": 68.6,
+      "total": 154,
+      "halfTotal": 75,
+      "margin": 8,
+      "winner": "UCLA"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        9.5,
+        -9.5
+      ],
+      "total": 148.5,
+      "side": "San Diego State",
+      "sideIndex": 0,
+      "spreadLine": 9.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 5.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00",
+    "halfMarket": {
+      "quote": {
+        "provider": "DraftKings",
+        "source": "https://madduxsports.com/college-basketball-lines-1st-half.php",
+        "observed": "2026-12-29T10:03:53.348741+00:00",
+        "spread": [
+          5.5,
+          -5.5
+        ],
+        "total": 70.5,
+        "sideIndex": 0,
+        "spreadGap": 0.5,
+        "totalDirection": "Over",
+        "totalGap": 4.5
+      },
+      "score": [
+        35,
+        40
+      ],
+      "projectedAt": "2026-12-29T10:03:38.773557+00:00"
+    }
+  },
+  "401921070": {
+    "tip": "2026-12-30T03:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Yale",
+      "San Francisco"
+    ],
+    "projection": {
+      "full": [
+        65,
+        69
+      ],
+      "half": [
+        31,
+        33
+      ],
+      "pace": 65.5,
+      "total": 134,
+      "halfTotal": 64,
+      "margin": 4,
+      "winner": "San Francisco"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        6.5,
+        -6.5
+      ],
+      "total": 134.5,
+      "side": "Yale",
+      "sideIndex": 0,
+      "spreadLine": 6.5,
+      "spreadGap": 2.5,
+      "totalDirection": "Under",
+      "totalGap": 0.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401917594": {
+    "tip": "2026-12-30T03:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Pepperdine",
+      "Loyola Marymount"
+    ],
+    "projection": {
+      "full": [
+        76,
+        76
+      ],
+      "half": [
+        38,
+        37
+      ],
+      "pace": 67.2,
+      "total": 152,
+      "halfTotal": 75,
+      "margin": 0,
+      "winner": "Even at displayed precision"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        -2.5,
+        2.5
+      ],
+      "total": 145.5,
+      "side": "Loyola Marymount",
+      "sideIndex": 1,
+      "spreadLine": 2.5,
+      "spreadGap": 2.5,
+      "totalDirection": "Over",
+      "totalGap": 6.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401917591": {
+    "tip": "2026-12-30T03:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Princeton",
+      "Saint Mary's"
+    ],
+    "projection": {
+      "full": [
+        70,
+        84
+      ],
+      "half": [
+        32,
+        40
+      ],
+      "pace": 68.2,
+      "total": 154,
+      "halfTotal": 72,
+      "margin": 14,
+      "winner": "Saint Mary's"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        14.5,
+        -14.5
+      ],
+      "total": 154.5,
+      "side": "Princeton",
+      "sideIndex": 0,
+      "spreadLine": 14.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Under",
+      "totalGap": 0.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401911344": {
+    "tip": "2026-12-30T03:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Air Force",
+      "Utah"
+    ],
+    "projection": {
+      "full": [
+        77,
+        81
+      ],
+      "half": [
+        37,
+        38
+      ],
+      "pace": 71.8,
+      "total": 158,
+      "halfTotal": 75,
+      "margin": 4,
+      "winner": "Utah"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        12.5,
+        -12.5
+      ],
+      "total": 162.5,
+      "side": "Air Force",
+      "sideIndex": 0,
+      "spreadLine": 12.5,
+      "spreadGap": 8.5,
+      "totalDirection": "Under",
+      "totalGap": 4.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
+  },
+  "401906768": {
+    "tip": "2026-12-30T03:00Z",
+    "captured": "2026-12-29T10:03:38.773557+00:00",
+    "names": [
+      "Samford",
+      "Alabama"
+    ],
+    "projection": {
+      "full": [
+        73,
+        92
+      ],
+      "half": [
+        36,
+        43
+      ],
+      "pace": 70.3,
+      "total": 165,
+      "halfTotal": 79,
+      "margin": 19,
+      "winner": "Alabama"
+    },
+    "market": {
+      "provider": "Draft Kings",
+      "observed": "2026-12-29T10:03:52.878457+00:00",
+      "spread": [
+        25.5,
+        -25.5
+      ],
+      "total": 168.5,
+      "side": "Samford",
+      "sideIndex": 0,
+      "spreadLine": 25.5,
+      "spreadGap": 6.5,
+      "totalDirection": "Under",
+      "totalGap": 3.5
+    },
+    "ratingsAsOf": "2026-12-24T16:32:28.382193+00:00"
   }
 }
