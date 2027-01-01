@@ -74337,6 +74337,24 @@
         38
       ],
       "projectedAt": "2026-12-31T14:55:59.598517+00:00"
+    },
+    "grade": {
+      "final": [
+        78,
+        80
+      ],
+      "half": [
+        38.0,
+        42.0
+      ],
+      "gameError": 11,
+      "halfError": 9.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Loss",
+      "totalResult": "Win",
+      "halfSpreadResult": "Win",
+      "halfTotalResult": "Win"
     }
   },
   "401924727": {
@@ -74397,6 +74415,24 @@
         43
       ],
       "projectedAt": "2026-12-31T14:55:59.598517+00:00"
+    },
+    "grade": {
+      "final": [
+        66,
+        112
+      ],
+      "half": [
+        44.0,
+        57.0
+      ],
+      "gameError": 20,
+      "halfError": 24.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Loss",
+      "totalResult": "Loss",
+      "halfSpreadResult": "Win",
+      "halfTotalResult": "Loss"
     }
   },
   "401913427": {
@@ -74457,6 +74493,24 @@
         39
       ],
       "projectedAt": "2026-12-31T21:25:14.253834+00:00"
+    },
+    "grade": {
+      "final": [
+        76,
+        94
+      ],
+      "half": [
+        31.0,
+        48.0
+      ],
+      "gameError": 16,
+      "halfError": 4.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Loss",
+      "totalResult": "Loss",
+      "halfSpreadResult": "Loss",
+      "halfTotalResult": "Win"
     }
   },
   "401911711": {
@@ -74517,6 +74571,404 @@
         33
       ],
       "projectedAt": "2026-12-31T14:55:59.598517+00:00"
+    },
+    "grade": {
+      "final": [
+        80,
+        67
+      ],
+      "half": [
+        38.0,
+        30.0
+      ],
+      "gameError": 1,
+      "halfError": 1.0,
+      "winnerCorrect": true,
+      "halfWinnerCorrect": true,
+      "spreadResult": "Loss",
+      "totalResult": "Win",
+      "halfSpreadResult": "Loss",
+      "halfTotalResult": "Win"
+    }
+  },
+  "401924865": {
+    "tip": "2027-01-01T19:00Z",
+    "captured": "2027-01-01T09:49:47.799320+00:00",
+    "names": [
+      "Saint Peter's",
+      "Quinnipiac"
+    ],
+    "projection": {
+      "full": [
+        62,
+        69
+      ],
+      "half": [
+        28,
+        32
+      ],
+      "pace": 65.8,
+      "total": 131,
+      "halfTotal": 60,
+      "margin": 7,
+      "winner": "Quinnipiac"
+    },
+    "market": {
+      "provider": "DraftKings",
+      "observed": "2027-01-01T09:49:57.738580+00:00",
+      "spread": [
+        3.5,
+        -3.5
+      ],
+      "total": 130.5,
+      "side": "Quinnipiac",
+      "sideIndex": 1,
+      "spreadLine": -3.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
+    }
+  },
+  "401924849": {
+    "tip": "2027-01-01T19:00Z",
+    "captured": "2027-01-01T09:49:47.799320+00:00",
+    "names": [
+      "Niagara",
+      "Sacred Heart"
+    ],
+    "projection": {
+      "full": [
+        77,
+        80
+      ],
+      "half": [
+        37,
+        39
+      ],
+      "pace": 69.7,
+      "total": 157,
+      "halfTotal": 76,
+      "margin": 3,
+      "winner": "Sacred Heart"
+    },
+    "market": {
+      "provider": "DraftKings",
+      "observed": "2027-01-01T09:49:57.738580+00:00",
+      "spread": [
+        4.5,
+        -4.5
+      ],
+      "total": 153.5,
+      "side": "Niagara",
+      "sideIndex": 0,
+      "spreadLine": 4.5,
+      "spreadGap": 1.5,
+      "totalDirection": "Over",
+      "totalGap": 3.5
+    }
+  },
+  "401924783": {
+    "tip": "2027-01-01T19:00Z",
+    "captured": "2027-01-01T09:49:47.799320+00:00",
+    "names": [
+      "Merrimack",
+      "Manhattan"
+    ],
+    "projection": {
+      "full": [
+        69,
+        69
+      ],
+      "half": [
+        33,
+        33
+      ],
+      "pace": 65.5,
+      "total": 138,
+      "halfTotal": 66,
+      "margin": 0,
+      "winner": "Even at displayed precision"
+    },
+    "market": {
+      "provider": "DraftKings",
+      "observed": "2027-01-01T09:49:57.738580+00:00",
+      "spread": [
+        -3.5,
+        3.5
+      ],
+      "total": 133.5,
+      "side": "Manhattan",
+      "sideIndex": 1,
+      "spreadLine": 3.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Over",
+      "totalGap": 4.5
+    }
+  },
+  "401924032": {
+    "tip": "2027-01-01T19:00Z",
+    "captured": "2027-01-01T09:49:47.799320+00:00",
+    "names": [
+      "Gardner-Webb",
+      "Winthrop"
+    ],
+    "projection": {
+      "full": [
+        74,
+        85
+      ],
+      "half": [
+        36,
+        41
+      ],
+      "pace": 70.1,
+      "total": 159,
+      "halfTotal": 77,
+      "margin": 11,
+      "winner": "Winthrop"
+    },
+    "market": {
+      "provider": "DraftKings",
+      "observed": "2027-01-01T09:49:57.738580+00:00",
+      "spread": [
+        5.5,
+        -5.5
+      ],
+      "total": 157.5,
+      "side": "Winthrop",
+      "sideIndex": 1,
+      "spreadLine": -5.5,
+      "spreadGap": 5.5,
+      "totalDirection": "Over",
+      "totalGap": 1.5
+    }
+  },
+  "401920284": {
+    "tip": "2027-01-01T19:00Z",
+    "captured": "2027-01-01T09:49:47.799320+00:00",
+    "names": [
+      "Canisius",
+      "Marist"
+    ],
+    "projection": {
+      "full": [
+        63,
+        71
+      ],
+      "half": [
+        30,
+        34
+      ],
+      "pace": 67.6,
+      "total": 134,
+      "halfTotal": 64,
+      "margin": 8,
+      "winner": "Marist"
+    },
+    "market": {
+      "provider": "DraftKings",
+      "observed": "2027-01-01T09:49:57.738580+00:00",
+      "spread": [
+        12.5,
+        -12.5
+      ],
+      "total": 131.5,
+      "side": "Canisius",
+      "sideIndex": 0,
+      "spreadLine": 12.5,
+      "spreadGap": 4.5,
+      "totalDirection": "Over",
+      "totalGap": 2.5
+    }
+  },
+  "401921197": {
+    "tip": "2027-01-01T20:00Z",
+    "captured": "2027-01-01T09:49:47.799320+00:00",
+    "names": [
+      "Iona",
+      "Siena"
+    ],
+    "projection": {
+      "full": [
+        71,
+        82
+      ],
+      "half": [
+        34,
+        40
+      ],
+      "pace": 71.8,
+      "total": 153,
+      "halfTotal": 74,
+      "margin": 11,
+      "winner": "Siena"
+    },
+    "market": {
+      "provider": "DraftKings",
+      "observed": "2027-01-01T09:49:57.738580+00:00",
+      "spread": [
+        8.5,
+        -8.5
+      ],
+      "total": 162.5,
+      "side": "Siena",
+      "sideIndex": 1,
+      "spreadLine": -8.5,
+      "spreadGap": 2.5,
+      "totalDirection": "Under",
+      "totalGap": 9.5
+    }
+  },
+  "401924033": {
+    "tip": "2027-01-01T21:00Z",
+    "captured": "2027-01-01T09:49:47.799320+00:00",
+    "names": [
+      "Presbyterian",
+      "Radford"
+    ],
+    "projection": {
+      "full": [
+        73,
+        74
+      ],
+      "half": [
+        35,
+        36
+      ],
+      "pace": 67.8,
+      "total": 147,
+      "halfTotal": 71,
+      "margin": 1,
+      "winner": "Radford"
+    },
+    "market": {
+      "provider": "DraftKings",
+      "observed": "2027-01-01T09:49:57.738580+00:00",
+      "spread": [
+        1.5,
+        -1.5
+      ],
+      "total": 138.5,
+      "side": "Presbyterian",
+      "sideIndex": 0,
+      "spreadLine": 1.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Over",
+      "totalGap": 8.5
+    }
+  },
+  "401922526": {
+    "tip": "2027-01-01T21:00Z",
+    "captured": "2027-01-01T09:49:47.799320+00:00",
+    "names": [
+      "Drake",
+      "Murray State"
+    ],
+    "projection": {
+      "full": [
+        70,
+        86
+      ],
+      "half": [
+        33,
+        42
+      ],
+      "pace": 70.0,
+      "total": 156,
+      "halfTotal": 75,
+      "margin": 16,
+      "winner": "Murray State"
+    },
+    "market": {
+      "provider": "DraftKings",
+      "observed": "2027-01-01T09:49:57.738580+00:00",
+      "spread": [
+        16.5,
+        -16.5
+      ],
+      "total": 153.5,
+      "side": "Drake",
+      "sideIndex": 0,
+      "spreadLine": 16.5,
+      "spreadGap": 0.5,
+      "totalDirection": "Over",
+      "totalGap": 2.5
+    }
+  },
+  "401924031": {
+    "tip": "2027-01-01T22:00Z",
+    "captured": "2027-01-01T09:49:47.799320+00:00",
+    "names": [
+      "Charleston Southern",
+      "Longwood"
+    ],
+    "projection": {
+      "full": [
+        76,
+        82
+      ],
+      "half": [
+        36,
+        40
+      ],
+      "pace": 70.9,
+      "total": 158,
+      "halfTotal": 76,
+      "margin": 6,
+      "winner": "Longwood"
+    },
+    "market": {
+      "provider": "DraftKings",
+      "observed": "2027-01-01T09:49:57.738580+00:00",
+      "spread": [
+        2.5,
+        -2.5
+      ],
+      "total": 163.5,
+      "side": "Longwood",
+      "sideIndex": 1,
+      "spreadLine": -2.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Under",
+      "totalGap": 5.5
+    }
+  },
+  "401924768": {
+    "tip": "2027-01-02T00:00Z",
+    "captured": "2027-01-01T09:49:47.799320+00:00",
+    "names": [
+      "Fairfield",
+      "Rider"
+    ],
+    "projection": {
+      "full": [
+        73,
+        67
+      ],
+      "half": [
+        35,
+        32
+      ],
+      "pace": 67.6,
+      "total": 140,
+      "halfTotal": 67,
+      "margin": 6,
+      "winner": "Fairfield"
+    },
+    "market": {
+      "provider": "DraftKings",
+      "observed": "2027-01-01T09:49:57.738580+00:00",
+      "spread": [
+        -9.5,
+        9.5
+      ],
+      "total": 139.5,
+      "side": "Rider",
+      "sideIndex": 1,
+      "spreadLine": 9.5,
+      "spreadGap": 3.5,
+      "totalDirection": "Over",
+      "totalGap": 0.5
     }
   }
 }
